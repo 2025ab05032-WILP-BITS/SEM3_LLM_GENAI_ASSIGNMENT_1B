@@ -1,0 +1,353 @@
+[PDF_PAGE_0001]
+National Institute for Health and Care
+Excellence
+Final
+Pneumonia: diagnosis and
+management
+NICE guideline: methods
+NICE guideline NG250
+Methods
+September 2025
+Final
+Evidence reviews developed by the
+National Institute for Health and Care
+Excellence
+
+[PDF_PAGE_0003]
+FFIINNAALL
+Contents
+Disclaimer
+The recommendations in this guideline represent the view of NICE, arrived at after careful
+consideration of the evidence available. When exercising their judgement, professionals are
+expected to take this guideline fully into account, alongside the individual needs, preferences
+and values of their patients or service users. The recommendations in this guideline are not
+mandatory and the guideline does not override the responsibility of healthcare professionals
+to make decisions appropriate to the circumstances of the individual patient, in consultation
+with the patient and/or their carer or guardian.
+Local commissioners and/or providers have a responsibility to enable the guideline to be
+applied when individual health professionals and their patients or service users wish to use it.
+They should do so in the context of local and national priorities for funding and developing
+services, and in light of their duties to have due regard to the need to eliminate unlawful
+discrimination, to advance equality of opportunity and to reduce health inequalities. Nothing
+in this guideline should be interpreted in a way that would be inconsistent with compliance
+with those duties.
+NICE guidelines cover health and care in England. Decisions on how they apply in other UK
+countries are made by ministers in the Welsh Government, Scottish Government, and
+Northern Ireland Executive. All NICE guidance is subject to regular review and may be
+updated or withdrawn.
+Copyright
+© NICE 2025 All rights reserved. Subject to Notice of rights.
+ISBN: 978-1-4731-7194-7
+
+[PDF_PAGE_0005]
+Development of the guideline
+Remit
+The National Institute for Health and Care Excellence commissioned the Guideline
+Development Team to bring together and update the NICE guidelines on:
+• pneumonia in adults: diagnosis and management (CG191)
+• pneumonia (community-acquired): antimicrobial prescribing (NG138)
+• pneumonia (hospital-acquired): antimicrobial prescribing (NG139).
+The remit for this new update is to provide NICE guidance on the diagnosis and
+management of pneumonia.
+What this guideline covers
+This guideline update and amalgamation covers recommendations and research
+recommendations on risk assessment tools, lung ultrasound, virtual wards,
+biomarkers, microbiological tests, antibiotic duration for children, adjunctive
+corticosteroids, non-invasive respiratory support, follow-up chest x-rays, and
+information for parents and carers of children with pneumonia. Please see the
+guideline scope for more information.
+What this guideline does not cover
+All other recommendations in this guideline were developed using the methods
+outlined in the methods chapter of the 2014 full guideline, available here: Evidence |
+Pneumonia in adults: diagnosis and management | Guidance | NICE.
+
+[PDF_PAGE_0006]
+Methods
+This guideline was developed using the methods described in the Developing NICE
+guidelines: the manual.
+Declarations of interest were recorded according to the NICE conflicts of interest
+policy.
+Developing the review questions and outcomes
+The 11 review questions developed for this guideline were based on the key areas
+identified in the guideline scope. They were drafted by the NICE guideline
+development team and refined and validated by the guideline committee.
+The review questions were based on the following frameworks:
+• Population, Intervention, Comparator and Outcome [and Study type] (PICO[S]) for
+reviews of interventions
+• Population, index test(s), reference standard and outcome for reviews of
+diagnostic and prognostic test accuracy
+• Population, prognostic tool(s), outcomes, measures, study type(s) for reviews of
+outcome prediction tools
+Full literature searches, critical appraisals and evidence reviews were completed for
+all review questions. Details of these elements are found in the review protocols for
+each review (see Appendix A of each relevant review). Where protocol deviations
+have been made, these will be reported in the ‘Methods’ section of the individual
+review.
+Reviewing research evidence
+Review protocols
+Review protocols were developed with the guideline committee to outline the
+inclusion and exclusion criteria used to select studies for each evidence review.
+Where possible, review protocols were prospectively registered in the PROSPERO
+register of systematic reviews. Protocols are included in appendix A in each
+evidence review along with the PROPSERO registration number where available.
+Searching for evidence
+Evidence was searched for each review question using the methods specified in the
+Developing NICE guidelines: the manual. Full details of search strategies, databases
+searched, and numbers of studies identified can be found in appendix B of each
+individual review.
+Selecting studies for inclusion
+All references identified by the literature searches and from other sources (for
+example studies identified by committee members) were uploaded into EPPI
+reviewer software (version 5) and de-duplicated. Titles and abstracts were assessed
+
+[PDF_PAGE_0007]
+for possible inclusion using the criteria specified in the review protocol. Where
+resources allowed, 10% of the abstracts were reviewed by two reviewers, with any
+disagreements resolved by discussion or, if necessary, a third independent reviewer.
+The full text of potentially eligible studies was retrieved and assessed according to
+the criteria specified in the review protocol. A standardised form was used to extract
+data from included studies and appropriate critical appraisal tools were used to
+assess study quality and applicability.
+Where studies used mixed populations of patients with respiratory illness, a cut off
+rule of >=75% pneumonia patients was used to select a studies for inclusion.
+Incorporating published evidence syntheses
+If published evidence syntheses were identified sufficiently early in the review
+process (for example, from the surveillance review or early in the database search),
+they were considered for use as the primary source of data, rather than extracting
+information from primary studies. Syntheses considered for inclusion in this way were
+quality assessed to assess their suitability using the appropriate checklist, which in all
+cases was the ROBIS checklist. Note that this quality assessment was solely used to
+assess the quality of the synthesis in order to decide whether it could be used as a
+source of data, as outlined in Table 1, not the quality of evidence contained within it,
+which was either directly extracted from the synthesis or assessed in the usual way
+as outlined in the section on ‘Appraising the quality of evidence’. These assessments
+were used as a guide, but final decisions on whether to use a synthesis were
+discussed with the committee and exceptions could be made on a case by case
+basis.
+Each published evidence synthesis was classified into one of the following three
+groups:
+• Low risk of bias – It is unlikely that additional relevant and important data would be
+identified from primary studies compared to that reported in the review, and
+unlikely that any relevant and important studies have been missed by the review.
+The review is thorough and well conducted.
+• Moderate risk of bias – It is possible that additional relevant and important data
+would be identified from primary studies compared to that reported in the review,
+but unlikely that any relevant and important studies have been missed by the
+review. The review is well conducted but has some limitations.
+• High risk of bias – It is possible that relevant and important studies have been
+missed by the review. There are errors or methodological limitations in the way the
+review was conducted that may impact upon it’s use.
+Each published evidence synthesis was also classified into one of three groups for its
+applicability as a source of data, based on how closely the review matches the
+specified review protocol in the guideline. Studies were rated as follows:
+• Fully applicable – The identified review fully covers the review protocol in the
+guideline.
+• Partially applicable – The identified review fully covers a discrete subsection of the
+review protocol in the guideline (for example, some of the factors in the protocol
+only).
+
+[PDF_PAGE_0009]
+Methods of combining evidence
+Data synthesis for intervention studies
+Where possible, meta-analyses were conducted to combine the results of
+quantitative studies for each outcome. Network meta-analyses was considered in
+situations where there were at least 3 treatment alternatives, but no network meta-
+analyses were required in this update. When there were 2 treatment alternatives,
+pairwise meta-analysis was used to compare interventions. RCT and non-
+randomised comparative studies data were pooled separately.
+Pairwise meta-analysis
+Pairwise meta-analyses were performed in Cochrane Review Manager V5.3. A
+pooled relative risk was calculated for dichotomous outcomes (using the Mantel–
+Haenszel method) reporting numbers of people having an event, and a pooled
+incidence rate ratio was calculated for dichotomous outcomes reporting total
+numbers of events. Both relative and absolute risks were presented where sufficient
+information was reported in the included papers. Absolute risks were calculated by
+applying the relative risk to the risk in the comparator arm of the meta-analysis
+(calculated as the total number events in the comparator arms of studies in the meta-
+analysis divided by the total number of participants in the comparator arms of studies
+in the meta-analysis).
+A pooled mean difference was calculated for continuous outcomes (using the inverse
+variance method) when the same scale was used to measure an outcome across
+different studies. Where different studies presented continuous data measuring the
+same outcome but using different numerical scales (e.g. a 0-10 and a 0-100 visual
+analogue scale), these outcomes were all converted to the same scale before meta-
+analysis was conducted on the mean differences.
+For continuous outcomes analysed as mean differences, change from baseline
+values were used in the meta-analysis if they were accompanied by a measure of
+spread (for example standard deviation). Where change from baseline (accompanied
+by a measure of spread) were not reported, the corresponding values at the
+timepoint of interest were used. If only a subset of trials reported change from
+baseline data, final timepoint values were combined with change from baseline
+values to produce summary estimates of effect.
+Random effects models were fitted when significant between-study heterogeneity in
+methodology, population, intervention or comparator was identified by the reviewer in
+advance of data analysis. For all other syntheses, fixed- and random-effects models
+were fitted, with the presented analysis dependent on the degree of heterogeneity in
+the assembled evidence. Fixed-effects models were the preferred choice to report,
+but in situations where the assumption of a shared mean for fixed-effects model was
+clearly not met, random-effects results are presented. Fixed-effects models were
+deemed to be inappropriate if there was significant statistical heterogeneity in the
+meta-analysis, defined as I2≥50%.
+Data synthesis for diagnostic accuracy data
+In this guideline, diagnostic test accuracy (DTA) data are classified as any data in
+which a feature – be it a symptom, a risk factor, a test result or the output of some
+
+[PDF_PAGE_0010]
+algorithm that combines many such features – is observed in some people who have
+the condition of interest at the time of the test and some people who do not. Such
+data either explicitly provide, or can be manipulated to generate, a 2x2 classification
+of true positives and false negatives (in people who, according to the reference
+standard, truly have the condition) and false positives and true negatives (in people
+who, according to the reference standard, do not).
+The ‘raw’ 2x2 data can be summarised in a variety of ways. Those that were used for
+decision making in this guideline were as follows:
+• Positive likelihood ratios describe how many times more likely positive index
+test results are in people with the condition compared to people without the
+condition. Values greater than 1 indicate that a positive result makes the condition
+more likely.
+LR+ = (TP/[TP+FN])/(FP/[FP+TN])
+o
+• Negative likelihood ratios describe how many times less likely negative index
+test results are in people with the condition compared to people without the
+condition. Values less than 1 indicate that a negative result makes the condition
+less likely.
+LR- = (FN/[TP+FN])/(TN/[FP+TN])
+o
+• Sensitivity is the probability that the index test results will be positive in a person
+with the condition.
+sensitivity = TP/(TP+FN)
+o
+• Specificity is the probability that the index test results will be negative in a person
+without the condition.
+specificity = TN/(FP+TN)
+o
+Meta-analysis of diagnostic accuracy data was conducted with reference to the
+Cochrane Handbook for Systematic Reviews of Diagnostic Test Accuracy Version
+2.1 (Deeks et al. 2022).
+Where five or more studies were available, a bivariate model was fitted using the
+package in R v3.4.0, which accounts for the correlations between positive and
+mada
+negative likelihood ratios, and between sensitivities and specificities. Where sufficient
+data were not available (2-4 studies), separate independent pooling was performed
+for positive likelihood ratios, negative likelihood ratios, sensitivity and specificity,
+using R. This approach is conservative as it is likely to somewhat underestimate test
+accuracy, due to failing to account for the correlation and trade-off between
+sensitivity and specificity (see Deeks 2010).
+Random-effects models (der Simonian and Laird 1986) were fitted for all syntheses,
+as recommended in the Cochrane Handbook for Systematic Reviews of Diagnostic
+Test Accuracy (Deeks et al. 2010).
+Data synthesis for predictive accuracy data
+For the purpose of this guideline predictive accuracy data are classified as any data
+in which an index feature - be it a symptom, a risk factor, a test result or the output of
+some algorithm that combines many such features - is observed in some people who
+develop a condition or outcome of interest at some time after the observation of the
+index feature and some people who do not. Such data either explicitly provide, or can
+
+[PDF_PAGE_0011]
+be manipulated to generate, a 2x2 classification of true positives and false negatives
+(in people who go on to develop the condition or outcome of interest) and false
+positives and true negatives (in people who do not).
+When deciding whether data should be synthesised or presented separately,
+heterogeneity in the population, index feature and outcome to be predicted were
+considered to determine whether data could be meaningfully combined. When it was
+decided that data could be meaningfully combined, the same methods were used
+when synthesising predictive accuracy data as those described for synthesising
+diagnostic accuracy data.
+Appraising the quality of evidence
+Intervention studies (relative effect estimates)
+RCTs and quasi-randomised controlled trials were quality assessed using the
+Cochrane Risk of Bias Tool version 2.0. Non-randomised controlled trials and cohort
+studies were quality assessed using the ROBINS-I tool. Other study types (for
+example controlled before and after studies) were assessed using the preferred
+option specified in appendix H of Developing NICE guidelines: the manual. Evidence
+on each outcome for each individual study was classified into one of the following
+groups:
+• Low risk of bias – The true effect size for the study is likely to be close to the
+estimated effect size.
+• Moderate risk of bias – There is a possibility the true effect size for the study is
+substantially different to the estimated effect size.
+• High risk of bias – It is likely the true effect size for the study is substantially
+different to the estimated effect size.
+• Critical risk of bias (ROBINS-I only) - It is very likely the true effect size for the
+study is substantially different to the estimated effect size.
+Each individual study was also classified into one of three groups for directness,
+based on if there were concerns about the population, intervention, comparator
+and/or outcomes in the study and how directly these variables could address the
+specified review question. Studies were rated as follows:
+• Direct – No important deviations from the protocol in population, intervention,
+comparator and/or outcomes.
+• Partially indirect – Important deviations from the protocol in one of the following
+areas: population, intervention, comparator and/or outcomes.
+• Indirect – Important deviations from the protocol in at least two of the following
+areas: population, intervention, comparator and/or outcomes.
+Minimally important differences (MIDs) and clinical decision thresholds
+The Core Outcome Measures in Effectiveness Trials (COMET) database was
+searched to identify published minimal clinically important difference thresholds
+relevant to this guideline that might aid the committee in identifying clinical decision
+
+[PDF_PAGE_0013]
+For outcomes that were originally assigned a quality rating of ‘low’ (when the data
+was from observational studies that were not appraised using the ROBINS-I
+checklist), the quality of evidence for each outcome was upgraded if any of the
+following three conditions were met and the risk of bias for the outcome was rated as
+‘no serious’:
+• Data from studies showed an effect size sufficiently large that it could not be
+explained by confounding alone.
+• Data showed a dose-response gradient.
+• Data where all plausible residual confounding was likely to increase our
+confidence in the effect estimate.
+Diagnostic accuracy studies
+Individual diagnostic accuracy studies were quality assessed using the QUADAS-2
+tool and classified into one of the following three groups:
+• Low risk of bias – The true effect size for the study is likely to be close to the
+estimated effect size.
+• Moderate risk of bias – There is a possibility the true effect size for the study is
+substantially different to the estimated effect size.
+• High risk of bias – It is likely the true effect size for the study is substantially
+different to the estimated effect size.
+
+[PDF_PAGE_0016]
+Predictive accuracy studies
+Individual prognostic studies that did not assess or develop a prediction model were
+quality assessed using the QUIPS checklist. Studies that developed or assessed a
+prediction model were assessed using the PROBAST checklist. Each individual study
+was classified into one of the following three groups:
+• Low risk of bias – The true effect size for the study is likely to be close to the
+estimated effect size.
+• Moderate risk of bias – There is a possibility the true effect size for the study is
+substantially different to the estimated effect size.
+• High risk of bias – It is likely the true effect size for the study is substantially
+different to the estimated effect size.
+Each individual study was also classified into one of three groups for directness,
+based on if there were concerns about the population, index features and/or
+reference standard in the study and how directly these variables could address the
+specified review question. Studies were rated as follows:
+• Direct – No important deviations from the protocol in population, index feature
+and/or outcome to be predicted.
+• Partially indirect – Important deviations from the protocol in one of the population,
+index feature and/or outcome to be predicted.
+• Indirect – Important deviations from the protocol in at least two of the population,
+index feature and/or outcome to be predicted.
+Modified GRADE for predictive accuracy data
+GRADE has not been developed for use with predictive accuracy data, therefore a
+modified approach was applied using the GRADE framework. Evidence from cohort,
+cross sectional or case-control studies was initially rated as low-quality, and then
+assessed according to the same criteria as described in the section on standard
+GRADE criteria (risk of bias, inconsistency, imprecision and indirectness) as detailed
+in Table 6 below.
+The choice of primary outcome for decision making was determined by the
+committee and GRADE assessments were undertaken based on these outcomes. In
+some cases, this was area under the curve or c-statistics, but in other reviews (e.g.
+review H) likelihood ratios were considered primary outcomes .
+When interpreting calibration statistics (calibration slope and intercept) the reviews
+on risk assessment tools, calibration is understood as the degree to which
+predictions made by a model, on average, agree with the overall outcomes observed
+in the sample. As a rule of thumb, if the slope is close to 1 and the intercept is close
+to 0, then there is good overall calibration.
+Where likelihood ratios were used as the primary outcomes, see the above section
+on ‘Using likelihood ratios as the primary outcomes.’
+Using area under the curve or c-statistics as the primary outcomes
+The following schema (Table 5) was used to interpret the area under the curve and c-
+statistic findings from predictive accuracy reviews, with each category of
+classification accuracy representing a clinical decision threshold. When judging
+

@@ -1,0 +1,794 @@
+[PDF_PAGE_0004]
+imaging centers, oncology clinics, behavioral health
+clinics and physical therapy and rehabilitation
+centers). Healthcare personnel (HCP) are defined
+as all persons, paid and unpaid, working in
+outpatient settings who have the potential for
+exposure to patients and/or to infectious materials,
+including body substances, contaminated medical
+supplies and devices, contaminated environmental
+surfaces, or contaminated air. This includes
+persons not directly involved in patient care
+(e.g., clerical, house-keeping, and volunteers) but
+potentially exposed to infectious agents that can be
+transmitted to and from HCP and patients.
+This document does not replace existing, more-
+detailed guidance for hemodialysis centers or
+dental practices (available at: http://www.cdc.
+gov/dialysis/ and http://www.cdc.gov/oralhealth/
+infectioncontrol/index.htm, respectively).
+Further, the reader is referred to other CDC and
+HICPAC guidelines and websites for more detailed
+information and for recommendations concerning
+specialized infection prevention issues (e.g.,
+sterilization and disinfection of reusable devices,
+multi-drug resistant organisms).
+
+[PDF_PAGE_0007]
+Key administrative recommendations for Key recommendations for education and
+outpatient settings: training of healthcare personnel in outpatient
+settings:
+1. Develop and maintain infection
+1. Provide job- or task-specific infection
+prevention and occupational health
+prevention education and training to all
+programs.
+HCP.
+2. Assure availability of sufficient and
+a. This includes those employed by
+appropriate supplies necessary for
+outside agencies and available by
+adherence to Standard Precautions (e.g.,
+contract or on a volunteer basis to the
+hand hygiene products, personal protective
+facility.
+equipment, injection equipment).
+2. Training should focus on principles of
+3. Assure at least one individual with training
+both HCP safety and patient safety.
+in infection prevention is employed by or
+regularly available (e.g., by contract) to
+3. Training should be provided upon hire and
+manage the facility’s infection prevention
+repeated annually and when policies or
+program.
+procedures are updated/revised.
+4. Develop written infection prevention
+4. Competencies should be documented
+policies and procedures appropriate for
+following each training.
+the services provided by the facility and
+based upon evidence-based guidelines,
+regulations, or standards.
+Monitor and Report Healthcare-associated
+Infections
+Educate and Train Healthcare Personnel
+Surveillance is defined as the ongoing, systematic
+Ongoing education and competency-based collection, analysis, interpretation, and
+training of HCP are critical for ensuring that dissemination of data regarding a health-related
+infection prevention policies and procedures are event for use in public health action to reduce
+understood and followed. Education on the morbidity and mortality and to improve health.
+basic principles and practices for preventing the Surveillance typically refers to tracking of outcome
+spread of infections should be provided to all measures (e.g., HAIs) but can also refer to tracking
+HCP. Training should include both HCP safety of adherence to specific process measures (e.g.,
+(e.g., OSHA bloodborne pathogens training) hand hygiene, environmental cleaning) as a means
+and patient safety, emphasizing job- or task- to reduce infection transmission. Surveillance
+specific needs. Training should be provided for outcome measures in outpatient settings is
+upon orientation to the facility and, to maintain challenging because patient encounters may be
+competency, should be repeated annually and brief or sporadic and evaluation and treatment
+anytime policies or procedures are updated/ of consequent infections may involve different
+revised. Competencies should be documented healthcare settings (e.g., hospitals). To assist with
+following each training. identification of infections that may be related
+to care provided by the facility, patients should
+be educated regarding signs and symptoms of
+infection and instructed to notify the facility if
+such signs or symptoms occur.
+
+[PDF_PAGE_0008]
+At a minimum, outpatient facilities need to adhere Adhere to Standard Precautions
+to local, state, and federal requirements regarding
+Standard Precautions are the minimum infection
+reportable disease and outbreak reporting. Certain
+prevention practices that apply to all patient
+types of facilities (e.g., ambulatory surgical centers)
+care, regardless of suspected or confirmed
+may also be subject to additional HAI surveillance
+infection status of the patient, in any setting
+or process measure reporting requirements,
+where healthcare is delivered. These practices
+for example as part of accreditation, Medicare
+are designed to both protect HCP and prevent
+certification, or state/local statutes. Facilities should
+HCP from spreading infections among patients.
+check the requirements for their state/region to
+Standard Precautions include: 1) hand hygiene,
+assure that they are compliant with all regulations
+2) use of personal protective equipment (e.g.,
+and should have contact information for their local
+gloves, gowns, masks), 3) safe injection practices,
+and/or state health department available to ensure
+4) safe handling of potentially contaminated
+required reporting is done in a timely manner. (A
+equipment or surfaces in the patient environment,
+list of state reportable disease websites is available
+and 5) respiratory hygiene/cough etiquette. Each
+at: http://www.cste.org/?StateReportable).
+of these elements of Standard Precautions are
+described in the sections that follow.
+Regular focused practice surveys or audits (e.g.,
+audits of infection prevention practices including
+Education and training on the principles and
+hand hygiene, medication handling, reprocessing
+rationale for recommended practices are critical
+of reusable devices) offer a means to ensure
+elements of Standard Precautions because they
+ongoing compliance of HCP with recommended
+facilitate appropriate decision-making and
+practices. One example of an audit tool being used
+promote adherence. Further, at the facility level,
+by federal surveyors to assess infection control in
+an understanding of the specific procedures
+ambulatory surgical centers is available at:
+performed and typical patient interactions, as
+http://www.cms.gov/manuals/downloads/
+described above in Administrative Measures as
+som107_exhibit_351.pdf. Another tool is the
+part of policy and procedure development, will
+Infection Prevention Checklist for Outpatient Settings
+assure that necessary equipment is available.
+(Appendix A), a companion to this guide.
+The application of Standard Precautions and
+Key recommendations for HAI surveillance
+and reporting in outpatient settings: guidance on appropriate selection and an example
+of donning and removal of personal protective
+1. Educate patients who have undergone
+equipment is described in detail in the 2007
+procedures at the facility regarding signs Guideline for Isolation Precautions (available
+and symptoms of infection that may at: http://www.cdc.gov/hicpac/pdf/isolation/
+be associated with the procedure and Isolation2007.pdf).
+instruct them to notify the facility if such
+signs and symptoms occur. Hand Hygiene
+Good hand hygiene, including use of alcohol-
+2. Adhere to local, state and federal
+based hand rubs (ABHR) and handwashing with
+requirements regarding HAI surveillance,
+soap and water, is critical to reduce the risk of
+reportable diseases, and outbreak
+spreading infections in outpatient settings. Use of
+reporting.
+ABHR as the primary mode of hand hygiene in
+3. Perform regular audits of HCP adherence healthcare settings is recommended by the CDC
+to infection prevention practices. and the World Health Organization (WHO)
+
+[PDF_PAGE_0009]
+because of its activity against a broad spectrum
+2. Use soap and water when hands are
+of epidemiologically important pathogens, and
+visibly soiled (e.g., blood, body fluids),
+because compared with soap and water, use
+or after caring for patients with known
+of ABHR in healthcare settings can increase
+or suspected Clostridium difficile or
+compliance with recommended hand hygiene
+norovirus during an outbreak. Otherwise,
+practices by requiring less time, irritating hands
+the preferred method of hand hygiene in
+less, and facilitating hand hygiene at the patient
+clinical situations is with an alcohol-based
+bedside. For these reasons, ABHR is the preferred
+hand rub.
+method for hand hygiene in most clinical situations.
+Soap and water should be used when hands are
+visibly soiled (e.g., blood, body fluids) and is also
+Personal Protective Equipment
+preferred after caring for a patient with known or
+Personal Protective Equipment (PPE) refers to
+suspected Clostridium difficile or norovirus during an
+wearable equipment that is intended to protect
+outbreak.
+HCP from exposure to or contact with infectious
+agents. Examples include gloves, gowns, face
+Complete guidance on how and when hand masks, respirators, goggles and face shields. The
+hygiene should be performed, including selection of PPE is based on the nature of the
+recommendations regarding surgical hand patient interaction and potential for exposure to
+antisepsis and artificial nails can be found in the blood, body fluids or infectious agents. Examples
+Guideline for Hand Hygiene in Health-Care of appropriate use of PPE for adherence to
+Settings (available at: http://www.cdc.gov/mmwr/ Standard Precautions include: use of gloves in
+PDF/rr/rr5116.pdf). situations involving possible contact with blood or
+body fluids, mucous membranes, non-intact skin
+Key recommendations for hand hygiene in
+outpatient settings: or potentially infectious material; use of a gown
+to protect skin and clothing during procedures
+1. Key situations where hand hygiene
+or activities where contact with blood or body
+should be performed include:
+fluids is anticipated; use of mouth, nose and eye
+protection during procedures that are likely to
+a. Before contact with a patient.
+generate splashes or sprays of blood or other body
+b. Before performing an aseptic task fluids. Hand hygiene is always the final step after
+(e.g., insertion of IV, preparing an removing and disposing of PPE.
+injection).
+Each outpatient facility should evaluate the services
+c. After contact with the patient or
+they provide to determine specific needs and
+objects in the immediate vicinity
+to assure that sufficient and appropriate PPE is
+of the patient.
+available for adherence to Standard Precautions.
+d. After contact with blood, body fluids All HCP at the facility should be educated
+or contaminated surfaces. regarding proper selection and use of PPE.
+e. If hands will be moving from a
+Complete guidance on the appropriate selection
+contaminated-body site to a clean-
+of PPE, including one approach for donning and
+body site during patient care.
+removing PPE is provided in the 2007 Guideline
+f. After removal of personal protective for Isolation Precautions (available at: http://www.
+equipment (PPE). cdc.gov/hicpac/pdf/isolation/Isolation2007.pdf).
+
+[PDF_PAGE_0010]
+Injection Safety
+Key recommendations for use of PPE in
+outpatient settings: Injection safety includes practices intended to
+prevent transmission of infectious diseases between
+1. Facilities should assure that sufficient and
+one patient and another, or between a patient
+appropriate PPE is available and readily
+and healthcare provider during preparation and
+accessible to HCP.
+administration of parenteral medications.
+2. Educate all HCP on proper selection and
+Implementation of the OSHA Bloodborne
+use of PPE.
+Pathogens Standard has helped increase the
+a. PPE, other than respirators, should
+protection of HCP from blood exposure and
+be removed and discarded prior
+sharps injuries, but there is room for improvement
+to leaving the patient’s room or
+in outpatient settings. For example, efforts to
+care area. If a respirator is used, it
+increase uptake of hepatitis B vaccination and
+should be removed and discarded (or
+implementation of safety devices that are designed
+reprocessed if reusable) after leaving
+to decrease risks of sharps injury are needed.
+the patient room or care area and
+closing the door.
+Further attention to patient protection is also
+b. needed as evidenced by continued outbreaks in
+Hand hygiene should be performed
+outpatient settings resulting from unsafe injection
+immediately after removal of PPE.
+practices. Unsafe practices that have led to
+3. Wear gloves for potential contact with
+patient harm include 1) use of a single syringe,
+blood, body fluids, mucous membranes,
+with or without the same needle, to administer
+non-intact skin or contaminated
+medication to multiple patients, 2) reinsertion of
+equipment.
+a used syringe, with or without the same needle,
+into a medication vial or solution container (e.g.,
+a. Do not wear the same pair of gloves
+saline bag) to obtain additional medication for a
+for the care of more than one patient.
+single patient and then using that vial or solution
+b. Do not wash gloves for the purpose
+container for subsequent patients, 3) preparation
+of reuse. of medications in close proximity to contaminated
+supplies or equipment and, 4) failure to wear a
+4. Wear a gown to protect skin and
+facemask (e.g., surgical mask) when placing a
+clothing during procedures or activities
+catheter or injecting material into the epidural or
+where contact with blood or body fluids
+subdural space (e.g., during myelogram, epidural
+is anticipated.
+or spinal anesthesia).
+a. Do not wear the same gown for the
+care of more than one patient. Guidance on safe injection practices can be found
+in the 2007 Guideline for Isolation Precautions
+5. Wear mouth, nose and eye protection
+(available at: http://www.cdc.gov/hicpac/pdf/
+during procedures that are likely to
+isolation/Isolation2007.pdf). Additional materials,
+generate splashes or sprays of blood or
+including a list of frequently asked questions from
+other body fluids.
+providers and a patient notification toolkit, are also
+available (http://www.cdc.gov/injectionsafety/).
+The One & Only Campaign is a public health
+effort to eliminate unsafe medical injections.
+
+[PDF_PAGE_0011]
+The Campaign is led by the Centers for Disease
+Control and Prevention (CDC) and the Safe
+Injection Practices Coalition (SIPC). To learn
+more about safe injection practices, and access
+training videos and other educational resources,
+please visit OneandOnlyCampaign.org
+Key recommendations for safe injection
+practices in outpatient settings:
+1.
+Use aseptic technique when preparing and
+administering medications.
+2. Cleanse the access diaphragms of
+medication vials with alcohol before
+inserting a device into the vial.
+3. Never administer medications from the
+same syringe to multiple patients, even
+if the needle is changed or the injection
+is administered through an intervening
+length of intravenous tubing.
+4. Do not reuse a syringe to enter a
+medication vial or container.
+5. Do not administer medications from
+single-dose or single-use vials, ampoules,
+or bags or bottles of intravenous solution
+to more than one patient.
+6. Do not use fluid infusion or
+administration sets (e.g., intravenous
+tubing) for more than one patient.
+7. Dedicate multidose vials to a single patient
+whenever possible. If multidose vials
+will be used for more than one patient,
+they should be restricted to a centralized
+medication area and should not enter the
+immediate patient treatment area (e.g.,
+operating room, patient room/cubicle).
+8.
+Dispose of used sharps at the point of
+use in a sharps container that is closable,
+puncture-resistant, and leak-proof.
+9. Wear a facemask (e.g., surgical mask) when
+placing a catheter or injecting material into
+the epidural or subdural space (e.g., during
+myelogram, epidural or spinal anesthesia).
+
+Environmental Cleaning
+Outpatient facilities should establish policies
+and procedures for routine cleaning and
+disinfection of environmental surfaces as part
+of their infection prevention plan. Cleaning
+refers to the removal of visible soil and organic
+contamination from a device or environmental
+surface using the physical action of scrubbing
+with a surfactant or detergent and water, or an
+energy-based process (e.g., ultrasonic cleaners)
+with appropriate chemical agents. This process
+removes large numbers of microorganisms from
+surfaces and must always precede disinfection.
+Disinfection is generally a less lethal process of
+microbial inactivation (compared to sterilization)
+that eliminates virtually all recognized pathogenic
+microorganisms but not necessarily all microbial
+forms (e.g., bacterial spores).
+Emphasis for cleaning and disinfection should be
+placed on surfaces that are most likely to become
+contaminated with pathogens, including those in
+close proximity to the patient (e.g., bedrails) and
+frequently-touched surfaces in the patient-care
+environment (e.g., doorknobs). Facility policies
+and procedures should also address prompt and
+appropriate cleaning and decontamination of spills
+of blood or other potentially infectious materials.
+Responsibility for routine cleaning and disinfection
+of environmental surfaces should be assigned to
+appropriately trained HCP. Cleaning procedures
+should be periodically monitored or assessed to
+ensure that they are consistently and correctly
+performed. EPA-registered disinfectants or
+detergents/disinfectants with label claims for use
+in healthcare should be selected for disinfection.
+Disinfectant products should not be used as
+cleaners unless the label indicates the product is
+suitable for such use. Healthcare professionals
+should follow manufacturer’s recommendations
+for use of products selected for cleaning and
+disinfection (e.g., amount, dilution, contact time,
+safe use, and disposal).
+
+[PDF_PAGE_0012]
+Complete guidance for the cleaning and outlined in FDA Guidance for Industry and
+disinfection of environmental surfaces, including FDA Staff (available at: http://www.fda.gov/
+for cleaning blood or body substance spills, is MedicalDevices/DeviceRegulationandGuidance/
+available in the Guidelines for Environmental GuidanceDocuments/ucm071434). Legally
+Infection Control in Health-Care Facilities marketed SUDs are available from FDA-registered
+(available at: http://www.cdc.gov/hicpac/pdf/ Third Party Reprocessors.
+guidelines/eic_in_HCF_03.pdf) and the Guideline
+for Disinfection and Sterilization in Healthcare All reusable medical devices must be cleaned
+Facilities (available at: http://www.cdc.gov/hicpac/ and maintained according to the manufacturer’s
+pdf/guidelines/Disinfection_Nov_2008.pdf). instructions to prevent patient-to-patient
+transmission of infectious agents. The Spaulding
+Key recommendations for cleaning and Classification is a traditional approach that has
+disinfection of environmental surfaces in been used to determine the level of disinfection or
+outpatient settings:
+sterilization required for reusable medical devices,
+1. based upon the degree of risk for transmitting
+Establish policies and procedures for
+infections if the device is contaminated at the time
+routine cleaning and disinfection of
+of use.
+environmental surfaces in the facility.
+a. Policies and procedures should also
+❑ Critical items (e.g., surgical instruments) are
+address prompt and appropriate
+objects that enter sterile tissue or the vascular
+cleaning and decontamination of spills
+system and must be sterile prior to use.
+of blood or other potentially infectious
+materials.
+❑ Semi-critical items (e.g., endoscopes used
+2. Select EPA-registered disinfectants or for upper endoscopy and colonoscopy)
+detergents/disinfectants with label claims contact mucous membranes or non-intact
+for use in healthcare. skin and require, at a minimum, high-level
+disinfection prior to reuse.
+3. Follow manufacturer’s recommendations
+for use of cleaners and EPA-registered
+❑ Noncritical items (e.g., blood pressure cuffs)
+disinfectants (e.g., amount, dilution,
+are those that may come in contact with
+contact time, safe use, and disposal).
+intact skin but not mucous membranes and
+should undergo low- or intermediate-level
+disinfection depending on the nature and
+Medical Devices
+degree of contamination.
+Medical devices are labeled by the manufacturer
+as either reusable or single-use. Reusable medical
+❑ Environmental surfaces (e.g., floors,
+devices (e.g., endoscopes) should be accompanied
+walls) are those that generally do not
+by instructions for cleaning and disinfection or
+contact the patient during delivery of
+sterilization as appropriate. Single-use devices
+care. Cleaning may be all that is needed
+(SUDs) are labeled by the manufacturer for
+for the management of these surfaces
+only a single use and do not have reprocessing
+but if disinfection is indicated, low-level
+instructions. They may not be reprocessed
+disinfection is appropriate.
+except by entities which have complied with
+FDA regulatory requirements and have received
+FDA clearance to reprocess specific SUDs as
+
+[PDF_PAGE_0013]
+Cleaning to remove organic material must always
+Key recommendations for cleaning and
+precede disinfection or sterilization because residual disinfection or sterilization of medical
+devices in outpatient settings:
+debris reduces the effectiveness of the disinfection
+and sterilization processes.
+1. Facilities should ensure that reusable
+medical devices (e.g., blood glucose meters
+Facilities should establish policies and procedures
+and other point-of-care devices, surgical
+for containing, transporting, and handling
+instruments, endoscopes) are cleaned and
+devices that may be contaminated with blood
+reprocessed appropriately prior to use on
+or body fluids. Manufacturer’s instructions for
+another patient.
+reprocessing any reusable medical device in the
+facility (including point-of-care devices such as 2. Reusable medical devices must be
+blood glucose meters) should be readily available cleaned and reprocessed (disinfection or
+and used to establish clear and appropriate sterilization) and maintained according
+policies and procedures. Instructions should to the manufacturer’s instructions. If
+the manufacturer does not provide such
+be posted at the site where device reprocessing
+instructions, the device may not be
+is performed. Responsibility for cleaning and
+suitable for multi-patient use.
+disinfection or sterilization of medical devices
+should be assigned to HCP with training in 3.
+Assign responsibilities for reprocessing
+the required reprocessing steps and in the
+of medical devices to HCP with
+appropriate use of PPE necessary for handling
+appropriate training.
+of contaminated devices. Competencies of HCP
+a. Maintain copies of the manufacturer’s
+responsible for reprocessing of devices should be
+instructions for reprocessing of devices
+documented initially upon assignment of those
+in use at the facility; post instructions
+duties, annually, and whenever new devices are
+at locations where reprocessing is
+introduced or policies/procedures change.
+performed.
+Recommendations for the cleaning, disinfection, b. Hands-on training on proper selection
+and sterilization of medical devices, including and use of PPE and recommended steps
+general guidance on endoscope reprocessing are for reprocessing assigned devices should
+available in the Guideline for Disinfection and be provided upon hire (prior to being
+Sterilization in Healthcare Facilities (available allowed to reprocess devices), annually,
+at: http://www.cdc.gov/hicpac/pdf/guidelines/ and when new devices are introduced or
+Disinfection_Nov_2008.pdf). Materials specific policies/procedures change.
+for the handling of blood glucose monitoring
+i. HCP should be required to
+devices are also available. (http://www.cdc.gov/
+demonstrate competency with
+injectionsafety/blood-glucose-monitoring.html)
+reprocessing procedures (i.e., correct
+technique is observed by trainer)
+FDA regulations on reprocessing of single-use following each training.
+devices are available at: http://www.fda.gov/
+4. Assure HCP have access to and wear
+MedicalDevices/DeviceRegulationandGuidance/
+appropriate PPE when handling and
+GuidanceDocuments/ucm071434 and
+reprocessing contaminated medical devices.
+http://www.fda.gov/MedicalDevices/
+DeviceRegulationandGuidance/
+ReprocessingofSingle-UseDevices/default.htm.
+
+[PDF_PAGE_0014]
+Respiratory Hygiene/Cough Etiquette
+iv. Perform hand hygiene after hands
+Respiratory Hygiene/Cough Etiquette is an
+element of Standard Precautions that highlights have been in contact with respiratory
+the need for prompt implementation of infection secretions.
+prevention measures at the first point of encounter
+b. Provide tissues and no-touch receptacles
+with the facility (e.g., reception and triage areas).
+for disposal of tissues.
+This strategy is targeted primarily at patients and
+accompanying family members or friends with c. Provide resources for performing hand
+undiagnosed transmissible respiratory infections, hygiene in or near waiting areas.
+and applies to any person with signs of illness
+d. Offer masks to coughing patients
+including cough, congestion, rhinorrhea, or
+and other symptomatic persons upon
+increased production of respiratory secretions when
+entry to the facility, at a minimum,
+entering the facility.
+during periods of increased respiratory
+infection activity in the community.
+Additional information related to respiratory
+hygiene/cough etiquette can be found in the 2007 e. Provide space and encourage persons
+Guideline for Isolation Precautions (available with symptoms of respiratory infections
+at: http://www.cdc.gov/hicpac/pdf/isolation/ to sit as far away from others as
+Isolation2007.pdf). Recommendations for possible. If available, facilities may wish
+preventing the spread of influenza are available to place these patients in a separate area
+at: http://www.cdc.gov/flu/professionals/ while waiting for care.
+infectioncontrol/.
+2. Educate HCP on the importance of
+infection prevention measures to contain
+Key recommendations for Respiratory
+Hygiene/Cough Etiquette in outpatient respiratory secretions to prevent the spread
+settings: of respiratory pathogens.
+1. Implement measures to contain respiratory
+secretions in patients and accompanying Considerations Related to
+individuals who have signs and symptoms Transmission-based Precautions
+of a respiratory infection, beginning The majority of outpatient settings are not
+at point of entry to the facility and designed to implement all of the isolation
+continuing throughout the duration of the practices and other Transmission-Based
+visit. Precautions (e.g., Airborne Precautions for
+patients with suspected tuberculosis, measles
+a. Post signs at entrances with instructions
+or chicken pox) that are recommended for
+to patients with symptoms of
+hospital settings. Nonetheless, specific syndromes
+respiratory infection to:
+involving diagnostic uncertainty (e.g., diarrhea,
+i. Inform HCP of symptoms of a febrile respiratory illness, febrile rash) are
+respiratory infection when they first routinely encountered in outpatient settings
+register for care, and deserve appropriate triage. Facilities should
+develop and implement systems for early detection
+ii. Cover their mouths/noses when
+and management of potentially infectious patients
+coughing or sneezing,
+at initial points of entry to the facility. To the
+iii. Use and dispose of tissues, extent possible, this includes prompt placement
+of such patients into a single-patient room and a
+
+[PDF_PAGE_0015]
+systematic approach to transfer when appropriate. to reprocessing of medical devices, can be found
+When arranging for patient transfer, facilities in CDC’s Steps for Evaluating and Infection
+should inform the transporting agency and the Control Breach (available at: http://www.cdc.
+accepting facility of the suspected infection type. gov/hai/outbreaks/steps_for_eval_IC_breach.
+html). In addition, for circumstances warranting
+Additional information related to Transmission- patient notification, CDC has developed a Patient
+Based Precautions (contact precautions, droplet Notification Toolkit (available at: http://www.
+precautions and airborne precautions) can be found cdc.gov/injectionsafety/pntoolkit/index.html) to
+in the 2007 Guideline for Isolation Precautions assist healthcare facilities with conducting a patient
+(available at: http://www.cdc.gov/hicpac/pdf/ notification.
+isolation/Isolation2007.pdf). Recommendations
+regarding management of multidrug-resistant Conclusions
+organisms can be found in the Guideline for the The recommendations described in the preceding
+Management of Multidrug-Resistant Organisms document represent the absolute minimum
+in Healthcare Settings, 2006 (available at: infection prevention expectations for safe care
+http://www.cdc.gov/hicpac/pdf/guidelines/ in outpatient (ambulatory care) settings. This
+MDROGuideline2006.pdf) guidance is not all-encompassing. Facilities and
+HCP are encouraged to refer to the original source
+Risk Assessment documents, which provide more detailed guidance
+Facilities are encouraged to use the Infection and references for the information included in
+Prevention Checklist for Outpatient Settings this document.
+(Appendix A), a companion to the summary
+guide, to periodically assess practices in their
+facility and ensure they are meeting the minimum
+expectations for safe care. In the course of auditing
+practices, facilities may identify lapses in infection
+control. If such lapses are identified, efforts should
+be made to correct the practices, appropriately
+educate HCP (if applicable), and determine why
+the correct practice was not being performed. In
+addition, consideration should also be made for
+determining the risk posed to patients by the
+deficient practices. Certain infection control
+lapses (e.g., reuse of syringes on more than one
+patient or to access a medication container that
+is used for subsequent patients; reuse of lancets)
+have resulted in bloodborne pathogen transmission
+and should be halted immediately. Identification
+of such lapses warrants immediate consultation
+with the state or local health department and
+appropriate notification and testing of potentially
+affected patients. Additional resources describing
+approaches to evaluation and management of
+infection control breaches identified in healthcare
+settings, including those involving lapses related
+
+[PDF_PAGE_0017]
+CDC Website on preventing the spread of
+influenza in health care facilities:
+http://www.cdc.gov/flu/professionals/
+infectioncontrol/
+CDC Website on Recommended Vaccines for
+Healthcare Workers:
+http://www.cdc.gov/vaccines/adults/rec-vac/hcw.
+html
+CDC Website on Guidance for the Selection
+and Use of Personal Protective Equipment in
+Healthcare Settings:
+http://www.cdc.gov/HAI/prevent/ppe.html
+CDC Website on Steps for Evaluating an Infection
+Control Breach:
+http://www.cdc.gov/hai/outbreaks/steps_for_eval_
+IC_breach.html
+CDC Healthcare-Associated Infection Outbreak
+Investigation Toolkit:
+http://www.cdc.gov/hai/outbreaks/
+outbreaktoolkit.html
+CDC Patient Notification Toolkit:
+http://www.cdc.gov/injectionsafety/pntoolkit/
+index.html
+CDC Resources for Antibiotic Stewardship:
+http://www.cdc.gov/getsmart/
+
+[PDF_PAGE_0019]
+APPENDIX A: INFECTION PREVENTION CHECKLIST
+FOR OUTPATIENT SETTINGS
+This checklist is a companion to the Guide to Infection Prevention for Outpatient Settings: Minimum
+Expectations for Safe Care and is intended to assist in the assessment of infection control programs and
+practices in outpatient settings. The checklist should be used:
+1. To ensure that the facility has appropriate infection prevention policies and procedures in place and
+supplies to allow healthcare personnel (HCP) to provide safe care.
+2. To systematically assess personnel adherence to correct infection prevention practices. In order to
+complete the assessment, direct observation of infection control practices will be necessary.
+Providers using this checklist should identify all procedures performed in their facility and refer to
+appropriate sections to conduct their evaluation. Certain sections may not apply (e.g., some settings may
+not perform sterilization or high-level disinfection). If the answer to any of the listed questions is No,
+efforts should be made to correct the practice, appropriately educate HCP (if applicable), and determine
+why the correct practice was not being performed. Consideration should also be made for determining the
+risk posed to patients by the deficient practice. Certain infection control lapses (e.g., re-use of syringes on
+more than one patient or to access a medication container that is used for subsequent patients; re-use of
+lancets) have resulted in bloodborne pathogen transmission and should be halted immediately. Identification
+of such lapses warrants immediate consultation with the state or local health department and appropriate
+notification and testing of potentially affected patients.
+Overview
+Section 1: Facility Demographics
+Section 2: Infection Control Program and Infrastructure
+Section 3: Direct Observation of Facility Practices
+Section 4: Infection Control Guidelines and Other Resources
+
+[PDF_PAGE_0020]
+Infection Control Domains for Gap Assessment
+I. Infection Control Program and Infrastructure
+II. Infection Control Training and Competency
+III. Healthcare Personnel Safety
+IV. Surveillance and Disease Reporting
+V.a/b. Hand Hygiene
+VI.a/b. Personal Protective Equipment (PPE)
+VII.a/b. Injection Safety (if applicable)
+VIII.a/b. Respiratory Hygiene/Cough Etiquette
+IX.a/b. Point-of-Care Testing (if applicable)
+X.a/b. Environmental Cleaning
+XI.a/b. Device Reprocessing
+XII. Sterilization of Reusable Devices (if applicable)
+XIII. High-level Disinfection of Reusable Devices (if applicable)
+
+[PDF_PAGE_0029]
+X.a. Environmental Cleaning (continued) – Operating room
+For the purposes of this checklist, an operating room is defined as a patient care area that met the
+Facilities Guidelines Institute’s (FGI) or American Institute of Architects’ (AIA) criteria for an operating room
+when it was constructed or renovated. This is the same definition that is used in the National Healthcare
+Safety Network’s Procedure-associated Module for the SSI Event (http://www.cdc.gov/nhsn/pdfs/
+pscmanual/9pscssicurrent.pdf)
+If the facility does not have an operating room check O Not Applicable here and skip to section XI.a.
+Device Reprocessing.
+XI.a. Device Reprocessing
+The following basic information allows for a general assessment of policies and procedures related to
+reprocessing of reusable medical devices. Outpatient facilities that are performing on-site sterilization or
+high-level disinfection of reusable medical devices should refer to the more detailed checklists in separate
+sections of this document devoted to those issues.
+Categories of Medical Devices:
+• Critical items (e.g., surgical instruments) are objects that enter sterile tissue or the vascular system and
+must be sterile prior to use (see Sterilization Section).
+• Semi-critical items (e.g., endoscopes for upper endoscopy and colonoscopy, vaginal probes) are objects
+that contact mucous membranes or non-intact skin and require, at a minimum, high-level disinfection
+prior to reuse (see High-level Disinfection Section).
+• Non-critical items (e.g., blood pressure cuffs) are objects that may come in contact with intact skin
+but not mucous membranes and should undergo cleaning and low- or intermediate-level disinfection
+depending on the nature and degree of contamination.
+
+[PDF_PAGE_0040]
+XIII. High-Level Disinfection of Reusable Devices (continued)
+Section 4: Infection Control Guidelines and Other Resources
+• General Infection Prevention
+❑ CDC/HICPAC Guidelines and recommendations:
+http://www.cdc.gov/HAI/prevent/prevent_pubs.html
+• Healthcare Personnel Safety
+❑ Guideline for Infection Control in Healthcare Personnel: http://www.cdc.gov/hicpac/pdf/
+InfectControl98.pdf
+❑ Immunization of HealthCare Personnel: http://www.cdc.gov/vaccines/spec-grps/hcw.htm
+❑ Occupational Safety & Health Administration (OSHA) Bloodborne Pathogens and
+Needlestick Prevention Standard: http://www.osha.gov/SLTC/bloodbornepathogens/index.
+html
+❑ OSHA Respiratory Protection Standard: https://www.osha.gov/pls/oshaweb/owadisp.show_
+document?p_id=12716&p_table=STANDARDS
+❑ OSHA Respirator Fit Testing: https://www.osha.gov/video/respiratory_protection/fittesting_
+transcript.html
+
+[PDF_PAGE_0041]
+• Hand Hygiene
+❑ Guideline for Hand Hygiene in Healthcare Settings:
+http://www.cdc.gov/mmwr/PDF/rr/rr5116.pdf
+❑ Hand Hygiene in Healthcare Settings: http://www.cdc.gov/handhygiene/
+❑ Examples of tools that can be used to conduct a formal audit of hand hygiene practices:
+– http://www.jointcommission.org/assets/1/18/hh_monograph.pdf
+– http://compepi.cs.uiowa.edu/index.php/Research/IScrub
+• Personal Protective Equipment
+❑ 2007 Guidelines for Isolation Precautions: Preventing Transmission of Infectious Agents in
+Healthcare Settings: http://www.cdc.gov/hicpac/pdf/isolation/Isolation2007.pdf
+❑ Guidance for the Selection and Use of Personal Protective Equipment in Healthcare Settings:
+http://www.cdc.gov/HAI/prevent/ppe.html
+• Injection Safety
+❑ 2007 Guidelines for Isolation Precautions: Preventing Transmission of Infectious Agents in
+Healthcare Settings: http://www.cdc.gov/hicpac/pdf/isolation/Isolation2007.pdf
+❑ CDC Injection Safety Web Materials: http://www.cdc.gov/injectionsafety/
+❑ CDC training video and related Safe Injection Practices Campaign materials:
+http://www.oneandonlycampaign.org/
+• Respiratory Hygiene/Cough Etiquette
+❑ 2007 Guidelines for Isolation Precautions: Preventing Transmission of Infectious Agents in
+Healthcare Settings: http://www.cdc.gov/hicpac/pdf/isolation/Isolation2007.pdf
+❑ Recommendations for preventing the spread of influenza:
+http://www.cdc.gov/flu/professionals/infectioncontrol/
+• Environmental Cleaning
+❑ Guidelines for Environmental Infection Control in Healthcare Facilities:
+http://www.cdc.gov/hicpac/pdf/guidelines/eic_in_HCF_03.pdf
+❑ Options for Evaluating Environmental Infection Control:
+http://www.cdc.gov/HAI/toolkits/Evaluating-Environmental-Cleaning.html
+• Equipment Reprocessing
+❑ Guideline for Disinfection and Sterilization in Healthcare Facilities:
+http://www.cdc.gov/hicpac/pdf/guidelines/Disinfection_Nov_2008.pdf
+❑ FDA regulations on reprocessing of single-use devices: http://www.fda.gov/MedicalDevices/
+DeviceRegulationandGuidance/GuidanceDocuments/ucm071434
+
+[PDF_PAGE_0042]
+• Point-of-Care Testing
+❑ Infection Prevention during Blood Glucose Monitoring and Insulin Administration:
+http://www.cdc.gov/injectionsafety/blood-glucose-monitoring.html
+❑ Frequently Asked Questions (FAQs) regarding Assisted Blood Glucose Monitoring and Insulin
+Administration: http://www.cdc.gov/injectionsafety/providers/blood-glucose-monitoring_faqs.html
+• Resources to assist with evaluation and response to breaches in infection control
+❑ Patel PR, Srinivasan A, Perz JF. Developing a broader approach to management of infection control
+breaches in health care settings. Am J Infect Control. 2008 Dec;36(10);685-90
+❑ Steps for Evaluating an Infection Control Breach: http://www.cdc.gov/hai/outbreaks/steps_for_
+eval_IC_breach.html
+❑ Patient Notification Toolkit: http://www.cdc.gov/injectionsafety/pntoolkit/index.html
+• Antibiotic Stewardship
+❑ Get Smart Programs & Observances: http://www.cdc.gov/getsmart/
+

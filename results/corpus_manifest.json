@@ -1,0 +1,4265 @@
+{
+  "status": "cleaned_corpus_with_sampled_review",
+  "source_documents": [
+    {
+      "doc_id": "CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS",
+      "original_filename": "GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.pdf",
+      "title": "Guide to Infection Prevention For Outpatient Settings: Minimum Expectations for Safe Care",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "9a37f4c924f89496a472dfbdde89132652a14ce70ad73c9bf78243dac32bf4a5",
+      "pdf_pages": 44,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/CDC/GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.pdf"
+    },
+    {
+      "doc_id": "CDC__Infection_Control_HealthCar_Proff",
+      "original_filename": "Infection_Control_HealthCar_Proff.pdf",
+      "title": "Infection Control in Healthcare Personnel: Epidemiology and Control of Selected Infections Transmitted Among Healthcare Personnel and Patients",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "969bed2072c560a14354524d234a20467e6549150349325246e46b2133a78383",
+      "pdf_pages": 82,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/CDC/Infection_Control_HealthCar_Proff.pdf"
+    },
+    {
+      "doc_id": "CDC__Recommendations_TB_Treatement",
+      "original_filename": "Recommendations_TB_Treatement.pdf",
+      "title": "Essential components of a public health tuberculosis prevention, control, and elimination program: recommendations of the Advisory Council for the Elimination of Tuberculosis and the National Tuberculosis Controllers Association ",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "feb36f3c553620dff99d66db98254f0610a2bf42a0a63b570bc737ba9c661e39",
+      "pdf_pages": 32,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/CDC/Recommendations_TB_Treatement.pdf"
+    },
+    {
+      "doc_id": "ICMR__1726567245_diabetes_mellitus_type_2",
+      "original_filename": "1726567245_diabetes_mellitus_type_2.pdf",
+      "title": "ICMR Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 2",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "bcad0bfca7c2ec3a10a9b695cec7b1f2f91881bad01d05d0ed3c94925ad820fb",
+      "pdf_pages": 1,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/1726567245_diabetes_mellitus_type_2.pdf"
+    },
+    {
+      "doc_id": "ICMR__1726567249_diabetes_mellitus_type_1",
+      "original_filename": "1726567249_diabetes_mellitus_type_1.pdf",
+      "title": "ICMR Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 1",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "cc3dc5bc01a0a70ef2ae591c334aa7381858bc5350022c59be5f6dd61a3f2263",
+      "pdf_pages": 1,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/1726567249_diabetes_mellitus_type_1.pdf"
+    },
+    {
+      "doc_id": "ICMR__1733214641_endocrinology",
+      "original_filename": "1733214641_endocrinology.pdf",
+      "title": null,
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "04ff0b4e016abfd6253c16405e920b9c44997cbbf5eea8fc6e702164181a9a99",
+      "pdf_pages": 18,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/1733214641_endocrinology.pdf"
+    },
+    {
+      "doc_id": "ICMR__1778941063_hypertensioninadults_final",
+      "original_filename": "1778941063_hypertensioninadults_final.pdf",
+      "title": "HYPERTENSION IN ADULTS_Final",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "bffc8acfa65ce92ec2d9bb914f8232b397603b8c1b0a30f1906261492a0f2ab0",
+      "pdf_pages": 1,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/1778941063_hypertensioninadults_final.pdf"
+    },
+    {
+      "doc_id": "ICMR__ICMR_GuidelinesType2diabetes2018_0_1",
+      "original_filename": "ICMR_GuidelinesType2diabetes2018_0 (1).pdf",
+      "title": null,
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "d2dfa8e147e9f047bf11ff7b956a20ed67a034bda36cdf8d22ff4ff113d49d57",
+      "pdf_pages": 82,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/ICMR_GuidelinesType2diabetes2018_0 (1).pdf"
+    },
+    {
+      "doc_id": "ICMR__ICMR_GuidelinesType2diabetes2018_0",
+      "original_filename": "ICMR_GuidelinesType2diabetes2018_0.pdf",
+      "title": null,
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "d2dfa8e147e9f047bf11ff7b956a20ed67a034bda36cdf8d22ff4ff113d49d57",
+      "pdf_pages": 82,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/ICMR_GuidelinesType2diabetes2018_0.pdf"
+    },
+    {
+      "doc_id": "ICMR__STW_Vol_3_2022",
+      "original_filename": "STW_Vol_3_2022.pdf",
+      "title": "Standard Treatment Workflows of India, Vol. 3, 2022",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+      "pdf_pages": 80,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/ICMR/STW_Vol_3_2022.pdf"
+    },
+    {
+      "doc_id": "NICE__pneumonia-diagnosis-and-management-pdf-66144010347205",
+      "original_filename": "pneumonia-diagnosis-and-management-pdf-66144010347205.pdf",
+      "title": "Pneumonia: diagnosis and management",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "3d79412fb9bfe8ab8f9ca112d7d6ada4d224f145366b7854123a903cd14ae5bf",
+      "pdf_pages": 61,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/NICE/pneumonia-diagnosis-and-management-pdf-66144010347205.pdf"
+    },
+    {
+      "doc_id": "NICE__pneumonia-diagnosis-and-management-pdf-nextVersion",
+      "original_filename": "pneumonia-diagnosis-and-management-pdf-nextVersion.pdf",
+      "title": "NG250 Pneumonia: diagnosis and management: Methods 02/09/2025",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "3fd71fa0f2b2aebed97ae86643c6702bfdb3a0b3a3fc597c7d92b8367406376d",
+      "pdf_pages": 19,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/NICE/pneumonia-diagnosis-and-management-pdf-nextVersion.pdf"
+    },
+    {
+      "doc_id": "WHO__guidelines_on_TB",
+      "original_filename": "guidelines_on_TB.pdf",
+      "title": "WHO consolidated guidelines on tuberculosis. Module 4: treatment and care",
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "a6092c81773c72f3b344b5e1d2abfe695c11ccbc726f8d4e65766b55c5b8a3fd",
+      "pdf_pages": 544,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/WHO/guidelines_on_TB.pdf"
+    },
+    {
+      "doc_id": "WHO__guidelines_on_TB_Module6",
+      "original_filename": "guidelines_on_TB_Module6.pdf",
+      "title": null,
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "32b6c2efc1acb1d033a01355dbe785380b67b60c7ab85c569b155d0505015a0a",
+      "pdf_pages": 150,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/WHO/guidelines_on_TB_Module6.pdf"
+    },
+    {
+      "doc_id": "WHO__HypertensionInAdults-eng",
+      "original_filename": "HypertensionInAdults-eng.pdf",
+      "title": null,
+      "doi": null,
+      "publication_year": null,
+      "study_type": "healthcare guidance document",
+      "population": "varies by source",
+      "original_sha256": "57f6376d5c9bc4ea6c44873625547c8a5443d5a6ad8c8c422733681563db05fb",
+      "pdf_pages": 61,
+      "source_url": null,
+      "license_statement": "Check the source PDF for reuse terms.",
+      "layout_profile": {
+        "method": "word geometry and page-level checks"
+      },
+      "source_path": "raw_pdfs/WHO/HypertensionInAdults-eng.pdf"
+    }
+  ],
+  "retained_doc_ids": [
+    "CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS",
+    "CDC__Infection_Control_HealthCar_Proff",
+    "CDC__Recommendations_TB_Treatement",
+    "ICMR__ICMR_GuidelinesType2diabetes2018_0",
+    "NICE__pneumonia-diagnosis-and-management-pdf-66144010347205",
+    "NICE__pneumonia-diagnosis-and-management-pdf-nextVersion",
+    "WHO__HypertensionInAdults-eng",
+    "WHO__guidelines_on_TB",
+    "WHO__guidelines_on_TB_Module6"
+  ],
+  "cleaned_files": {
+    "CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS": {
+      "cleaned_sha256": "a4f2845cd65c65a3b99ac9ae7c30db058f7dbbb1773111a371562d18313d5c3b",
+      "page_spans": [
+        {
+          "pdf_page_number": 4,
+          "start_char": 16,
+          "end_char": 1154
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 1172,
+          "end_char": 4136
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 4154,
+          "end_char": 7806
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 7824,
+          "end_char": 11102
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 11120,
+          "end_char": 14184
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 14202,
+          "end_char": 17789
+        },
+        {
+          "pdf_page_number": 12,
+          "start_char": 17807,
+          "end_char": 20976
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 20994,
+          "end_char": 24262
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 24280,
+          "end_char": 27414
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 27432,
+          "end_char": 30297
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 30315,
+          "end_char": 31121
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 31139,
+          "end_char": 33068
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 33086,
+          "end_char": 33673
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 33691,
+          "end_char": 35425
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 35443,
+          "end_char": 36317
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 36335,
+          "end_char": 38363
+        },
+        {
+          "pdf_page_number": 42,
+          "start_char": 38381,
+          "end_char": 39296
+        }
+      ]
+    },
+    "CDC__Infection_Control_HealthCar_Proff": {
+      "cleaned_sha256": "32bddb838832d5a40abbbaea1b8312272cc32fcbb120d4f01754aca67bc363f6",
+      "page_spans": [
+        {
+          "pdf_page_number": 1,
+          "start_char": 16,
+          "end_char": 2950
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 2968,
+          "end_char": 4787
+        },
+        {
+          "pdf_page_number": 6,
+          "start_char": 4805,
+          "end_char": 7899
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 7917,
+          "end_char": 11418
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 11436,
+          "end_char": 15258
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 15276,
+          "end_char": 18894
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 18912,
+          "end_char": 20374
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 20392,
+          "end_char": 23257
+        },
+        {
+          "pdf_page_number": 12,
+          "start_char": 23275,
+          "end_char": 24200
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 24218,
+          "end_char": 26108
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 26126,
+          "end_char": 29400
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 29418,
+          "end_char": 30803
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 30821,
+          "end_char": 33628
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 33646,
+          "end_char": 37227
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 37245,
+          "end_char": 38631
+        },
+        {
+          "pdf_page_number": 22,
+          "start_char": 38649,
+          "end_char": 38801
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 38819,
+          "end_char": 41769
+        },
+        {
+          "pdf_page_number": 24,
+          "start_char": 41787,
+          "end_char": 44694
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 44712,
+          "end_char": 44999
+        },
+        {
+          "pdf_page_number": 27,
+          "start_char": 45017,
+          "end_char": 48064
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 48082,
+          "end_char": 51586
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 51604,
+          "end_char": 52451
+        },
+        {
+          "pdf_page_number": 30,
+          "start_char": 52469,
+          "end_char": 54267
+        },
+        {
+          "pdf_page_number": 31,
+          "start_char": 54285,
+          "end_char": 57394
+        },
+        {
+          "pdf_page_number": 32,
+          "start_char": 57412,
+          "end_char": 60226
+        },
+        {
+          "pdf_page_number": 34,
+          "start_char": 60244,
+          "end_char": 63127
+        },
+        {
+          "pdf_page_number": 35,
+          "start_char": 63145,
+          "end_char": 66033
+        },
+        {
+          "pdf_page_number": 36,
+          "start_char": 66051,
+          "end_char": 69202
+        },
+        {
+          "pdf_page_number": 37,
+          "start_char": 69220,
+          "end_char": 71925
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 71943,
+          "end_char": 72574
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 72592,
+          "end_char": 75625
+        },
+        {
+          "pdf_page_number": 42,
+          "start_char": 75643,
+          "end_char": 79345
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 79363,
+          "end_char": 81121
+        },
+        {
+          "pdf_page_number": 45,
+          "start_char": 81139,
+          "end_char": 84175
+        },
+        {
+          "pdf_page_number": 46,
+          "start_char": 84193,
+          "end_char": 86509
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 86527,
+          "end_char": 86790
+        },
+        {
+          "pdf_page_number": 50,
+          "start_char": 86808,
+          "end_char": 90162
+        },
+        {
+          "pdf_page_number": 51,
+          "start_char": 90180,
+          "end_char": 94206
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 94224,
+          "end_char": 97322
+        },
+        {
+          "pdf_page_number": 53,
+          "start_char": 97340,
+          "end_char": 98174
+        },
+        {
+          "pdf_page_number": 54,
+          "start_char": 98192,
+          "end_char": 102346
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 102364,
+          "end_char": 104058
+        },
+        {
+          "pdf_page_number": 56,
+          "start_char": 104076,
+          "end_char": 107724
+        },
+        {
+          "pdf_page_number": 81,
+          "start_char": 107742,
+          "end_char": 112010
+        },
+        {
+          "pdf_page_number": 82,
+          "start_char": 112028,
+          "end_char": 116239
+        }
+      ]
+    },
+    "CDC__Recommendations_TB_Treatement": {
+      "cleaned_sha256": "9c26f3abb90c25d5a651b6253a58eaac0b88f9d4ae3b4b4f978b8e87dd36682c",
+      "page_spans": [
+        {
+          "pdf_page_number": 1,
+          "start_char": 16,
+          "end_char": 430
+        },
+        {
+          "pdf_page_number": 3,
+          "start_char": 448,
+          "end_char": 5177
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 5195,
+          "end_char": 10609
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 10627,
+          "end_char": 15660
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 15678,
+          "end_char": 20875
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 20893,
+          "end_char": 26635
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 26653,
+          "end_char": 31894
+        },
+        {
+          "pdf_page_number": 12,
+          "start_char": 31912,
+          "end_char": 37345
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 37363,
+          "end_char": 42512
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 42530,
+          "end_char": 47856
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 47874,
+          "end_char": 53321
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 53339,
+          "end_char": 58035
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 58053,
+          "end_char": 63111
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 63129,
+          "end_char": 68696
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 68714,
+          "end_char": 74119
+        },
+        {
+          "pdf_page_number": 21,
+          "start_char": 74137,
+          "end_char": 79612
+        },
+        {
+          "pdf_page_number": 22,
+          "start_char": 79630,
+          "end_char": 85313
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 85331,
+          "end_char": 90811
+        },
+        {
+          "pdf_page_number": 24,
+          "start_char": 90829,
+          "end_char": 95761
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 95779,
+          "end_char": 100544
+        },
+        {
+          "pdf_page_number": 26,
+          "start_char": 100562,
+          "end_char": 106325
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 106343,
+          "end_char": 111100
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 111118,
+          "end_char": 116249
+        },
+        {
+          "pdf_page_number": 32,
+          "start_char": 116267,
+          "end_char": 117714
+        }
+      ]
+    },
+    "ICMR__ICMR_GuidelinesType2diabetes2018_0": {
+      "cleaned_sha256": "69adb7980e3bfa893c2739d27481b925e2dbb0ee74b954689327c8fde6aa52bb",
+      "page_spans": [
+        {
+          "pdf_page_number": 2,
+          "start_char": 16,
+          "end_char": 140
+        },
+        {
+          "pdf_page_number": 3,
+          "start_char": 158,
+          "end_char": 791
+        },
+        {
+          "pdf_page_number": 4,
+          "start_char": 809,
+          "end_char": 1769
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 1787,
+          "end_char": 2394
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 2412,
+          "end_char": 2560
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 2578,
+          "end_char": 5407
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 5425,
+          "end_char": 6781
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 6799,
+          "end_char": 8174
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 8192,
+          "end_char": 9821
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 9839,
+          "end_char": 11410
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 11428,
+          "end_char": 11914
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 11932,
+          "end_char": 13019
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 13037,
+          "end_char": 13518
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 13536,
+          "end_char": 14955
+        },
+        {
+          "pdf_page_number": 24,
+          "start_char": 14973,
+          "end_char": 16204
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 16222,
+          "end_char": 17350
+        },
+        {
+          "pdf_page_number": 26,
+          "start_char": 17368,
+          "end_char": 19180
+        },
+        {
+          "pdf_page_number": 27,
+          "start_char": 19198,
+          "end_char": 20453
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 20471,
+          "end_char": 22273
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 22291,
+          "end_char": 23903
+        },
+        {
+          "pdf_page_number": 30,
+          "start_char": 23921,
+          "end_char": 25456
+        },
+        {
+          "pdf_page_number": 31,
+          "start_char": 25474,
+          "end_char": 26624
+        },
+        {
+          "pdf_page_number": 32,
+          "start_char": 26642,
+          "end_char": 27440
+        },
+        {
+          "pdf_page_number": 37,
+          "start_char": 27458,
+          "end_char": 29154
+        },
+        {
+          "pdf_page_number": 38,
+          "start_char": 29172,
+          "end_char": 30731
+        },
+        {
+          "pdf_page_number": 39,
+          "start_char": 30749,
+          "end_char": 31708
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 31726,
+          "end_char": 33600
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 33618,
+          "end_char": 34909
+        },
+        {
+          "pdf_page_number": 42,
+          "start_char": 34927,
+          "end_char": 36280
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 36298,
+          "end_char": 38136
+        },
+        {
+          "pdf_page_number": 44,
+          "start_char": 38154,
+          "end_char": 39654
+        },
+        {
+          "pdf_page_number": 47,
+          "start_char": 39672,
+          "end_char": 41797
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 41815,
+          "end_char": 43116
+        },
+        {
+          "pdf_page_number": 49,
+          "start_char": 43134,
+          "end_char": 44412
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 44430,
+          "end_char": 45838
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 45856,
+          "end_char": 47426
+        },
+        {
+          "pdf_page_number": 57,
+          "start_char": 47444,
+          "end_char": 48743
+        },
+        {
+          "pdf_page_number": 58,
+          "start_char": 48761,
+          "end_char": 50609
+        },
+        {
+          "pdf_page_number": 59,
+          "start_char": 50627,
+          "end_char": 51497
+        },
+        {
+          "pdf_page_number": 60,
+          "start_char": 51515,
+          "end_char": 52509
+        },
+        {
+          "pdf_page_number": 61,
+          "start_char": 52527,
+          "end_char": 53745
+        },
+        {
+          "pdf_page_number": 63,
+          "start_char": 53763,
+          "end_char": 55844
+        },
+        {
+          "pdf_page_number": 64,
+          "start_char": 55862,
+          "end_char": 56947
+        },
+        {
+          "pdf_page_number": 65,
+          "start_char": 56965,
+          "end_char": 58606
+        },
+        {
+          "pdf_page_number": 66,
+          "start_char": 58624,
+          "end_char": 59927
+        },
+        {
+          "pdf_page_number": 68,
+          "start_char": 59945,
+          "end_char": 61138
+        },
+        {
+          "pdf_page_number": 70,
+          "start_char": 61156,
+          "end_char": 62355
+        },
+        {
+          "pdf_page_number": 72,
+          "start_char": 62373,
+          "end_char": 63514
+        },
+        {
+          "pdf_page_number": 73,
+          "start_char": 63532,
+          "end_char": 65012
+        },
+        {
+          "pdf_page_number": 74,
+          "start_char": 65030,
+          "end_char": 66308
+        },
+        {
+          "pdf_page_number": 75,
+          "start_char": 66326,
+          "end_char": 66763
+        },
+        {
+          "pdf_page_number": 76,
+          "start_char": 66781,
+          "end_char": 68286
+        },
+        {
+          "pdf_page_number": 77,
+          "start_char": 68304,
+          "end_char": 69826
+        },
+        {
+          "pdf_page_number": 78,
+          "start_char": 69844,
+          "end_char": 71444
+        },
+        {
+          "pdf_page_number": 79,
+          "start_char": 71462,
+          "end_char": 73363
+        },
+        {
+          "pdf_page_number": 80,
+          "start_char": 73381,
+          "end_char": 74842
+        },
+        {
+          "pdf_page_number": 81,
+          "start_char": 74860,
+          "end_char": 75500
+        },
+        {
+          "pdf_page_number": 82,
+          "start_char": 75518,
+          "end_char": 76130
+        }
+      ]
+    },
+    "NICE__pneumonia-diagnosis-and-management-pdf-66144010347205": {
+      "cleaned_sha256": "df2fed07af9f93b52b7621997a78335823d593f552cb1c19f5bacc026f818491",
+      "page_spans": [
+        {
+          "pdf_page_number": 1,
+          "start_char": 16,
+          "end_char": 253
+        },
+        {
+          "pdf_page_number": 2,
+          "start_char": 271,
+          "end_char": 2012
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 2030,
+          "end_char": 2219
+        },
+        {
+          "pdf_page_number": 6,
+          "start_char": 2237,
+          "end_char": 2392
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 2410,
+          "end_char": 3867
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 3885,
+          "end_char": 5235
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 5253,
+          "end_char": 6709
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 6727,
+          "end_char": 8139
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 8157,
+          "end_char": 9507
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 9525,
+          "end_char": 11047
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 11065,
+          "end_char": 12822
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 12840,
+          "end_char": 14426
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 14444,
+          "end_char": 15963
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 15981,
+          "end_char": 17000
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 17018,
+          "end_char": 18569
+        },
+        {
+          "pdf_page_number": 26,
+          "start_char": 18587,
+          "end_char": 20199
+        },
+        {
+          "pdf_page_number": 34,
+          "start_char": 20217,
+          "end_char": 22000
+        },
+        {
+          "pdf_page_number": 35,
+          "start_char": 22018,
+          "end_char": 23534
+        },
+        {
+          "pdf_page_number": 36,
+          "start_char": 23552,
+          "end_char": 25122
+        },
+        {
+          "pdf_page_number": 37,
+          "start_char": 25140,
+          "end_char": 26477
+        },
+        {
+          "pdf_page_number": 38,
+          "start_char": 26495,
+          "end_char": 28151
+        },
+        {
+          "pdf_page_number": 39,
+          "start_char": 28169,
+          "end_char": 29514
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 29532,
+          "end_char": 31749
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 31767,
+          "end_char": 33730
+        },
+        {
+          "pdf_page_number": 42,
+          "start_char": 33748,
+          "end_char": 34248
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 34266,
+          "end_char": 35687
+        },
+        {
+          "pdf_page_number": 44,
+          "start_char": 35705,
+          "end_char": 37145
+        },
+        {
+          "pdf_page_number": 45,
+          "start_char": 37163,
+          "end_char": 39284
+        },
+        {
+          "pdf_page_number": 46,
+          "start_char": 39302,
+          "end_char": 41193
+        },
+        {
+          "pdf_page_number": 47,
+          "start_char": 41211,
+          "end_char": 43331
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 43349,
+          "end_char": 45659
+        },
+        {
+          "pdf_page_number": 49,
+          "start_char": 45677,
+          "end_char": 48409
+        },
+        {
+          "pdf_page_number": 50,
+          "start_char": 48427,
+          "end_char": 50432
+        },
+        {
+          "pdf_page_number": 51,
+          "start_char": 50450,
+          "end_char": 52867
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 52885,
+          "end_char": 55006
+        },
+        {
+          "pdf_page_number": 53,
+          "start_char": 55024,
+          "end_char": 56994
+        },
+        {
+          "pdf_page_number": 54,
+          "start_char": 57012,
+          "end_char": 59640
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 59658,
+          "end_char": 61717
+        },
+        {
+          "pdf_page_number": 56,
+          "start_char": 61735,
+          "end_char": 63961
+        },
+        {
+          "pdf_page_number": 57,
+          "start_char": 63979,
+          "end_char": 66198
+        },
+        {
+          "pdf_page_number": 58,
+          "start_char": 66216,
+          "end_char": 67686
+        },
+        {
+          "pdf_page_number": 59,
+          "start_char": 67704,
+          "end_char": 69349
+        },
+        {
+          "pdf_page_number": 60,
+          "start_char": 69367,
+          "end_char": 70072
+        },
+        {
+          "pdf_page_number": 61,
+          "start_char": 70090,
+          "end_char": 71312
+        }
+      ]
+    },
+    "NICE__pneumonia-diagnosis-and-management-pdf-nextVersion": {
+      "cleaned_sha256": "a70f8e3793d2290ebc9f8e9b5d59557a60d49c31a75f8e12d8820d71a6ad1d48",
+      "page_spans": [
+        {
+          "pdf_page_number": 1,
+          "start_char": 16,
+          "end_char": 265
+        },
+        {
+          "pdf_page_number": 3,
+          "start_char": 283,
+          "end_char": 1873
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 1891,
+          "end_char": 3087
+        },
+        {
+          "pdf_page_number": 6,
+          "start_char": 3105,
+          "end_char": 5306
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 5324,
+          "end_char": 8503
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 8521,
+          "end_char": 11696
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 11714,
+          "end_char": 14654
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 14672,
+          "end_char": 17428
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 17446,
+          "end_char": 18591
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 18609,
+          "end_char": 21588
+        }
+      ]
+    },
+    "WHO__HypertensionInAdults-eng": {
+      "cleaned_sha256": "59c15a6c6f12dab38365629cbfaf0c337b72a959bb150fa509b6f2fd41ed0b4f",
+      "page_spans": [
+        {
+          "pdf_page_number": 4,
+          "start_char": 16,
+          "end_char": 3389
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 3407,
+          "end_char": 4991
+        },
+        {
+          "pdf_page_number": 6,
+          "start_char": 5009,
+          "end_char": 5476
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 5494,
+          "end_char": 8308
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 8326,
+          "end_char": 9574
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 9592,
+          "end_char": 12819
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 12837,
+          "end_char": 15146
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 15164,
+          "end_char": 16359
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 16377,
+          "end_char": 20418
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 20436,
+          "end_char": 22895
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 22913,
+          "end_char": 25451
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 25469,
+          "end_char": 28911
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 28929,
+          "end_char": 30306
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 30324,
+          "end_char": 32973
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 32991,
+          "end_char": 36541
+        },
+        {
+          "pdf_page_number": 22,
+          "start_char": 36559,
+          "end_char": 40273
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 40291,
+          "end_char": 43968
+        },
+        {
+          "pdf_page_number": 24,
+          "start_char": 43986,
+          "end_char": 47828
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 47846,
+          "end_char": 51502
+        },
+        {
+          "pdf_page_number": 26,
+          "start_char": 51520,
+          "end_char": 56050
+        },
+        {
+          "pdf_page_number": 27,
+          "start_char": 56068,
+          "end_char": 60414
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 60432,
+          "end_char": 63734
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 63752,
+          "end_char": 67253
+        },
+        {
+          "pdf_page_number": 30,
+          "start_char": 67271,
+          "end_char": 71362
+        },
+        {
+          "pdf_page_number": 31,
+          "start_char": 71380,
+          "end_char": 74771
+        },
+        {
+          "pdf_page_number": 32,
+          "start_char": 74789,
+          "end_char": 79032
+        },
+        {
+          "pdf_page_number": 33,
+          "start_char": 79050,
+          "end_char": 82949
+        },
+        {
+          "pdf_page_number": 34,
+          "start_char": 82967,
+          "end_char": 87440
+        },
+        {
+          "pdf_page_number": 35,
+          "start_char": 87458,
+          "end_char": 91156
+        },
+        {
+          "pdf_page_number": 36,
+          "start_char": 91174,
+          "end_char": 93871
+        },
+        {
+          "pdf_page_number": 37,
+          "start_char": 93889,
+          "end_char": 96444
+        },
+        {
+          "pdf_page_number": 38,
+          "start_char": 96462,
+          "end_char": 98212
+        },
+        {
+          "pdf_page_number": 39,
+          "start_char": 98230,
+          "end_char": 99834
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 99852,
+          "end_char": 102186
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 102204,
+          "end_char": 104293
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 104311,
+          "end_char": 107967
+        },
+        {
+          "pdf_page_number": 44,
+          "start_char": 107985,
+          "end_char": 111666
+        },
+        {
+          "pdf_page_number": 45,
+          "start_char": 111684,
+          "end_char": 115382
+        },
+        {
+          "pdf_page_number": 46,
+          "start_char": 115400,
+          "end_char": 119323
+        },
+        {
+          "pdf_page_number": 47,
+          "start_char": 119341,
+          "end_char": 123008
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 123026,
+          "end_char": 125914
+        },
+        {
+          "pdf_page_number": 49,
+          "start_char": 125932,
+          "end_char": 127953
+        },
+        {
+          "pdf_page_number": 50,
+          "start_char": 127971,
+          "end_char": 130616
+        },
+        {
+          "pdf_page_number": 51,
+          "start_char": 130634,
+          "end_char": 133072
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 133090,
+          "end_char": 135318
+        },
+        {
+          "pdf_page_number": 53,
+          "start_char": 135336,
+          "end_char": 135855
+        },
+        {
+          "pdf_page_number": 54,
+          "start_char": 135873,
+          "end_char": 137827
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 137845,
+          "end_char": 138403
+        },
+        {
+          "pdf_page_number": 56,
+          "start_char": 138421,
+          "end_char": 139061
+        },
+        {
+          "pdf_page_number": 57,
+          "start_char": 139079,
+          "end_char": 139507
+        },
+        {
+          "pdf_page_number": 58,
+          "start_char": 139525,
+          "end_char": 140101
+        }
+      ]
+    },
+    "WHO__guidelines_on_TB": {
+      "cleaned_sha256": "273d93d149b208d7fa6fb198ab86f6a4cd3e39def6631579bf36b0fba559be3f",
+      "page_spans": [
+        {
+          "pdf_page_number": 4,
+          "start_char": 16,
+          "end_char": 3474
+        },
+        {
+          "pdf_page_number": 5,
+          "start_char": 3492,
+          "end_char": 4585
+        },
+        {
+          "pdf_page_number": 6,
+          "start_char": 4603,
+          "end_char": 5672
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 5690,
+          "end_char": 7177
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 7195,
+          "end_char": 8528
+        },
+        {
+          "pdf_page_number": 9,
+          "start_char": 8546,
+          "end_char": 9736
+        },
+        {
+          "pdf_page_number": 10,
+          "start_char": 9754,
+          "end_char": 11033
+        },
+        {
+          "pdf_page_number": 11,
+          "start_char": 11051,
+          "end_char": 14392
+        },
+        {
+          "pdf_page_number": 12,
+          "start_char": 14410,
+          "end_char": 18952
+        },
+        {
+          "pdf_page_number": 13,
+          "start_char": 18970,
+          "end_char": 21841
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 21859,
+          "end_char": 25599
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 25617,
+          "end_char": 28289
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 28307,
+          "end_char": 31464
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 31482,
+          "end_char": 34530
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 34548,
+          "end_char": 36532
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 36550,
+          "end_char": 37997
+        },
+        {
+          "pdf_page_number": 27,
+          "start_char": 38015,
+          "end_char": 38619
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 38637,
+          "end_char": 39768
+        },
+        {
+          "pdf_page_number": 31,
+          "start_char": 39786,
+          "end_char": 43308
+        },
+        {
+          "pdf_page_number": 33,
+          "start_char": 43326,
+          "end_char": 46401
+        },
+        {
+          "pdf_page_number": 34,
+          "start_char": 46419,
+          "end_char": 47871
+        },
+        {
+          "pdf_page_number": 35,
+          "start_char": 47889,
+          "end_char": 49247
+        },
+        {
+          "pdf_page_number": 36,
+          "start_char": 49265,
+          "end_char": 53062
+        },
+        {
+          "pdf_page_number": 37,
+          "start_char": 53080,
+          "end_char": 56214
+        },
+        {
+          "pdf_page_number": 38,
+          "start_char": 56232,
+          "end_char": 59450
+        },
+        {
+          "pdf_page_number": 39,
+          "start_char": 59468,
+          "end_char": 62526
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 62544,
+          "end_char": 65853
+        },
+        {
+          "pdf_page_number": 41,
+          "start_char": 65871,
+          "end_char": 68811
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 68829,
+          "end_char": 72300
+        },
+        {
+          "pdf_page_number": 44,
+          "start_char": 72318,
+          "end_char": 77188
+        },
+        {
+          "pdf_page_number": 45,
+          "start_char": 77206,
+          "end_char": 81028
+        },
+        {
+          "pdf_page_number": 46,
+          "start_char": 81046,
+          "end_char": 85229
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 85247,
+          "end_char": 89337
+        },
+        {
+          "pdf_page_number": 49,
+          "start_char": 89355,
+          "end_char": 94450
+        },
+        {
+          "pdf_page_number": 50,
+          "start_char": 94468,
+          "end_char": 98746
+        },
+        {
+          "pdf_page_number": 51,
+          "start_char": 98764,
+          "end_char": 103329
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 103347,
+          "end_char": 106546
+        },
+        {
+          "pdf_page_number": 53,
+          "start_char": 106564,
+          "end_char": 109560
+        },
+        {
+          "pdf_page_number": 54,
+          "start_char": 109578,
+          "end_char": 111858
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 111876,
+          "end_char": 114343
+        },
+        {
+          "pdf_page_number": 56,
+          "start_char": 114361,
+          "end_char": 116813
+        },
+        {
+          "pdf_page_number": 57,
+          "start_char": 116831,
+          "end_char": 121541
+        },
+        {
+          "pdf_page_number": 58,
+          "start_char": 121559,
+          "end_char": 125935
+        },
+        {
+          "pdf_page_number": 59,
+          "start_char": 125953,
+          "end_char": 130055
+        },
+        {
+          "pdf_page_number": 60,
+          "start_char": 130073,
+          "end_char": 133309
+        },
+        {
+          "pdf_page_number": 61,
+          "start_char": 133327,
+          "end_char": 135727
+        },
+        {
+          "pdf_page_number": 62,
+          "start_char": 135745,
+          "end_char": 136977
+        },
+        {
+          "pdf_page_number": 71,
+          "start_char": 136995,
+          "end_char": 141020
+        },
+        {
+          "pdf_page_number": 72,
+          "start_char": 141038,
+          "end_char": 144474
+        },
+        {
+          "pdf_page_number": 73,
+          "start_char": 144492,
+          "end_char": 149446
+        },
+        {
+          "pdf_page_number": 76,
+          "start_char": 149464,
+          "end_char": 151020
+        },
+        {
+          "pdf_page_number": 77,
+          "start_char": 151038,
+          "end_char": 153553
+        },
+        {
+          "pdf_page_number": 80,
+          "start_char": 153571,
+          "end_char": 156757
+        },
+        {
+          "pdf_page_number": 81,
+          "start_char": 156775,
+          "end_char": 159653
+        },
+        {
+          "pdf_page_number": 82,
+          "start_char": 159671,
+          "end_char": 162387
+        },
+        {
+          "pdf_page_number": 83,
+          "start_char": 162405,
+          "end_char": 164587
+        },
+        {
+          "pdf_page_number": 84,
+          "start_char": 164605,
+          "end_char": 168229
+        },
+        {
+          "pdf_page_number": 85,
+          "start_char": 168247,
+          "end_char": 170716
+        },
+        {
+          "pdf_page_number": 87,
+          "start_char": 170734,
+          "end_char": 175229
+        },
+        {
+          "pdf_page_number": 89,
+          "start_char": 175247,
+          "end_char": 178818
+        },
+        {
+          "pdf_page_number": 90,
+          "start_char": 178836,
+          "end_char": 183167
+        },
+        {
+          "pdf_page_number": 91,
+          "start_char": 183185,
+          "end_char": 186967
+        },
+        {
+          "pdf_page_number": 92,
+          "start_char": 186985,
+          "end_char": 190511
+        },
+        {
+          "pdf_page_number": 93,
+          "start_char": 190529,
+          "end_char": 193870
+        },
+        {
+          "pdf_page_number": 94,
+          "start_char": 193888,
+          "end_char": 197231
+        },
+        {
+          "pdf_page_number": 95,
+          "start_char": 197249,
+          "end_char": 200505
+        },
+        {
+          "pdf_page_number": 96,
+          "start_char": 200523,
+          "end_char": 203994
+        },
+        {
+          "pdf_page_number": 97,
+          "start_char": 204012,
+          "end_char": 207615
+        },
+        {
+          "pdf_page_number": 98,
+          "start_char": 207633,
+          "end_char": 211126
+        },
+        {
+          "pdf_page_number": 99,
+          "start_char": 211144,
+          "end_char": 214517
+        },
+        {
+          "pdf_page_number": 100,
+          "start_char": 214535,
+          "end_char": 217945
+        },
+        {
+          "pdf_page_number": 101,
+          "start_char": 217963,
+          "end_char": 221029
+        },
+        {
+          "pdf_page_number": 102,
+          "start_char": 221047,
+          "end_char": 222867
+        },
+        {
+          "pdf_page_number": 103,
+          "start_char": 222885,
+          "end_char": 225551
+        },
+        {
+          "pdf_page_number": 104,
+          "start_char": 225569,
+          "end_char": 227287
+        },
+        {
+          "pdf_page_number": 105,
+          "start_char": 227305,
+          "end_char": 228846
+        },
+        {
+          "pdf_page_number": 106,
+          "start_char": 228864,
+          "end_char": 230425
+        },
+        {
+          "pdf_page_number": 107,
+          "start_char": 230443,
+          "end_char": 233792
+        },
+        {
+          "pdf_page_number": 108,
+          "start_char": 233810,
+          "end_char": 238077
+        },
+        {
+          "pdf_page_number": 109,
+          "start_char": 238095,
+          "end_char": 242411
+        },
+        {
+          "pdf_page_number": 111,
+          "start_char": 242429,
+          "end_char": 243085
+        },
+        {
+          "pdf_page_number": 113,
+          "start_char": 243103,
+          "end_char": 244282
+        },
+        {
+          "pdf_page_number": 114,
+          "start_char": 244300,
+          "end_char": 245731
+        },
+        {
+          "pdf_page_number": 115,
+          "start_char": 245749,
+          "end_char": 249486
+        },
+        {
+          "pdf_page_number": 116,
+          "start_char": 249504,
+          "end_char": 253417
+        },
+        {
+          "pdf_page_number": 117,
+          "start_char": 253435,
+          "end_char": 258044
+        },
+        {
+          "pdf_page_number": 118,
+          "start_char": 258062,
+          "end_char": 261960
+        },
+        {
+          "pdf_page_number": 119,
+          "start_char": 261978,
+          "end_char": 266107
+        },
+        {
+          "pdf_page_number": 121,
+          "start_char": 266125,
+          "end_char": 269808
+        },
+        {
+          "pdf_page_number": 123,
+          "start_char": 269826,
+          "end_char": 271002
+        },
+        {
+          "pdf_page_number": 124,
+          "start_char": 271020,
+          "end_char": 274959
+        },
+        {
+          "pdf_page_number": 125,
+          "start_char": 274977,
+          "end_char": 277861
+        },
+        {
+          "pdf_page_number": 127,
+          "start_char": 277879,
+          "end_char": 280427
+        },
+        {
+          "pdf_page_number": 128,
+          "start_char": 280445,
+          "end_char": 284533
+        },
+        {
+          "pdf_page_number": 129,
+          "start_char": 284551,
+          "end_char": 288425
+        },
+        {
+          "pdf_page_number": 130,
+          "start_char": 288443,
+          "end_char": 291289
+        },
+        {
+          "pdf_page_number": 131,
+          "start_char": 291307,
+          "end_char": 293118
+        },
+        {
+          "pdf_page_number": 132,
+          "start_char": 293136,
+          "end_char": 294758
+        },
+        {
+          "pdf_page_number": 133,
+          "start_char": 294776,
+          "end_char": 297742
+        },
+        {
+          "pdf_page_number": 135,
+          "start_char": 297760,
+          "end_char": 301470
+        },
+        {
+          "pdf_page_number": 136,
+          "start_char": 301488,
+          "end_char": 305430
+        },
+        {
+          "pdf_page_number": 137,
+          "start_char": 305448,
+          "end_char": 309274
+        },
+        {
+          "pdf_page_number": 138,
+          "start_char": 309292,
+          "end_char": 313071
+        },
+        {
+          "pdf_page_number": 139,
+          "start_char": 313089,
+          "end_char": 316693
+        },
+        {
+          "pdf_page_number": 141,
+          "start_char": 316711,
+          "end_char": 320591
+        },
+        {
+          "pdf_page_number": 142,
+          "start_char": 320609,
+          "end_char": 325286
+        },
+        {
+          "pdf_page_number": 143,
+          "start_char": 325304,
+          "end_char": 329217
+        },
+        {
+          "pdf_page_number": 144,
+          "start_char": 329235,
+          "end_char": 333188
+        },
+        {
+          "pdf_page_number": 145,
+          "start_char": 333206,
+          "end_char": 336584
+        },
+        {
+          "pdf_page_number": 149,
+          "start_char": 336602,
+          "end_char": 341288
+        },
+        {
+          "pdf_page_number": 150,
+          "start_char": 341306,
+          "end_char": 345673
+        },
+        {
+          "pdf_page_number": 151,
+          "start_char": 345691,
+          "end_char": 349244
+        },
+        {
+          "pdf_page_number": 152,
+          "start_char": 349262,
+          "end_char": 353461
+        },
+        {
+          "pdf_page_number": 154,
+          "start_char": 353479,
+          "end_char": 357349
+        },
+        {
+          "pdf_page_number": 155,
+          "start_char": 357367,
+          "end_char": 359111
+        },
+        {
+          "pdf_page_number": 158,
+          "start_char": 359129,
+          "end_char": 360855
+        },
+        {
+          "pdf_page_number": 160,
+          "start_char": 360873,
+          "end_char": 364155
+        },
+        {
+          "pdf_page_number": 161,
+          "start_char": 364173,
+          "end_char": 368014
+        },
+        {
+          "pdf_page_number": 162,
+          "start_char": 368032,
+          "end_char": 371300
+        },
+        {
+          "pdf_page_number": 163,
+          "start_char": 371318,
+          "end_char": 374641
+        },
+        {
+          "pdf_page_number": 164,
+          "start_char": 374659,
+          "end_char": 377072
+        },
+        {
+          "pdf_page_number": 166,
+          "start_char": 377090,
+          "end_char": 380573
+        },
+        {
+          "pdf_page_number": 168,
+          "start_char": 380591,
+          "end_char": 384099
+        },
+        {
+          "pdf_page_number": 169,
+          "start_char": 384117,
+          "end_char": 387450
+        },
+        {
+          "pdf_page_number": 172,
+          "start_char": 387468,
+          "end_char": 392527
+        },
+        {
+          "pdf_page_number": 173,
+          "start_char": 392545,
+          "end_char": 396890
+        },
+        {
+          "pdf_page_number": 174,
+          "start_char": 396908,
+          "end_char": 401557
+        },
+        {
+          "pdf_page_number": 177,
+          "start_char": 401575,
+          "end_char": 404630
+        },
+        {
+          "pdf_page_number": 178,
+          "start_char": 404648,
+          "end_char": 409131
+        },
+        {
+          "pdf_page_number": 179,
+          "start_char": 409149,
+          "end_char": 413810
+        },
+        {
+          "pdf_page_number": 180,
+          "start_char": 413828,
+          "end_char": 418684
+        },
+        {
+          "pdf_page_number": 181,
+          "start_char": 418702,
+          "end_char": 422905
+        },
+        {
+          "pdf_page_number": 182,
+          "start_char": 422923,
+          "end_char": 427317
+        },
+        {
+          "pdf_page_number": 183,
+          "start_char": 427335,
+          "end_char": 431794
+        },
+        {
+          "pdf_page_number": 185,
+          "start_char": 431812,
+          "end_char": 436404
+        },
+        {
+          "pdf_page_number": 187,
+          "start_char": 436422,
+          "end_char": 439499
+        },
+        {
+          "pdf_page_number": 189,
+          "start_char": 439517,
+          "end_char": 444373
+        },
+        {
+          "pdf_page_number": 190,
+          "start_char": 444391,
+          "end_char": 448975
+        },
+        {
+          "pdf_page_number": 191,
+          "start_char": 448993,
+          "end_char": 453831
+        },
+        {
+          "pdf_page_number": 192,
+          "start_char": 453849,
+          "end_char": 458079
+        },
+        {
+          "pdf_page_number": 193,
+          "start_char": 458097,
+          "end_char": 462225
+        },
+        {
+          "pdf_page_number": 194,
+          "start_char": 462243,
+          "end_char": 466469
+        },
+        {
+          "pdf_page_number": 195,
+          "start_char": 466487,
+          "end_char": 470100
+        },
+        {
+          "pdf_page_number": 197,
+          "start_char": 470118,
+          "end_char": 473855
+        },
+        {
+          "pdf_page_number": 198,
+          "start_char": 473873,
+          "end_char": 478513
+        },
+        {
+          "pdf_page_number": 199,
+          "start_char": 478531,
+          "end_char": 483021
+        },
+        {
+          "pdf_page_number": 200,
+          "start_char": 483039,
+          "end_char": 486462
+        },
+        {
+          "pdf_page_number": 201,
+          "start_char": 486480,
+          "end_char": 490619
+        },
+        {
+          "pdf_page_number": 202,
+          "start_char": 490637,
+          "end_char": 494795
+        },
+        {
+          "pdf_page_number": 204,
+          "start_char": 494813,
+          "end_char": 498942
+        },
+        {
+          "pdf_page_number": 206,
+          "start_char": 498960,
+          "end_char": 503719
+        },
+        {
+          "pdf_page_number": 208,
+          "start_char": 503737,
+          "end_char": 507698
+        },
+        {
+          "pdf_page_number": 211,
+          "start_char": 507716,
+          "end_char": 512031
+        },
+        {
+          "pdf_page_number": 213,
+          "start_char": 512049,
+          "end_char": 515862
+        },
+        {
+          "pdf_page_number": 214,
+          "start_char": 515880,
+          "end_char": 520383
+        },
+        {
+          "pdf_page_number": 215,
+          "start_char": 520401,
+          "end_char": 524729
+        },
+        {
+          "pdf_page_number": 216,
+          "start_char": 524747,
+          "end_char": 528520
+        },
+        {
+          "pdf_page_number": 217,
+          "start_char": 528538,
+          "end_char": 529866
+        },
+        {
+          "pdf_page_number": 219,
+          "start_char": 529884,
+          "end_char": 533160
+        },
+        {
+          "pdf_page_number": 220,
+          "start_char": 533178,
+          "end_char": 535896
+        },
+        {
+          "pdf_page_number": 221,
+          "start_char": 535914,
+          "end_char": 539831
+        },
+        {
+          "pdf_page_number": 222,
+          "start_char": 539849,
+          "end_char": 543039
+        },
+        {
+          "pdf_page_number": 223,
+          "start_char": 543057,
+          "end_char": 545796
+        },
+        {
+          "pdf_page_number": 235,
+          "start_char": 545814,
+          "end_char": 547136
+        },
+        {
+          "pdf_page_number": 239,
+          "start_char": 547154,
+          "end_char": 550121
+        },
+        {
+          "pdf_page_number": 241,
+          "start_char": 550139,
+          "end_char": 551741
+        },
+        {
+          "pdf_page_number": 244,
+          "start_char": 551759,
+          "end_char": 554673
+        },
+        {
+          "pdf_page_number": 245,
+          "start_char": 554691,
+          "end_char": 559256
+        },
+        {
+          "pdf_page_number": 246,
+          "start_char": 559274,
+          "end_char": 563401
+        },
+        {
+          "pdf_page_number": 247,
+          "start_char": 563419,
+          "end_char": 566315
+        },
+        {
+          "pdf_page_number": 249,
+          "start_char": 566333,
+          "end_char": 570466
+        },
+        {
+          "pdf_page_number": 250,
+          "start_char": 570484,
+          "end_char": 574335
+        },
+        {
+          "pdf_page_number": 251,
+          "start_char": 574353,
+          "end_char": 577717
+        },
+        {
+          "pdf_page_number": 252,
+          "start_char": 577735,
+          "end_char": 581164
+        },
+        {
+          "pdf_page_number": 253,
+          "start_char": 581182,
+          "end_char": 585408
+        },
+        {
+          "pdf_page_number": 255,
+          "start_char": 585426,
+          "end_char": 589847
+        },
+        {
+          "pdf_page_number": 256,
+          "start_char": 589865,
+          "end_char": 594651
+        },
+        {
+          "pdf_page_number": 257,
+          "start_char": 594669,
+          "end_char": 599178
+        },
+        {
+          "pdf_page_number": 258,
+          "start_char": 599196,
+          "end_char": 602984
+        },
+        {
+          "pdf_page_number": 259,
+          "start_char": 603002,
+          "end_char": 607661
+        },
+        {
+          "pdf_page_number": 260,
+          "start_char": 607679,
+          "end_char": 611288
+        },
+        {
+          "pdf_page_number": 262,
+          "start_char": 611306,
+          "end_char": 614490
+        },
+        {
+          "pdf_page_number": 263,
+          "start_char": 614508,
+          "end_char": 618116
+        },
+        {
+          "pdf_page_number": 264,
+          "start_char": 618134,
+          "end_char": 622036
+        },
+        {
+          "pdf_page_number": 265,
+          "start_char": 622054,
+          "end_char": 625982
+        },
+        {
+          "pdf_page_number": 267,
+          "start_char": 626000,
+          "end_char": 628362
+        },
+        {
+          "pdf_page_number": 268,
+          "start_char": 628380,
+          "end_char": 630631
+        },
+        {
+          "pdf_page_number": 273,
+          "start_char": 630649,
+          "end_char": 634578
+        },
+        {
+          "pdf_page_number": 281,
+          "start_char": 634596,
+          "end_char": 635807
+        },
+        {
+          "pdf_page_number": 283,
+          "start_char": 635825,
+          "end_char": 638022
+        },
+        {
+          "pdf_page_number": 284,
+          "start_char": 638040,
+          "end_char": 639469
+        },
+        {
+          "pdf_page_number": 285,
+          "start_char": 639487,
+          "end_char": 640941
+        },
+        {
+          "pdf_page_number": 286,
+          "start_char": 640959,
+          "end_char": 642632
+        },
+        {
+          "pdf_page_number": 287,
+          "start_char": 642650,
+          "end_char": 644178
+        },
+        {
+          "pdf_page_number": 288,
+          "start_char": 644196,
+          "end_char": 645960
+        },
+        {
+          "pdf_page_number": 289,
+          "start_char": 645978,
+          "end_char": 648142
+        },
+        {
+          "pdf_page_number": 290,
+          "start_char": 648160,
+          "end_char": 649950
+        },
+        {
+          "pdf_page_number": 291,
+          "start_char": 649968,
+          "end_char": 652219
+        },
+        {
+          "pdf_page_number": 292,
+          "start_char": 652237,
+          "end_char": 653644
+        },
+        {
+          "pdf_page_number": 293,
+          "start_char": 653662,
+          "end_char": 654545
+        },
+        {
+          "pdf_page_number": 294,
+          "start_char": 654563,
+          "end_char": 655866
+        },
+        {
+          "pdf_page_number": 295,
+          "start_char": 655884,
+          "end_char": 656522
+        },
+        {
+          "pdf_page_number": 296,
+          "start_char": 656540,
+          "end_char": 658341
+        },
+        {
+          "pdf_page_number": 297,
+          "start_char": 658359,
+          "end_char": 659737
+        },
+        {
+          "pdf_page_number": 298,
+          "start_char": 659755,
+          "end_char": 662028
+        },
+        {
+          "pdf_page_number": 299,
+          "start_char": 662046,
+          "end_char": 663241
+        },
+        {
+          "pdf_page_number": 301,
+          "start_char": 663259,
+          "end_char": 663833
+        },
+        {
+          "pdf_page_number": 302,
+          "start_char": 663851,
+          "end_char": 664829
+        },
+        {
+          "pdf_page_number": 303,
+          "start_char": 664847,
+          "end_char": 665203
+        },
+        {
+          "pdf_page_number": 304,
+          "start_char": 665221,
+          "end_char": 666598
+        },
+        {
+          "pdf_page_number": 305,
+          "start_char": 666616,
+          "end_char": 667538
+        },
+        {
+          "pdf_page_number": 306,
+          "start_char": 667556,
+          "end_char": 668658
+        },
+        {
+          "pdf_page_number": 307,
+          "start_char": 668676,
+          "end_char": 670910
+        },
+        {
+          "pdf_page_number": 308,
+          "start_char": 670928,
+          "end_char": 672040
+        },
+        {
+          "pdf_page_number": 309,
+          "start_char": 672058,
+          "end_char": 673816
+        },
+        {
+          "pdf_page_number": 310,
+          "start_char": 673834,
+          "end_char": 675379
+        },
+        {
+          "pdf_page_number": 311,
+          "start_char": 675397,
+          "end_char": 676973
+        },
+        {
+          "pdf_page_number": 312,
+          "start_char": 676991,
+          "end_char": 678729
+        },
+        {
+          "pdf_page_number": 313,
+          "start_char": 678747,
+          "end_char": 680613
+        },
+        {
+          "pdf_page_number": 314,
+          "start_char": 680631,
+          "end_char": 682457
+        },
+        {
+          "pdf_page_number": 315,
+          "start_char": 682475,
+          "end_char": 684616
+        },
+        {
+          "pdf_page_number": 316,
+          "start_char": 684634,
+          "end_char": 686289
+        },
+        {
+          "pdf_page_number": 317,
+          "start_char": 686307,
+          "end_char": 687432
+        },
+        {
+          "pdf_page_number": 318,
+          "start_char": 687450,
+          "end_char": 689346
+        },
+        {
+          "pdf_page_number": 319,
+          "start_char": 689364,
+          "end_char": 690427
+        },
+        {
+          "pdf_page_number": 322,
+          "start_char": 690445,
+          "end_char": 692143
+        },
+        {
+          "pdf_page_number": 323,
+          "start_char": 692161,
+          "end_char": 693012
+        },
+        {
+          "pdf_page_number": 324,
+          "start_char": 693030,
+          "end_char": 694214
+        },
+        {
+          "pdf_page_number": 325,
+          "start_char": 694232,
+          "end_char": 694741
+        },
+        {
+          "pdf_page_number": 326,
+          "start_char": 694759,
+          "end_char": 696279
+        },
+        {
+          "pdf_page_number": 327,
+          "start_char": 696297,
+          "end_char": 697947
+        },
+        {
+          "pdf_page_number": 328,
+          "start_char": 697965,
+          "end_char": 700015
+        },
+        {
+          "pdf_page_number": 329,
+          "start_char": 700033,
+          "end_char": 701348
+        },
+        {
+          "pdf_page_number": 330,
+          "start_char": 701366,
+          "end_char": 702565
+        },
+        {
+          "pdf_page_number": 331,
+          "start_char": 702583,
+          "end_char": 703631
+        },
+        {
+          "pdf_page_number": 332,
+          "start_char": 703649,
+          "end_char": 705285
+        },
+        {
+          "pdf_page_number": 333,
+          "start_char": 705303,
+          "end_char": 706887
+        },
+        {
+          "pdf_page_number": 334,
+          "start_char": 706905,
+          "end_char": 708065
+        },
+        {
+          "pdf_page_number": 335,
+          "start_char": 708083,
+          "end_char": 710699
+        },
+        {
+          "pdf_page_number": 336,
+          "start_char": 710717,
+          "end_char": 714968
+        },
+        {
+          "pdf_page_number": 337,
+          "start_char": 714986,
+          "end_char": 718891
+        },
+        {
+          "pdf_page_number": 338,
+          "start_char": 718909,
+          "end_char": 721224
+        },
+        {
+          "pdf_page_number": 339,
+          "start_char": 721242,
+          "end_char": 723551
+        },
+        {
+          "pdf_page_number": 340,
+          "start_char": 723569,
+          "end_char": 726077
+        },
+        {
+          "pdf_page_number": 341,
+          "start_char": 726095,
+          "end_char": 728354
+        },
+        {
+          "pdf_page_number": 342,
+          "start_char": 728372,
+          "end_char": 730460
+        },
+        {
+          "pdf_page_number": 343,
+          "start_char": 730478,
+          "end_char": 732971
+        },
+        {
+          "pdf_page_number": 344,
+          "start_char": 732989,
+          "end_char": 736873
+        },
+        {
+          "pdf_page_number": 345,
+          "start_char": 736891,
+          "end_char": 738878
+        },
+        {
+          "pdf_page_number": 346,
+          "start_char": 738896,
+          "end_char": 741526
+        },
+        {
+          "pdf_page_number": 347,
+          "start_char": 741544,
+          "end_char": 744870
+        },
+        {
+          "pdf_page_number": 348,
+          "start_char": 744888,
+          "end_char": 749280
+        },
+        {
+          "pdf_page_number": 349,
+          "start_char": 749298,
+          "end_char": 752928
+        },
+        {
+          "pdf_page_number": 350,
+          "start_char": 752946,
+          "end_char": 756618
+        },
+        {
+          "pdf_page_number": 351,
+          "start_char": 756636,
+          "end_char": 760632
+        },
+        {
+          "pdf_page_number": 352,
+          "start_char": 760650,
+          "end_char": 765219
+        },
+        {
+          "pdf_page_number": 353,
+          "start_char": 765237,
+          "end_char": 768918
+        },
+        {
+          "pdf_page_number": 354,
+          "start_char": 768936,
+          "end_char": 772642
+        },
+        {
+          "pdf_page_number": 355,
+          "start_char": 772660,
+          "end_char": 776636
+        },
+        {
+          "pdf_page_number": 356,
+          "start_char": 776654,
+          "end_char": 781436
+        },
+        {
+          "pdf_page_number": 357,
+          "start_char": 781454,
+          "end_char": 786110
+        },
+        {
+          "pdf_page_number": 358,
+          "start_char": 786128,
+          "end_char": 790454
+        },
+        {
+          "pdf_page_number": 359,
+          "start_char": 790472,
+          "end_char": 794396
+        },
+        {
+          "pdf_page_number": 360,
+          "start_char": 794414,
+          "end_char": 798728
+        },
+        {
+          "pdf_page_number": 361,
+          "start_char": 798746,
+          "end_char": 803291
+        },
+        {
+          "pdf_page_number": 362,
+          "start_char": 803309,
+          "end_char": 808288
+        },
+        {
+          "pdf_page_number": 363,
+          "start_char": 808306,
+          "end_char": 812584
+        },
+        {
+          "pdf_page_number": 364,
+          "start_char": 812602,
+          "end_char": 816383
+        },
+        {
+          "pdf_page_number": 365,
+          "start_char": 816401,
+          "end_char": 820712
+        },
+        {
+          "pdf_page_number": 366,
+          "start_char": 820730,
+          "end_char": 824881
+        },
+        {
+          "pdf_page_number": 367,
+          "start_char": 824899,
+          "end_char": 829210
+        },
+        {
+          "pdf_page_number": 368,
+          "start_char": 829228,
+          "end_char": 834039
+        },
+        {
+          "pdf_page_number": 369,
+          "start_char": 834057,
+          "end_char": 838242
+        },
+        {
+          "pdf_page_number": 370,
+          "start_char": 838260,
+          "end_char": 843118
+        },
+        {
+          "pdf_page_number": 371,
+          "start_char": 843136,
+          "end_char": 847305
+        },
+        {
+          "pdf_page_number": 372,
+          "start_char": 847323,
+          "end_char": 851153
+        },
+        {
+          "pdf_page_number": 373,
+          "start_char": 851171,
+          "end_char": 853419
+        },
+        {
+          "pdf_page_number": 374,
+          "start_char": 853437,
+          "end_char": 854298
+        },
+        {
+          "pdf_page_number": 375,
+          "start_char": 854316,
+          "end_char": 856261
+        },
+        {
+          "pdf_page_number": 376,
+          "start_char": 856279,
+          "end_char": 857291
+        },
+        {
+          "pdf_page_number": 377,
+          "start_char": 857309,
+          "end_char": 861287
+        },
+        {
+          "pdf_page_number": 378,
+          "start_char": 861305,
+          "end_char": 864077
+        },
+        {
+          "pdf_page_number": 379,
+          "start_char": 864095,
+          "end_char": 865107
+        },
+        {
+          "pdf_page_number": 380,
+          "start_char": 865125,
+          "end_char": 866258
+        },
+        {
+          "pdf_page_number": 381,
+          "start_char": 866276,
+          "end_char": 867160
+        },
+        {
+          "pdf_page_number": 382,
+          "start_char": 867178,
+          "end_char": 868634
+        },
+        {
+          "pdf_page_number": 383,
+          "start_char": 868652,
+          "end_char": 870650
+        },
+        {
+          "pdf_page_number": 384,
+          "start_char": 870668,
+          "end_char": 871578
+        },
+        {
+          "pdf_page_number": 385,
+          "start_char": 871596,
+          "end_char": 873408
+        },
+        {
+          "pdf_page_number": 386,
+          "start_char": 873426,
+          "end_char": 874507
+        },
+        {
+          "pdf_page_number": 387,
+          "start_char": 874525,
+          "end_char": 875653
+        },
+        {
+          "pdf_page_number": 388,
+          "start_char": 875671,
+          "end_char": 877216
+        },
+        {
+          "pdf_page_number": 389,
+          "start_char": 877234,
+          "end_char": 878698
+        },
+        {
+          "pdf_page_number": 390,
+          "start_char": 878716,
+          "end_char": 880086
+        },
+        {
+          "pdf_page_number": 391,
+          "start_char": 880104,
+          "end_char": 881335
+        },
+        {
+          "pdf_page_number": 392,
+          "start_char": 881353,
+          "end_char": 882675
+        },
+        {
+          "pdf_page_number": 393,
+          "start_char": 882693,
+          "end_char": 883813
+        },
+        {
+          "pdf_page_number": 394,
+          "start_char": 883831,
+          "end_char": 885009
+        },
+        {
+          "pdf_page_number": 395,
+          "start_char": 885027,
+          "end_char": 886761
+        },
+        {
+          "pdf_page_number": 396,
+          "start_char": 886779,
+          "end_char": 888823
+        },
+        {
+          "pdf_page_number": 397,
+          "start_char": 888841,
+          "end_char": 890147
+        },
+        {
+          "pdf_page_number": 398,
+          "start_char": 890165,
+          "end_char": 891641
+        },
+        {
+          "pdf_page_number": 399,
+          "start_char": 891659,
+          "end_char": 893121
+        },
+        {
+          "pdf_page_number": 400,
+          "start_char": 893139,
+          "end_char": 894615
+        },
+        {
+          "pdf_page_number": 401,
+          "start_char": 894633,
+          "end_char": 896163
+        },
+        {
+          "pdf_page_number": 402,
+          "start_char": 896181,
+          "end_char": 898728
+        },
+        {
+          "pdf_page_number": 403,
+          "start_char": 898746,
+          "end_char": 900439
+        },
+        {
+          "pdf_page_number": 404,
+          "start_char": 900457,
+          "end_char": 901039
+        },
+        {
+          "pdf_page_number": 405,
+          "start_char": 901057,
+          "end_char": 902385
+        },
+        {
+          "pdf_page_number": 406,
+          "start_char": 902403,
+          "end_char": 902823
+        },
+        {
+          "pdf_page_number": 407,
+          "start_char": 902841,
+          "end_char": 904692
+        },
+        {
+          "pdf_page_number": 408,
+          "start_char": 904710,
+          "end_char": 907452
+        },
+        {
+          "pdf_page_number": 409,
+          "start_char": 907470,
+          "end_char": 912571
+        },
+        {
+          "pdf_page_number": 410,
+          "start_char": 912589,
+          "end_char": 914090
+        },
+        {
+          "pdf_page_number": 411,
+          "start_char": 914108,
+          "end_char": 916702
+        },
+        {
+          "pdf_page_number": 412,
+          "start_char": 916720,
+          "end_char": 917317
+        },
+        {
+          "pdf_page_number": 413,
+          "start_char": 917335,
+          "end_char": 918526
+        },
+        {
+          "pdf_page_number": 415,
+          "start_char": 918544,
+          "end_char": 919944
+        },
+        {
+          "pdf_page_number": 417,
+          "start_char": 919962,
+          "end_char": 924389
+        },
+        {
+          "pdf_page_number": 418,
+          "start_char": 924407,
+          "end_char": 925702
+        },
+        {
+          "pdf_page_number": 419,
+          "start_char": 925720,
+          "end_char": 927107
+        },
+        {
+          "pdf_page_number": 420,
+          "start_char": 927125,
+          "end_char": 929063
+        },
+        {
+          "pdf_page_number": 421,
+          "start_char": 929081,
+          "end_char": 929607
+        },
+        {
+          "pdf_page_number": 422,
+          "start_char": 929625,
+          "end_char": 934483
+        },
+        {
+          "pdf_page_number": 423,
+          "start_char": 934501,
+          "end_char": 936619
+        },
+        {
+          "pdf_page_number": 424,
+          "start_char": 936637,
+          "end_char": 938938
+        },
+        {
+          "pdf_page_number": 425,
+          "start_char": 938956,
+          "end_char": 940672
+        },
+        {
+          "pdf_page_number": 426,
+          "start_char": 940690,
+          "end_char": 943081
+        },
+        {
+          "pdf_page_number": 427,
+          "start_char": 943099,
+          "end_char": 948872
+        },
+        {
+          "pdf_page_number": 428,
+          "start_char": 948890,
+          "end_char": 951370
+        },
+        {
+          "pdf_page_number": 429,
+          "start_char": 951388,
+          "end_char": 952074
+        },
+        {
+          "pdf_page_number": 430,
+          "start_char": 952092,
+          "end_char": 952886
+        },
+        {
+          "pdf_page_number": 431,
+          "start_char": 952904,
+          "end_char": 953876
+        },
+        {
+          "pdf_page_number": 432,
+          "start_char": 953894,
+          "end_char": 954548
+        },
+        {
+          "pdf_page_number": 434,
+          "start_char": 954566,
+          "end_char": 955748
+        },
+        {
+          "pdf_page_number": 435,
+          "start_char": 955766,
+          "end_char": 958550
+        },
+        {
+          "pdf_page_number": 436,
+          "start_char": 958568,
+          "end_char": 959943
+        },
+        {
+          "pdf_page_number": 438,
+          "start_char": 959961,
+          "end_char": 961120
+        },
+        {
+          "pdf_page_number": 439,
+          "start_char": 961138,
+          "end_char": 963076
+        },
+        {
+          "pdf_page_number": 441,
+          "start_char": 963094,
+          "end_char": 967799
+        },
+        {
+          "pdf_page_number": 444,
+          "start_char": 967817,
+          "end_char": 969801
+        },
+        {
+          "pdf_page_number": 445,
+          "start_char": 969819,
+          "end_char": 971624
+        },
+        {
+          "pdf_page_number": 446,
+          "start_char": 971642,
+          "end_char": 975044
+        },
+        {
+          "pdf_page_number": 447,
+          "start_char": 975062,
+          "end_char": 979794
+        },
+        {
+          "pdf_page_number": 448,
+          "start_char": 979812,
+          "end_char": 982503
+        },
+        {
+          "pdf_page_number": 449,
+          "start_char": 982521,
+          "end_char": 986583
+        },
+        {
+          "pdf_page_number": 450,
+          "start_char": 986601,
+          "end_char": 989842
+        },
+        {
+          "pdf_page_number": 451,
+          "start_char": 989860,
+          "end_char": 990335
+        },
+        {
+          "pdf_page_number": 454,
+          "start_char": 990353,
+          "end_char": 991152
+        },
+        {
+          "pdf_page_number": 455,
+          "start_char": 991170,
+          "end_char": 992570
+        },
+        {
+          "pdf_page_number": 456,
+          "start_char": 992588,
+          "end_char": 993117
+        },
+        {
+          "pdf_page_number": 458,
+          "start_char": 993135,
+          "end_char": 995720
+        },
+        {
+          "pdf_page_number": 459,
+          "start_char": 995738,
+          "end_char": 996514
+        },
+        {
+          "pdf_page_number": 460,
+          "start_char": 996532,
+          "end_char": 999129
+        },
+        {
+          "pdf_page_number": 461,
+          "start_char": 999147,
+          "end_char": 1001867
+        },
+        {
+          "pdf_page_number": 463,
+          "start_char": 1001885,
+          "end_char": 1006041
+        },
+        {
+          "pdf_page_number": 464,
+          "start_char": 1006059,
+          "end_char": 1008235
+        },
+        {
+          "pdf_page_number": 465,
+          "start_char": 1008253,
+          "end_char": 1010250
+        },
+        {
+          "pdf_page_number": 466,
+          "start_char": 1010268,
+          "end_char": 1012117
+        },
+        {
+          "pdf_page_number": 467,
+          "start_char": 1012135,
+          "end_char": 1013142
+        },
+        {
+          "pdf_page_number": 468,
+          "start_char": 1013160,
+          "end_char": 1016427
+        },
+        {
+          "pdf_page_number": 469,
+          "start_char": 1016445,
+          "end_char": 1021204
+        },
+        {
+          "pdf_page_number": 470,
+          "start_char": 1021222,
+          "end_char": 1023305
+        },
+        {
+          "pdf_page_number": 471,
+          "start_char": 1023323,
+          "end_char": 1026559
+        },
+        {
+          "pdf_page_number": 472,
+          "start_char": 1026577,
+          "end_char": 1026704
+        },
+        {
+          "pdf_page_number": 475,
+          "start_char": 1026722,
+          "end_char": 1027756
+        },
+        {
+          "pdf_page_number": 476,
+          "start_char": 1027774,
+          "end_char": 1028659
+        },
+        {
+          "pdf_page_number": 478,
+          "start_char": 1028677,
+          "end_char": 1029488
+        },
+        {
+          "pdf_page_number": 479,
+          "start_char": 1029506,
+          "end_char": 1031424
+        },
+        {
+          "pdf_page_number": 480,
+          "start_char": 1031442,
+          "end_char": 1033380
+        },
+        {
+          "pdf_page_number": 481,
+          "start_char": 1033398,
+          "end_char": 1034717
+        },
+        {
+          "pdf_page_number": 483,
+          "start_char": 1034735,
+          "end_char": 1038652
+        },
+        {
+          "pdf_page_number": 484,
+          "start_char": 1038670,
+          "end_char": 1040685
+        },
+        {
+          "pdf_page_number": 485,
+          "start_char": 1040703,
+          "end_char": 1042931
+        },
+        {
+          "pdf_page_number": 486,
+          "start_char": 1042949,
+          "end_char": 1045472
+        },
+        {
+          "pdf_page_number": 487,
+          "start_char": 1045490,
+          "end_char": 1048664
+        },
+        {
+          "pdf_page_number": 488,
+          "start_char": 1048682,
+          "end_char": 1053488
+        },
+        {
+          "pdf_page_number": 489,
+          "start_char": 1053506,
+          "end_char": 1057120
+        },
+        {
+          "pdf_page_number": 490,
+          "start_char": 1057138,
+          "end_char": 1058011
+        },
+        {
+          "pdf_page_number": 491,
+          "start_char": 1058029,
+          "end_char": 1059221
+        },
+        {
+          "pdf_page_number": 492,
+          "start_char": 1059239,
+          "end_char": 1059812
+        },
+        {
+          "pdf_page_number": 494,
+          "start_char": 1059830,
+          "end_char": 1060587
+        },
+        {
+          "pdf_page_number": 495,
+          "start_char": 1060605,
+          "end_char": 1061346
+        },
+        {
+          "pdf_page_number": 496,
+          "start_char": 1061364,
+          "end_char": 1062748
+        },
+        {
+          "pdf_page_number": 497,
+          "start_char": 1062766,
+          "end_char": 1063903
+        },
+        {
+          "pdf_page_number": 498,
+          "start_char": 1063921,
+          "end_char": 1065393
+        },
+        {
+          "pdf_page_number": 499,
+          "start_char": 1065411,
+          "end_char": 1066465
+        },
+        {
+          "pdf_page_number": 501,
+          "start_char": 1066483,
+          "end_char": 1067926
+        },
+        {
+          "pdf_page_number": 502,
+          "start_char": 1067944,
+          "end_char": 1071153
+        },
+        {
+          "pdf_page_number": 504,
+          "start_char": 1071171,
+          "end_char": 1073357
+        },
+        {
+          "pdf_page_number": 505,
+          "start_char": 1073375,
+          "end_char": 1074925
+        },
+        {
+          "pdf_page_number": 506,
+          "start_char": 1074943,
+          "end_char": 1076031
+        },
+        {
+          "pdf_page_number": 507,
+          "start_char": 1076049,
+          "end_char": 1078639
+        },
+        {
+          "pdf_page_number": 509,
+          "start_char": 1078657,
+          "end_char": 1082190
+        },
+        {
+          "pdf_page_number": 510,
+          "start_char": 1082208,
+          "end_char": 1082599
+        },
+        {
+          "pdf_page_number": 512,
+          "start_char": 1082617,
+          "end_char": 1083226
+        },
+        {
+          "pdf_page_number": 513,
+          "start_char": 1083244,
+          "end_char": 1084175
+        },
+        {
+          "pdf_page_number": 515,
+          "start_char": 1084193,
+          "end_char": 1085680
+        },
+        {
+          "pdf_page_number": 517,
+          "start_char": 1085698,
+          "end_char": 1087315
+        },
+        {
+          "pdf_page_number": 518,
+          "start_char": 1087333,
+          "end_char": 1087921
+        },
+        {
+          "pdf_page_number": 519,
+          "start_char": 1087939,
+          "end_char": 1089401
+        },
+        {
+          "pdf_page_number": 520,
+          "start_char": 1089419,
+          "end_char": 1090449
+        },
+        {
+          "pdf_page_number": 522,
+          "start_char": 1090467,
+          "end_char": 1094706
+        },
+        {
+          "pdf_page_number": 523,
+          "start_char": 1094724,
+          "end_char": 1097020
+        },
+        {
+          "pdf_page_number": 524,
+          "start_char": 1097038,
+          "end_char": 1099569
+        },
+        {
+          "pdf_page_number": 525,
+          "start_char": 1099587,
+          "end_char": 1101264
+        },
+        {
+          "pdf_page_number": 526,
+          "start_char": 1101282,
+          "end_char": 1103908
+        },
+        {
+          "pdf_page_number": 527,
+          "start_char": 1103926,
+          "end_char": 1106320
+        },
+        {
+          "pdf_page_number": 528,
+          "start_char": 1106338,
+          "end_char": 1109451
+        },
+        {
+          "pdf_page_number": 529,
+          "start_char": 1109469,
+          "end_char": 1112280
+        },
+        {
+          "pdf_page_number": 530,
+          "start_char": 1112298,
+          "end_char": 1114423
+        },
+        {
+          "pdf_page_number": 531,
+          "start_char": 1114441,
+          "end_char": 1115654
+        },
+        {
+          "pdf_page_number": 532,
+          "start_char": 1115672,
+          "end_char": 1117175
+        },
+        {
+          "pdf_page_number": 533,
+          "start_char": 1117193,
+          "end_char": 1118037
+        },
+        {
+          "pdf_page_number": 534,
+          "start_char": 1118055,
+          "end_char": 1119768
+        },
+        {
+          "pdf_page_number": 535,
+          "start_char": 1119786,
+          "end_char": 1120752
+        },
+        {
+          "pdf_page_number": 536,
+          "start_char": 1120770,
+          "end_char": 1122019
+        },
+        {
+          "pdf_page_number": 538,
+          "start_char": 1122037,
+          "end_char": 1124856
+        },
+        {
+          "pdf_page_number": 539,
+          "start_char": 1124874,
+          "end_char": 1126081
+        },
+        {
+          "pdf_page_number": 544,
+          "start_char": 1126099,
+          "end_char": 1126314
+        }
+      ]
+    },
+    "WHO__guidelines_on_TB_Module6": {
+      "cleaned_sha256": "79d8e1b163d505b0e33ee0f41d5023a2a8c12d183e6f3b489f9acb1578bada7b",
+      "page_spans": [
+        {
+          "pdf_page_number": 4,
+          "start_char": 16,
+          "end_char": 3458
+        },
+        {
+          "pdf_page_number": 7,
+          "start_char": 3476,
+          "end_char": 6831
+        },
+        {
+          "pdf_page_number": 8,
+          "start_char": 6849,
+          "end_char": 9905
+        },
+        {
+          "pdf_page_number": 14,
+          "start_char": 9923,
+          "end_char": 11089
+        },
+        {
+          "pdf_page_number": 15,
+          "start_char": 11107,
+          "end_char": 11979
+        },
+        {
+          "pdf_page_number": 16,
+          "start_char": 11997,
+          "end_char": 14248
+        },
+        {
+          "pdf_page_number": 17,
+          "start_char": 14266,
+          "end_char": 16912
+        },
+        {
+          "pdf_page_number": 18,
+          "start_char": 16930,
+          "end_char": 18600
+        },
+        {
+          "pdf_page_number": 19,
+          "start_char": 18618,
+          "end_char": 22053
+        },
+        {
+          "pdf_page_number": 20,
+          "start_char": 22071,
+          "end_char": 26218
+        },
+        {
+          "pdf_page_number": 21,
+          "start_char": 26236,
+          "end_char": 29747
+        },
+        {
+          "pdf_page_number": 22,
+          "start_char": 29765,
+          "end_char": 32312
+        },
+        {
+          "pdf_page_number": 23,
+          "start_char": 32330,
+          "end_char": 36381
+        },
+        {
+          "pdf_page_number": 24,
+          "start_char": 36399,
+          "end_char": 40385
+        },
+        {
+          "pdf_page_number": 25,
+          "start_char": 40403,
+          "end_char": 42663
+        },
+        {
+          "pdf_page_number": 26,
+          "start_char": 42681,
+          "end_char": 45364
+        },
+        {
+          "pdf_page_number": 28,
+          "start_char": 45382,
+          "end_char": 46329
+        },
+        {
+          "pdf_page_number": 29,
+          "start_char": 46347,
+          "end_char": 49611
+        },
+        {
+          "pdf_page_number": 30,
+          "start_char": 49629,
+          "end_char": 53654
+        },
+        {
+          "pdf_page_number": 34,
+          "start_char": 53672,
+          "end_char": 56806
+        },
+        {
+          "pdf_page_number": 36,
+          "start_char": 56824,
+          "end_char": 61185
+        },
+        {
+          "pdf_page_number": 39,
+          "start_char": 61203,
+          "end_char": 64526
+        },
+        {
+          "pdf_page_number": 40,
+          "start_char": 64544,
+          "end_char": 66352
+        },
+        {
+          "pdf_page_number": 42,
+          "start_char": 66370,
+          "end_char": 69685
+        },
+        {
+          "pdf_page_number": 43,
+          "start_char": 69703,
+          "end_char": 72486
+        },
+        {
+          "pdf_page_number": 44,
+          "start_char": 72504,
+          "end_char": 76124
+        },
+        {
+          "pdf_page_number": 45,
+          "start_char": 76142,
+          "end_char": 80277
+        },
+        {
+          "pdf_page_number": 46,
+          "start_char": 80295,
+          "end_char": 84627
+        },
+        {
+          "pdf_page_number": 47,
+          "start_char": 84645,
+          "end_char": 88970
+        },
+        {
+          "pdf_page_number": 48,
+          "start_char": 88988,
+          "end_char": 93115
+        },
+        {
+          "pdf_page_number": 49,
+          "start_char": 93133,
+          "end_char": 97200
+        },
+        {
+          "pdf_page_number": 50,
+          "start_char": 97218,
+          "end_char": 101336
+        },
+        {
+          "pdf_page_number": 52,
+          "start_char": 101354,
+          "end_char": 102668
+        },
+        {
+          "pdf_page_number": 53,
+          "start_char": 102686,
+          "end_char": 104689
+        },
+        {
+          "pdf_page_number": 54,
+          "start_char": 104707,
+          "end_char": 108481
+        },
+        {
+          "pdf_page_number": 55,
+          "start_char": 108499,
+          "end_char": 111428
+        },
+        {
+          "pdf_page_number": 56,
+          "start_char": 111446,
+          "end_char": 115464
+        },
+        {
+          "pdf_page_number": 57,
+          "start_char": 115482,
+          "end_char": 119285
+        },
+        {
+          "pdf_page_number": 58,
+          "start_char": 119303,
+          "end_char": 123366
+        },
+        {
+          "pdf_page_number": 60,
+          "start_char": 123384,
+          "end_char": 126580
+        },
+        {
+          "pdf_page_number": 61,
+          "start_char": 126598,
+          "end_char": 129589
+        },
+        {
+          "pdf_page_number": 62,
+          "start_char": 129607,
+          "end_char": 132385
+        },
+        {
+          "pdf_page_number": 63,
+          "start_char": 132403,
+          "end_char": 135592
+        },
+        {
+          "pdf_page_number": 64,
+          "start_char": 135610,
+          "end_char": 138915
+        },
+        {
+          "pdf_page_number": 65,
+          "start_char": 138933,
+          "end_char": 142534
+        },
+        {
+          "pdf_page_number": 66,
+          "start_char": 142552,
+          "end_char": 144465
+        },
+        {
+          "pdf_page_number": 68,
+          "start_char": 144483,
+          "end_char": 148454
+        },
+        {
+          "pdf_page_number": 79,
+          "start_char": 148472,
+          "end_char": 151379
+        },
+        {
+          "pdf_page_number": 80,
+          "start_char": 151397,
+          "end_char": 154434
+        },
+        {
+          "pdf_page_number": 81,
+          "start_char": 154452,
+          "end_char": 157152
+        },
+        {
+          "pdf_page_number": 82,
+          "start_char": 157170,
+          "end_char": 160140
+        },
+        {
+          "pdf_page_number": 83,
+          "start_char": 160158,
+          "end_char": 162240
+        },
+        {
+          "pdf_page_number": 84,
+          "start_char": 162258,
+          "end_char": 164824
+        },
+        {
+          "pdf_page_number": 85,
+          "start_char": 164842,
+          "end_char": 168194
+        },
+        {
+          "pdf_page_number": 86,
+          "start_char": 168212,
+          "end_char": 171432
+        },
+        {
+          "pdf_page_number": 87,
+          "start_char": 171450,
+          "end_char": 173985
+        },
+        {
+          "pdf_page_number": 88,
+          "start_char": 174003,
+          "end_char": 176693
+        },
+        {
+          "pdf_page_number": 89,
+          "start_char": 176711,
+          "end_char": 179668
+        },
+        {
+          "pdf_page_number": 90,
+          "start_char": 179686,
+          "end_char": 183349
+        },
+        {
+          "pdf_page_number": 91,
+          "start_char": 183367,
+          "end_char": 184901
+        },
+        {
+          "pdf_page_number": 92,
+          "start_char": 184919,
+          "end_char": 187544
+        },
+        {
+          "pdf_page_number": 96,
+          "start_char": 187562,
+          "end_char": 189883
+        },
+        {
+          "pdf_page_number": 97,
+          "start_char": 189901,
+          "end_char": 192621
+        },
+        {
+          "pdf_page_number": 98,
+          "start_char": 192639,
+          "end_char": 193691
+        },
+        {
+          "pdf_page_number": 99,
+          "start_char": 193709,
+          "end_char": 196183
+        },
+        {
+          "pdf_page_number": 100,
+          "start_char": 196201,
+          "end_char": 198751
+        },
+        {
+          "pdf_page_number": 101,
+          "start_char": 198769,
+          "end_char": 200613
+        },
+        {
+          "pdf_page_number": 102,
+          "start_char": 200631,
+          "end_char": 203455
+        },
+        {
+          "pdf_page_number": 103,
+          "start_char": 203473,
+          "end_char": 206578
+        },
+        {
+          "pdf_page_number": 104,
+          "start_char": 206596,
+          "end_char": 210460
+        },
+        {
+          "pdf_page_number": 105,
+          "start_char": 210478,
+          "end_char": 212171
+        },
+        {
+          "pdf_page_number": 107,
+          "start_char": 212189,
+          "end_char": 214148
+        },
+        {
+          "pdf_page_number": 108,
+          "start_char": 214166,
+          "end_char": 215357
+        },
+        {
+          "pdf_page_number": 109,
+          "start_char": 215375,
+          "end_char": 218272
+        },
+        {
+          "pdf_page_number": 110,
+          "start_char": 218290,
+          "end_char": 220674
+        },
+        {
+          "pdf_page_number": 111,
+          "start_char": 220692,
+          "end_char": 222689
+        },
+        {
+          "pdf_page_number": 112,
+          "start_char": 222707,
+          "end_char": 225596
+        },
+        {
+          "pdf_page_number": 113,
+          "start_char": 225614,
+          "end_char": 229128
+        },
+        {
+          "pdf_page_number": 114,
+          "start_char": 229146,
+          "end_char": 232890
+        },
+        {
+          "pdf_page_number": 115,
+          "start_char": 232908,
+          "end_char": 236186
+        },
+        {
+          "pdf_page_number": 116,
+          "start_char": 236204,
+          "end_char": 239805
+        },
+        {
+          "pdf_page_number": 118,
+          "start_char": 239823,
+          "end_char": 243848
+        },
+        {
+          "pdf_page_number": 119,
+          "start_char": 243866,
+          "end_char": 247983
+        },
+        {
+          "pdf_page_number": 120,
+          "start_char": 248001,
+          "end_char": 252075
+        },
+        {
+          "pdf_page_number": 121,
+          "start_char": 252093,
+          "end_char": 256594
+        },
+        {
+          "pdf_page_number": 122,
+          "start_char": 256612,
+          "end_char": 260962
+        },
+        {
+          "pdf_page_number": 123,
+          "start_char": 260980,
+          "end_char": 265081
+        },
+        {
+          "pdf_page_number": 124,
+          "start_char": 265099,
+          "end_char": 269051
+        },
+        {
+          "pdf_page_number": 125,
+          "start_char": 269069,
+          "end_char": 273015
+        },
+        {
+          "pdf_page_number": 126,
+          "start_char": 273033,
+          "end_char": 276690
+        },
+        {
+          "pdf_page_number": 127,
+          "start_char": 276708,
+          "end_char": 280751
+        },
+        {
+          "pdf_page_number": 128,
+          "start_char": 280769,
+          "end_char": 283977
+        },
+        {
+          "pdf_page_number": 129,
+          "start_char": 283995,
+          "end_char": 288168
+        },
+        {
+          "pdf_page_number": 130,
+          "start_char": 288186,
+          "end_char": 292075
+        },
+        {
+          "pdf_page_number": 131,
+          "start_char": 292093,
+          "end_char": 295607
+        },
+        {
+          "pdf_page_number": 132,
+          "start_char": 295625,
+          "end_char": 299217
+        },
+        {
+          "pdf_page_number": 133,
+          "start_char": 299235,
+          "end_char": 300829
+        },
+        {
+          "pdf_page_number": 134,
+          "start_char": 300847,
+          "end_char": 303363
+        },
+        {
+          "pdf_page_number": 135,
+          "start_char": 303381,
+          "end_char": 305746
+        },
+        {
+          "pdf_page_number": 136,
+          "start_char": 305764,
+          "end_char": 308996
+        },
+        {
+          "pdf_page_number": 137,
+          "start_char": 309014,
+          "end_char": 311147
+        },
+        {
+          "pdf_page_number": 138,
+          "start_char": 311165,
+          "end_char": 313327
+        },
+        {
+          "pdf_page_number": 139,
+          "start_char": 313345,
+          "end_char": 314394
+        },
+        {
+          "pdf_page_number": 149,
+          "start_char": 314412,
+          "end_char": 317613
+        },
+        {
+          "pdf_page_number": 150,
+          "start_char": 317631,
+          "end_char": 317846
+        }
+      ]
+    }
+  },
+  "language_scores": {
+    "CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS": [
+      {
+        "language": "en",
+        "probability": 0.9999962442642463
+      }
+    ],
+    "CDC__Infection_Control_HealthCar_Proff": [
+      {
+        "language": "en",
+        "probability": 0.999995770835915
+      }
+    ],
+    "CDC__Recommendations_TB_Treatement": [
+      {
+        "language": "en",
+        "probability": 0.9999961239808883
+      }
+    ],
+    "ICMR__ICMR_GuidelinesType2diabetes2018_0": [
+      {
+        "language": "en",
+        "probability": 0.9999968772712587
+      }
+    ],
+    "ICMR__ICMR_GuidelinesType2diabetes2018_0_1": [
+      {
+        "language": "en",
+        "probability": 0.9999968772712587
+      }
+    ],
+    "NICE__pneumonia-diagnosis-and-management-pdf-66144010347205": [
+      {
+        "language": "en",
+        "probability": 0.9999954046351895
+      }
+    ],
+    "NICE__pneumonia-diagnosis-and-management-pdf-nextVersion": [
+      {
+        "language": "en",
+        "probability": 0.9999964857485452
+      }
+    ],
+    "WHO__HypertensionInAdults-eng": [
+      {
+        "language": "en",
+        "probability": 0.9999978294585972
+      }
+    ],
+    "WHO__guidelines_on_TB": [
+      {
+        "language": "en",
+        "probability": 0.9999960767746767
+      }
+    ],
+    "WHO__guidelines_on_TB_Module6": [
+      {
+        "language": "en",
+        "probability": 0.9999964868477529
+      }
+    ]
+  },
+  "extraction_settings": {
+    "min_document_words": 1000,
+    "min_page_alnum_chars": 100,
+    "min_english_probability": 0.9,
+    "document_jaccard": 0.9,
+    "page_jaccard": 0.95,
+    "seed": 42
+  },
+  "packages": {
+    "pdfplumber": "0.11.9",
+    "langdetect": "1.0.9"
+  },
+  "page_numbering": "one-based physical PDF pages",
+  "offset_encoding": "zero-based Python Unicode characters",
+  "source_review": "Verify individual source pages and numerical claims before downstream use."
+}

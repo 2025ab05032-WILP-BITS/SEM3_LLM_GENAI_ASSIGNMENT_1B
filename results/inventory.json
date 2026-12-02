@@ -1,0 +1,257 @@
+[
+  {
+    "doc_id": "CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS",
+    "original_filename": "GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.pdf",
+    "title": "Guide to Infection Prevention For Outpatient Settings: Minimum Expectations for Safe Care",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "9a37f4c924f89496a472dfbdde89132652a14ce70ad73c9bf78243dac32bf4a5",
+    "pdf_pages": 44,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/CDC/GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.pdf"
+  },
+  {
+    "doc_id": "CDC__Infection_Control_HealthCar_Proff",
+    "original_filename": "Infection_Control_HealthCar_Proff.pdf",
+    "title": "Infection Control in Healthcare Personnel: Epidemiology and Control of Selected Infections Transmitted Among Healthcare Personnel and Patients",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "969bed2072c560a14354524d234a20467e6549150349325246e46b2133a78383",
+    "pdf_pages": 82,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/CDC/Infection_Control_HealthCar_Proff.pdf"
+  },
+  {
+    "doc_id": "CDC__Recommendations_TB_Treatement",
+    "original_filename": "Recommendations_TB_Treatement.pdf",
+    "title": "Essential components of a public health tuberculosis prevention, control, and elimination program: recommendations of the Advisory Council for the Elimination of Tuberculosis and the National Tuberculosis Controllers Association ",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "feb36f3c553620dff99d66db98254f0610a2bf42a0a63b570bc737ba9c661e39",
+    "pdf_pages": 32,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/CDC/Recommendations_TB_Treatement.pdf"
+  },
+  {
+    "doc_id": "ICMR__1726567245_diabetes_mellitus_type_2",
+    "original_filename": "1726567245_diabetes_mellitus_type_2.pdf",
+    "title": "ICMR Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 2",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "bcad0bfca7c2ec3a10a9b695cec7b1f2f91881bad01d05d0ed3c94925ad820fb",
+    "pdf_pages": 1,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/1726567245_diabetes_mellitus_type_2.pdf"
+  },
+  {
+    "doc_id": "ICMR__1726567249_diabetes_mellitus_type_1",
+    "original_filename": "1726567249_diabetes_mellitus_type_1.pdf",
+    "title": "ICMR Standard Treatment Workflow (STW) DIABETES MELLITUS TYPE 1",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "cc3dc5bc01a0a70ef2ae591c334aa7381858bc5350022c59be5f6dd61a3f2263",
+    "pdf_pages": 1,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/1726567249_diabetes_mellitus_type_1.pdf"
+  },
+  {
+    "doc_id": "ICMR__1733214641_endocrinology",
+    "original_filename": "1733214641_endocrinology.pdf",
+    "title": null,
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "04ff0b4e016abfd6253c16405e920b9c44997cbbf5eea8fc6e702164181a9a99",
+    "pdf_pages": 18,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/1733214641_endocrinology.pdf"
+  },
+  {
+    "doc_id": "ICMR__1778941063_hypertensioninadults_final",
+    "original_filename": "1778941063_hypertensioninadults_final.pdf",
+    "title": "HYPERTENSION IN ADULTS_Final",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "bffc8acfa65ce92ec2d9bb914f8232b397603b8c1b0a30f1906261492a0f2ab0",
+    "pdf_pages": 1,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/1778941063_hypertensioninadults_final.pdf"
+  },
+  {
+    "doc_id": "ICMR__ICMR_GuidelinesType2diabetes2018_0_1",
+    "original_filename": "ICMR_GuidelinesType2diabetes2018_0 (1).pdf",
+    "title": null,
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "d2dfa8e147e9f047bf11ff7b956a20ed67a034bda36cdf8d22ff4ff113d49d57",
+    "pdf_pages": 82,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/ICMR_GuidelinesType2diabetes2018_0 (1).pdf"
+  },
+  {
+    "doc_id": "ICMR__ICMR_GuidelinesType2diabetes2018_0",
+    "original_filename": "ICMR_GuidelinesType2diabetes2018_0.pdf",
+    "title": null,
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "d2dfa8e147e9f047bf11ff7b956a20ed67a034bda36cdf8d22ff4ff113d49d57",
+    "pdf_pages": 82,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/ICMR_GuidelinesType2diabetes2018_0.pdf"
+  },
+  {
+    "doc_id": "ICMR__STW_Vol_3_2022",
+    "original_filename": "STW_Vol_3_2022.pdf",
+    "title": "Standard Treatment Workflows of India, Vol. 3, 2022",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "38ae15831b78518cb2372785c363a7d061a8a6f5b42592ee2a0dd43cedae6c10",
+    "pdf_pages": 80,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/ICMR/STW_Vol_3_2022.pdf"
+  },
+  {
+    "doc_id": "NICE__pneumonia-diagnosis-and-management-pdf-66144010347205",
+    "original_filename": "pneumonia-diagnosis-and-management-pdf-66144010347205.pdf",
+    "title": "Pneumonia: diagnosis and management",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "3d79412fb9bfe8ab8f9ca112d7d6ada4d224f145366b7854123a903cd14ae5bf",
+    "pdf_pages": 61,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/NICE/pneumonia-diagnosis-and-management-pdf-66144010347205.pdf"
+  },
+  {
+    "doc_id": "NICE__pneumonia-diagnosis-and-management-pdf-nextVersion",
+    "original_filename": "pneumonia-diagnosis-and-management-pdf-nextVersion.pdf",
+    "title": "NG250 Pneumonia: diagnosis and management: Methods 02/09/2025",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "3fd71fa0f2b2aebed97ae86643c6702bfdb3a0b3a3fc597c7d92b8367406376d",
+    "pdf_pages": 19,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/NICE/pneumonia-diagnosis-and-management-pdf-nextVersion.pdf"
+  },
+  {
+    "doc_id": "WHO__guidelines_on_TB",
+    "original_filename": "guidelines_on_TB.pdf",
+    "title": "WHO consolidated guidelines on tuberculosis. Module 4: treatment and care",
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "a6092c81773c72f3b344b5e1d2abfe695c11ccbc726f8d4e65766b55c5b8a3fd",
+    "pdf_pages": 544,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/WHO/guidelines_on_TB.pdf"
+  },
+  {
+    "doc_id": "WHO__guidelines_on_TB_Module6",
+    "original_filename": "guidelines_on_TB_Module6.pdf",
+    "title": null,
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "32b6c2efc1acb1d033a01355dbe785380b67b60c7ab85c569b155d0505015a0a",
+    "pdf_pages": 150,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/WHO/guidelines_on_TB_Module6.pdf"
+  },
+  {
+    "doc_id": "WHO__HypertensionInAdults-eng",
+    "original_filename": "HypertensionInAdults-eng.pdf",
+    "title": null,
+    "doi": null,
+    "publication_year": null,
+    "study_type": "healthcare guidance document",
+    "population": "varies by source",
+    "original_sha256": "57f6376d5c9bc4ea6c44873625547c8a5443d5a6ad8c8c422733681563db05fb",
+    "pdf_pages": 61,
+    "source_url": null,
+    "license_statement": "Check the source PDF for reuse terms.",
+    "layout_profile": {
+      "method": "word geometry and page-level checks"
+    },
+    "source_path": "raw_pdfs/WHO/HypertensionInAdults-eng.pdf"
+  }
+]

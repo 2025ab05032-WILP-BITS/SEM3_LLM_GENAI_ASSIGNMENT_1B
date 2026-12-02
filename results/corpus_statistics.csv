@@ -1,0 +1,8 @@
+stage,active_pdf_documents,active_txt_files,source_pages_seen,pages_with_retained_text,removed_pages,retained_words,retained_characters,documents_removed_this_stage,words_removed_this_stage,reason_counts
+S0_inventory,15,0,1258,0,0,0,0,0,,{}
+S1_extraction,15,0,1258,1231,27,459121,3175099,0,,{}
+S2_layout_cleanup,15,0,1258,839,419,308224,2101467,0,150897,"{""bibliography_heading_removed"": 15, ""bibliography_list"": 51, ""little_prose_outside_ruled_tables"": 84, ""no_extractable_upright_text"": 27, ""ruled_table_text_removed"": 223, ""suspect_font_encoding"": 3, ""table_figure_or_box_caption"": 107, ""table_of_contents"": 8, ""too_short_after_cleanup"": 23, ""unruled_recommendation_table"": 15, ""unruled_recommendation_table_removed"": 13, ""visual_workflow_source"": 101}"
+S3_length,10,0,1258,839,419,308224,2101467,5,0,"{""below_minimum_document_words"": 5}"
+S4_english,10,0,1258,839,419,308224,2101467,0,0,"{""english_passed"": 10}"
+S5_dedup,9,0,1258,774,484,294731,2012626,1,13493,"{""exact_page_duplicate"": 6, ""exact_pdf_duplicate"": 1, ""near_page_duplicate"": 1}"
+S6_final,9,9,1258,774,484,294731,2012626,0,0,{}
