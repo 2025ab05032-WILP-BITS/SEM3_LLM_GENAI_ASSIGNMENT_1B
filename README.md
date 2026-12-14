@@ -1,44 +1,4 @@
-You’re right—the README needs to show the project’s objective, how each notebook stage implements it, and the actual outputs that prove what ran. Here is a fuller, evidence-linked version. It includes a workflow diagram and benchmark charts; it also distinguishes execution evidence from clinical-quality proof, since the notebook’s own final check reports a disclaimer failure.
 
-```markdown
-# Clinical Protocol Lookup Assistant
-## Assignment 1B · Enterprise Variant 4 · Domain LLM Adaptation & Production Optimization
-
-A reproducible Colab workflow that takes a cleaned clinical-guideline corpus through baseline evaluation, QLoRA adaptation, inference optimization, and production-cost measurement. The target use case is helping clinicians look up protocol information from WHO, CDC, NICE, and ICMR guidance.
-
-> **Run status:** The notebook executed its corpus audit, dataset generation, fine-tuning, evaluation, and benchmark cells. It saved the adapter and generated dataset to Google Drive. However, the recorded final integrity check **fails the clinical-disclaimer requirement**. This README reports the measured results as they are; successful execution is not evidence that the assistant is clinically safe or rubric-complete.
-
-## Objective
-
-Demonstrate the end-to-end domain adaptation pipeline required by Assignment 1B:
-
-1. Build and audit a cleaned domain corpus from clinical PDFs.
-2. Measure a base model’s behavior on fixed clinical questions.
-3. Create a corpus-grounded instruction dataset and fine-tune one QLoRA adapter.
-4. Compare the base, quantized control, and adapted model.
-5. Measure decoding and speculative-decoding trade-offs.
-6. Benchmark quantized and combined configurations for memory, throughput, latency, and INR cost.
-
-The selected use case is **Enterprise Variant 4: Clinical Protocol Lookup Assistant**. The variant requires every generated response to include this exact disclaimer:
-
-> “This output is for educational/reference purposes only and must not replace professional clinical judgment.”
-
-## Workflow
-
-```mermaid
-flowchart LR
-    A["Clinical PDF sources"] --> B["Corpus preparation<br/>15 PDFs → 9 cleaned guidelines"]
-    B --> C["A1 audit<br/>774 pages · 294,731 words"]
-    C --> D["A2 baseline<br/>Qwen2.5-3B · P1–P3"]
-    C --> E["B1 instruction data<br/>630 pairs · 504 train / 126 eval"]
-    E --> F["B2 QLoRA Adapter C<br/>NF4 · r=32 · 3 epochs"]
-    D --> G["B3 comparison<br/>baseline / NF4 / Adapter C"]
-    F --> G
-    G --> H["C1 decoding strategies"]
-    H --> I["C2 speculative decoding<br/>0.5B draft · k sweep"]
-    I --> J["C3/C4 production benchmark<br/>P1–P10 · memory · speed · cost"]
-    J --> K["CSV, plot, adapter, and dataset outputs<br/>Google Drive results folder"]
-```
 
 ## Repository materials
 
