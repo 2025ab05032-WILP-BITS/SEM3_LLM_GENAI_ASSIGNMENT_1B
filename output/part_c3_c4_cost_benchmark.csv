@@ -1,0 +1,4 @@
+Configuration,Peak VRAM (GB),Mean Latency (s),Throughput (tok/s),Cost / 1M Tok (₹ @ 3.0/hr)
+4-bit NF4 Base (P1-P10),6.12,13.8295,10.85,76.83
+4-bit NF4 + Speculative k=3 (P1-P10),6.16,13.6066,11.33,73.54
+C4 Production: Adapter C + NF4 + Spec k=3,6.16,18.9369,8.24,101.13

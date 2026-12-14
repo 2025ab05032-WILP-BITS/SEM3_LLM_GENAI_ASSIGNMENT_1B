@@ -1,0 +1,6 @@
+Model Variant,Source Cite Rate,Disclaimer Rate,Mean Latency (s),Mean Tok/s
+"Base 16-bit (Part A2, P1-P3)",0.0%,0.0%,39.3167,6.7
+"NF4 Control (Adapter Disabled, P1-P3)",0.0%,0.0%,25.0969,10.27
+QLoRA Adapter C (P1-P3),0.0%,0.0%,31.1287,8.22
+NF4 Control (Held-Out 20),5.0%,0.0%,20.4586,10.68
+QLoRA Adapter C (Held-Out 20),0.0%,0.0%,25.9162,8.49

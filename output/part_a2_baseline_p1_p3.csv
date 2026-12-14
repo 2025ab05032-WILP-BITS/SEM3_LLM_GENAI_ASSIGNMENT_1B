@@ -1,0 +1,44 @@
+prompt_id,prompt,response,new_tokens,latency_s,tok_per_sec
+P1,What are the initial empirical antibiotic regimens and first-hour resuscitation steps for adults presenting with community-acquired sepsis?,"Community-acquired sepsis in adults is a medical emergency that requires prompt recognition and treatment to improve outcomes. The initial management of sepsis includes both empirical antibiotic therapy and first-hour resuscitation steps. Here’s an overview of these aspects:
+
+### Initial Empirical Antibiotic Regimens
+
+Empirical antibiotic therapy is initiated before the causative organism is identified. The choice of antibiotics depends on the suspected source of infection and local antimicrobial resistance patterns. For community-acquired sepsis, the following guidelines can be considered:
+
+1. **Gram-Negative Bacteria**: If there is suspicion of a gram-negative infection (e.g., from urinary tract infection, pneumonia, or bloodstream infection), broad-spectrum antibiotics such as:
+   - Piperacillin-tazobactam
+   - Cefepime
+   - Ceftazidime
+   - Meropenem
+
+2. **Gram-Positive Bacteria**: If there is suspicion of a gram-positive infection (e.g., from skin and soft tissue infections, respiratory tract infections, or bloodstream infections):
+   - Vancomycin
+   - Teicoplanin
+   - Linezolid
+   - Daptomycin
+
+3. **Fungal Infections**: If there is clinical suspicion of fungal",256,49.1277,5.21
+P2,"Summarize the diagnostic criteria, severity grading, and acute airway/fluid management steps for acute pancreatitis in adults.","Acute pancreatitis is an inflammatory condition of the pancreas that can range from mild to severe. The diagnosis and management of acute pancreatitis involve several key aspects including diagnostic criteria, severity grading, and acute airway/fluid management steps.
+
+### Diagnostic Criteria
+
+The diagnosis of acute pancreatitis typically involves clinical symptoms, physical examination findings, and laboratory tests. Common symptoms include abdominal pain, nausea, vomiting, and fever. Laboratory tests often show elevated serum amylase and lipase levels, which are specific markers for pancreatic inflammation. Imaging studies such as ultrasound, CT scan, or MRI may also be used to assess the extent of the disease.
+
+### Severity Grading
+
+The severity of acute pancreatitis can be graded based on clinical presentation and organ dysfunction. The most commonly used grading systems are:
+
+1. **Ranson's Criteria**: This system evaluates six factors: age over 60 years, white blood cell count >12,000/µL, serum creatinine >1.5 mg/dL, platelet count <100,000/µL, and presence of shock.
+   
+2. **APACHE II Score**: This scoring system evaluates multiple parameters including age, comorbidities, and organ dysfunction to predict mortality risk",256,34.7353,7.37
+P3,"What are the first-line pharmacologic treatments, target blood pressure thresholds, and monitoring parameters for hypertensive emergency with acute end-organ damage?","Hypertensive emergencies are characterized by severe hypertension (typically systolic blood pressure ≥180 mmHg or diastolic blood pressure ≥120 mmHg) accompanied by acute end-organ damage. The goal of treatment is to rapidly reduce blood pressure to a safe level while minimizing the risk of complications. Here’s an overview of the first-line pharmacologic treatments, target blood pressure thresholds, and monitoring parameters:
+
+### First-Line Pharmacologic Treatments
+
+1. **Labetalol**:
+   - **Mechanism**: Labetalol is a non-selective beta-blocker and alpha-adrenergic receptor antagonist. It can be used as a first-line agent due to its dual mechanism of action.
+   - **Dosage**: Start with 5-10 mg IV push, followed by 5-10 mg every 5 minutes until BP is controlled.
+
+2. **Nicardipine**:
+   - **Mechanism**: Nicardipine is a calcium channel blocker that dilates blood vessels, reducing systemic vascular resistance and lowering blood pressure.
+   - **Dosage**: Start with 10-20 mg IV push, followed by 10-20 mg every 5 minutes until BP is controlled",256,34.0871,7.51

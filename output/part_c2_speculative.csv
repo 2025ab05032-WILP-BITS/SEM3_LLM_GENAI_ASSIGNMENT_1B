@@ -1,0 +1,6 @@
+Mode,k (assistant_tokens),Mean Latency (s),Mean Tok/s,Speedup vs AR
+Autoregressive (No Draft),0,17.8969,8.39,1.00x
+"Speculative (0.5B Draft, k=3)",3,15.4105,9.74,1.16x
+"Speculative (0.5B Draft, k=5)",5,15.6057,9.62,1.15x
+"Speculative (0.5B Draft, k=10)",10,15.4803,9.7,1.16x
+"Speculative (0.5B Draft, k=20)",20,15.4147,9.74,1.16x
