@@ -3,7 +3,7 @@
 <html lang="en">
 <head><meta charset="utf-8"/>
 <meta content="width=device-width, initial-scale=1.0" name="viewport"/>
-<title>Variant4_Clinical_Protocol_Assistant_Project1B (3) (1)</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
+<title>Variant4_Clinical_Protocol_Assistant_Project1B</title><script src="https://cdnjs.cloudflare.com/ajax/libs/require.js/2.1.10/require.min.js"></script>
 <style type="text/css">
     pre { line-height: 125%; }
 td.linenos .normal { color: inherit; background-color: transparent; padding-left: 5px; padding-right: 5px; }
@@ -7807,10 +7807,19 @@ a.anchor-link {
 <blockquote>
 &lt;p&gt;<strong>Variant 4 disclaimer requirement.</strong> Every response must include <em>"This output is for educational/reference purposes only and must not replace professional clinical judgment."</em> The disclaimer is appended to <strong>every</strong> instruction-response pair in <code>instruction_dataset.jsonl</code>. A serving guard (<code>ensure_disclaimer</code>) also enforces it for any generated answer. Native compliance is reported separately for each model.&lt;/p&gt;
 </blockquote>
-&lt;thead&gt;&lt;th&gt;Part&lt;/th&gt;&lt;th&gt;Task&lt;/th&gt;&lt;th style="text-align:right"&gt;Marks&lt;/th&gt;&lt;th&gt;Section&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+
+&lt;thead&gt;
+
+  &lt;th&gt;Part&lt;/th&gt;
+  &lt;th&gt;Task&lt;/th&gt;
+  &lt;th style="text-align:right"&gt;Marks&lt;/th&gt;
+  &lt;th&gt;Section&lt;/th&gt;
+
+&lt;/thead&gt;
+&lt;tbody&gt;
+
+&lt;/tbody&gt;
+<table>&lt;tbody&gt;<tr></tr><tr>
 <td>A</td>
 <td>Step 1 — PDF collection, page-wise extraction, cleaning (length / dedup / language)</td>
 <td>1</td>
@@ -7863,13 +7872,20 @@ a.anchor-link {
 <td>Optional extension — adapter + NF4 + speculative decoding</td>
 <td>0</td>
 <td>C4</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 &lt;p&gt;<strong>Pipeline:</strong> <code>raw_pdfs/*.pdf</code> → <code>domain_corpus/*.txt</code> → <code>instruction_dataset.jsonl</code> → QLoRA Adapter C → decoding / speculative / NF4 benchmarks → ₹ per 1M tokens.&lt;/p&gt;
-&lt;h3 id="Models-(one-tokenizer-family-throughout)"&gt;Models (one tokenizer family throughout)<a class="anchor-link" href="#Models-(one-tokenizer-family-throughout)">¶</a>&lt;/h3&gt;&lt;thead&gt;&lt;th&gt;Role&lt;/th&gt;&lt;th&gt;Model&lt;/th&gt;&lt;th&gt;Reason&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+&lt;h3 id="Models-(one-tokenizer-family-throughout)"&gt;Models (one tokenizer family throughout)<a class="anchor-link" href="#Models-(one-tokenizer-family-throughout)">¶</a>&lt;/h3&gt;
+&lt;thead&gt;
+
+  &lt;th&gt;Role&lt;/th&gt;
+  &lt;th&gt;Model&lt;/th&gt;
+  &lt;th&gt;Reason&lt;/th&gt;
+
+&lt;/thead&gt;
+&lt;tbody&gt;
+
+&lt;/tbody&gt;
+<table>&lt;tbody&gt;<tr></tr><tr>
 <td>Base / target (Parts A–C)</td>
 <td><code>Qwen/Qwen2.5-3B-Instruct</code></td>
 <td>≈3.1B parameters. bf16 weights ≈6 GB, so bf16 inference, QLoRA and a draft model all fit easily on an A100/L40S. Strong instruction following, 32k context, ungated on the Hub.</td>
@@ -7878,8 +7894,7 @@ a.anchor-link {
 <td>Draft (speculative decoding)</td>
 <td><code>Qwen/Qwen2.5-0.5B-Instruct</code></td>
 <td>Same tokenizer and the same 151,936-row vocabulary, which assisted generation requires. About six times fewer parameters than the target.</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 &lt;h3 id="How-to-run"&gt;How to run<a class="anchor-link" href="#How-to-run">¶</a>&lt;/h3&gt;<ol>
 <li>Upload <code>project1b.tar.gz</code>, containing <code>raw_pdfs/</code>, <code>domain_corpus/</code>, <code>results/</code>, and this notebook, to <code>/workspace</code> and extract it to <code>/workspace/project1b</code>.</li>
 <li>Open this notebook from <code>/workspace/project1b</code> and select <strong>Kernel → Restart Kernel and Run All Cells</strong>. The models (about 7 GB) download to <code>/workspace/hf_cache</code> by default. Budget about 45–75 minutes for the run.</li>
@@ -8525,10 +8540,20 @@ a.anchor-link {
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;source&lt;/th&gt;&lt;th&gt;prompt&lt;/th&gt;&lt;th&gt;key facts&lt;/th&gt;&lt;th&gt;reference passage (verbatim corpus text)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;source&lt;/th&gt;
+      &lt;th&gt;prompt&lt;/th&gt;
+      &lt;th&gt;key facts&lt;/th&gt;
+      &lt;th&gt;reference passage (verbatim corpus text)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr>
 <td>P1</td>
 <td>NICE__pneumonia-diagnosis-and-management-pdf-66144010347205</td>
 <td>According to NICE guideline NG250, how long should antibiotic treatment last for adults with community-acquired pneumonia, and when should it be continued for longer?</td>
@@ -8597,8 +8622,7 @@ a.anchor-link {
 <td>What are the key safe injection practices that CDC recommends for outpatient healthcare settings?</td>
 <td>aseptic, single[- ](?:dose|use), multi-?dose, sharps, needle, syringe</td>
 <td>recommendations for safe injection practices in outpatient settings: 1. Use aseptic technique when preparing and administering medications. 2. Cleanse the access diaphragms of medication vials with alcohol before inserting a device into the vial. 3. Never admi…</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -8622,10 +8646,17 @@ According to NICE guideline NG250, how long should antibiotic treatment last for
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 &lt;h1 id="PART-A-%E2%80%94-Domain-Data-Collection-&amp;-Baseline"&gt;PART A — Domain Data Collection &amp; Baseline<a class="anchor-link" href="#PART-A-%E2%80%94-Domain-Data-Collection-&amp;-Baseline">¶</a>&lt;/h1&gt;&lt;h2 id="A1.-Step-1-%E2%80%94-Domain-data-collection-&amp;-cleaning-(1-mark)"&gt;A1. Step 1 — Domain data collection &amp; cleaning (1 mark)<a class="anchor-link" href="#A1.-Step-1-%E2%80%94-Domain-data-collection-&amp;-cleaning-(1-mark)">¶</a>&lt;/h2&gt;&lt;p&gt;<strong>Sources (Variant 4).</strong> Fifteen freely downloadable clinical PDFs in <code>raw_pdfs/&lt;publisher&gt;/</code>.&lt;/p&gt;
-&lt;thead&gt;&lt;th&gt;Publisher&lt;/th&gt;&lt;th&gt;Documents&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+
+&lt;thead&gt;
+
+  &lt;th&gt;Publisher&lt;/th&gt;
+  &lt;th&gt;Documents&lt;/th&gt;
+
+&lt;/thead&gt;
+&lt;tbody&gt;
+
+&lt;/tbody&gt;
+<table>&lt;tbody&gt;<tr></tr><tr>
 <td>WHO</td>
 <td>Consolidated TB guidelines Module 4 (treatment &amp; care) and Module 6 (TB &amp; comorbidities), and Guideline for pharmacological treatment of hypertension in adults (2021)</td>
 </tr>
@@ -8640,8 +8671,7 @@ According to NICE guideline NG250, how long should antibiotic treatment last for
 <tr>
 <td>ICMR</td>
 <td>Guidelines for Management of Type 2 Diabetes 2018 (plus a duplicate download), and Standard Treatment Workflows (T1DM, T2DM, hypertension, endocrinology, STW Vol 3)</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 &lt;p&gt;<strong>Method.</strong> The tested pipeline from <code>01_prepare_domain_corpus.ipynb</code> is included so the notebook is self-contained.&lt;/p&gt;
 <ol>
 <li><strong>Page-by-page extraction.</strong> <code>pdfplumber</code> word geometry with one record per physical page and provenance retained. Each document is written as one <code>.txt</code> file with page markers.</li>
@@ -9796,11 +9826,39 @@ Output folders: domain_corpus/, data/ and results/
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;step&lt;/th&gt;&lt;th&gt;#PDFs active&lt;/th&gt;&lt;th&gt;#.txt files&lt;/th&gt;&lt;th&gt;pages extracted&lt;/th&gt;&lt;th&gt;pages with retained text&lt;/th&gt;&lt;th&gt;words retained&lt;/th&gt;&lt;th&gt;PDFs removed&lt;/th&gt;&lt;th&gt;words removed&lt;/th&gt;&lt;th&gt;% words removed&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>0 Inventory (PDFs on disk)</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;step&lt;/th&gt;
+      &lt;th&gt;#PDFs active&lt;/th&gt;
+      &lt;th&gt;#.txt files&lt;/th&gt;
+      &lt;th&gt;pages extracted&lt;/th&gt;
+      &lt;th&gt;pages with retained text&lt;/th&gt;
+      &lt;th&gt;words retained&lt;/th&gt;
+      &lt;th&gt;PDFs removed&lt;/th&gt;
+      &lt;th&gt;words removed&lt;/th&gt;
+      &lt;th&gt;% words removed&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>0 Inventory (PDFs on disk)</td>
 <td>39</td>
 <td>0</td>
 <td>1798</td>
@@ -9810,8 +9868,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>0</td>
 <td>0.0</td>
 </tr>
-<tr>
-<td>1 Page-wise text extraction</td>
+<tr><td>1 Page-wise text extraction</td>
 <td>39</td>
 <td>0</td>
 <td>1798</td>
@@ -9821,8 +9878,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>0</td>
 <td>0.0</td>
 </tr>
-<tr>
-<td>2 Layout cleanup (tables, captions, refs, workflows)</td>
+<tr><td>2 Layout cleanup (tables, captions, refs, workflows)</td>
 <td>39</td>
 <td>0</td>
 <td>1798</td>
@@ -9832,8 +9888,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>150188</td>
 <td>25.7</td>
 </tr>
-<tr>
-<td>3 Length filter (&gt;= 1,000 words)</td>
+<tr><td>3 Length filter (&gt;= 1,000 words)</td>
 <td>29</td>
 <td>0</td>
 <td>1798</td>
@@ -9843,8 +9898,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>1775</td>
 <td>0.4</td>
 </tr>
-<tr>
-<td>4 Language filter (langdetect en ≥ 0.90)</td>
+<tr><td>4 Language filter (langdetect en ≥ 0.90)</td>
 <td>29</td>
 <td>0</td>
 <td>1798</td>
@@ -9854,8 +9908,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>0</td>
 <td>0.0</td>
 </tr>
-<tr>
-<td>5 Deduplication (SHA-256 + Jaccard)</td>
+<tr><td>5 Deduplication (SHA-256 + Jaccard)</td>
 <td>27</td>
 <td>0</td>
 <td>1798</td>
@@ -9865,8 +9918,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>12844</td>
 <td>3.0</td>
 </tr>
-<tr>
-<td>6 Final corpus (.txt written)</td>
+<tr><td>6 Final corpus (.txt written)</td>
 <td>27</td>
 <td>27</td>
 <td>1798</td>
@@ -9875,8 +9927,7 @@ Output folders: domain_corpus/, data/ and results/
 <td>0</td>
 <td>0</td>
 <td>0.0</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -9948,199 +9999,236 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;file&lt;/th&gt;&lt;th&gt;pages&lt;/th&gt;&lt;th&gt;words&lt;/th&gt;&lt;th&gt;kB&lt;/th&gt;&lt;th&gt;share of words (%)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;th&gt;7&lt;/th&gt;&lt;th&gt;8&lt;/th&gt;&lt;th&gt;9&lt;/th&gt;&lt;th&gt;10&lt;/th&gt;&lt;th&gt;11&lt;/th&gt;&lt;th&gt;12&lt;/th&gt;&lt;th&gt;13&lt;/th&gt;&lt;th&gt;14&lt;/th&gt;&lt;th&gt;15&lt;/th&gt;&lt;th&gt;16&lt;/th&gt;&lt;th&gt;17&lt;/th&gt;&lt;th&gt;18&lt;/th&gt;&lt;th&gt;19&lt;/th&gt;&lt;th&gt;20&lt;/th&gt;&lt;th&gt;21&lt;/th&gt;&lt;th&gt;22&lt;/th&gt;&lt;th&gt;23&lt;/th&gt;&lt;th&gt;24&lt;/th&gt;&lt;th&gt;25&lt;/th&gt;&lt;th&gt;26&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>1724842969_icmr_consensus_guidelines_on__do_not_attempt_ijmr.txt</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;file&lt;/th&gt;
+      &lt;th&gt;pages&lt;/th&gt;
+      &lt;th&gt;words&lt;/th&gt;
+      &lt;th&gt;kB&lt;/th&gt;
+      &lt;th&gt;share of words (%)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+      &lt;th&gt;7&lt;/th&gt;
+      
+      &lt;th&gt;8&lt;/th&gt;
+      
+      &lt;th&gt;9&lt;/th&gt;
+      
+      &lt;th&gt;10&lt;/th&gt;
+      
+      &lt;th&gt;11&lt;/th&gt;
+      
+      &lt;th&gt;12&lt;/th&gt;
+      
+      &lt;th&gt;13&lt;/th&gt;
+      
+      &lt;th&gt;14&lt;/th&gt;
+      
+      &lt;th&gt;15&lt;/th&gt;
+      
+      &lt;th&gt;16&lt;/th&gt;
+      
+      &lt;th&gt;17&lt;/th&gt;
+      
+      &lt;th&gt;18&lt;/th&gt;
+      
+      &lt;th&gt;19&lt;/th&gt;
+      
+      &lt;th&gt;20&lt;/th&gt;
+      
+      &lt;th&gt;21&lt;/th&gt;
+      
+      &lt;th&gt;22&lt;/th&gt;
+      
+      &lt;th&gt;23&lt;/th&gt;
+      
+      &lt;th&gt;24&lt;/th&gt;
+      
+      &lt;th&gt;25&lt;/th&gt;
+      
+      &lt;th&gt;26&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>1724842969_icmr_consensus_guidelines_on__do_not_attempt_ijmr.txt</td>
 <td>7</td>
 <td>3297</td>
 <td>21.8</td>
 <td>0.8</td>
 </tr>
-<tr>
-<td>1724843224_ec_guidance_covid19_06_05_2020.txt</td>
+<tr><td>1724843224_ec_guidance_covid19_06_05_2020.txt</td>
 <td>4</td>
 <td>1384</td>
 <td>9.4</td>
 <td>0.3</td>
 </tr>
-<tr>
-<td>1724844182_icmr_pripe2019.txt</td>
+<tr><td>1724844182_icmr_pripe2019.txt</td>
 <td>11</td>
 <td>3388</td>
 <td>24.4</td>
 <td>0.8</td>
 </tr>
-<tr>
-<td>1732704229_guidelinesforethicaluse.txt</td>
+<tr><td>1732704229_guidelinesforethicaluse.txt</td>
 <td>12</td>
 <td>2024</td>
 <td>14.4</td>
 <td>0.5</td>
 </tr>
-<tr>
-<td>1736419688_printedubcancerdocument.txt</td>
+<tr><td>1736419688_printedubcancerdocument.txt</td>
 <td>37</td>
 <td>12383</td>
 <td>81.7</td>
 <td>3.0</td>
 </tr>
-<tr>
-<td>Breast_Cancer.txt</td>
+<tr><td>Breast_Cancer.txt</td>
 <td>35</td>
 <td>10558</td>
 <td>70.0</td>
 <td>2.5</td>
 </tr>
-<tr>
-<td>Buccal_Mucosa_Cancer_final_pdf_9.6.14.txt</td>
+<tr><td>Buccal_Mucosa_Cancer_final_pdf_9.6.14.txt</td>
 <td>26</td>
 <td>8217</td>
 <td>52.9</td>
 <td>2.0</td>
 </tr>
-<tr>
-<td>CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.txt</td>
+<tr><td>CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS.txt</td>
 <td>17</td>
 <td>5163</td>
 <td>38.5</td>
 <td>1.2</td>
 </tr>
-<tr>
-<td>CDC__Infection_Control_HealthCar_Proff.txt</td>
+<tr><td>CDC__Infection_Control_HealthCar_Proff.txt</td>
 <td>45</td>
 <td>15585</td>
 <td>113.7</td>
 <td>3.7</td>
 </tr>
-<tr>
-<td>CDC__Recommendations_TB_Treatement.txt</td>
+<tr><td>CDC__Recommendations_TB_Treatement.txt</td>
 <td>24</td>
 <td>16828</td>
 <td>115.3</td>
 <td>4.0</td>
 </tr>
-<tr>
-<td>DHR-ICMR_Guidelines_on_Ricketesial_Diseases.txt</td>
+<tr><td>DHR-ICMR_Guidelines_on_Ricketesial_Diseases.txt</td>
 <td>10</td>
 <td>2289</td>
 <td>15.0</td>
 <td>0.5</td>
 </tr>
-<tr>
-<td>Esophagus_final_ICMR2014_0.txt</td>
+<tr><td>Esophagus_final_ICMR2014_0.txt</td>
 <td>28</td>
 <td>8994</td>
 <td>59.9</td>
 <td>2.1</td>
 </tr>
-<tr>
-<td>GUCBB_F.txt</td>
+<tr><td>GUCBB_F.txt</td>
 <td>31</td>
 <td>7918</td>
 <td>51.4</td>
 <td>1.9</td>
 </tr>
-<tr>
-<td>ICMR__ICMR_GuidelinesType2diabetes2018_0.txt</td>
+<tr><td>ICMR__ICMR_GuidelinesType2diabetes2018_0.txt</td>
 <td>58</td>
 <td>11531</td>
 <td>74.5</td>
 <td>2.7</td>
 </tr>
-<tr>
-<td>Larynx_and_Hypopharynx_Cancers_0.txt</td>
+<tr><td>Larynx_and_Hypopharynx_Cancers_0.txt</td>
 <td>38</td>
 <td>8442</td>
 <td>56.9</td>
 <td>2.0</td>
 </tr>
-<tr>
-<td>NGSCR_2013_0.txt</td>
+<tr><td>NGSCR_2013_0.txt</td>
 <td>46</td>
 <td>13150</td>
 <td>87.2</td>
 <td>3.1</td>
 </tr>
-<tr>
-<td>NICE__pneumonia-diagnosis-and-management-pdf-66144010347205.txt</td>
+<tr><td>NICE__pneumonia-diagnosis-and-management-pdf-66144010347205.txt</td>
 <td>44</td>
 <td>10495</td>
 <td>69.9</td>
 <td>2.5</td>
 </tr>
-<tr>
-<td>NICE__pneumonia-diagnosis-and-management-pdf-nextVersion.txt</td>
+<tr><td>NICE__pneumonia-diagnosis-and-management-pdf-nextVersion.txt</td>
 <td>10</td>
 <td>3284</td>
 <td>21.2</td>
 <td>0.8</td>
 </tr>
-<tr>
-<td>PROBIOTICS_GUIDELINES.txt</td>
+<tr><td>PROBIOTICS_GUIDELINES.txt</td>
 <td>14</td>
 <td>2887</td>
 <td>19.8</td>
 <td>0.7</td>
 </tr>
-<tr>
-<td>SARCOMA_AND_OSTEOSARCOMA_final_pdf_0.txt</td>
+<tr><td>SARCOMA_AND_OSTEOSARCOMA_final_pdf_0.txt</td>
 <td>36</td>
 <td>11388</td>
 <td>76.0</td>
 <td>2.7</td>
 </tr>
-<tr>
-<td>Standard_Operating_Procedure_SOP_for_introduction_of_public_Health_Pesticides_including_Biolarvicides_in_the_National_Vector_Control_Programme.txt</td>
+<tr><td>Standard_Operating_Procedure_SOP_for_introduction_of_public_Health_Pesticides_including_Biolarvicides_in_the_National_Vector_Control_Programme.txt</td>
 <td>6</td>
 <td>1662</td>
 <td>10.8</td>
 <td>0.4</td>
 </tr>
-<tr>
-<td>Uterine_Cancer.txt</td>
+<tr><td>Uterine_Cancer.txt</td>
 <td>35</td>
 <td>11788</td>
 <td>79.5</td>
 <td>2.8</td>
 </tr>
-<tr>
-<td>WHO__HypertensionInAdults-eng.txt</td>
+<tr><td>WHO__HypertensionInAdults-eng.txt</td>
 <td>51</td>
 <td>19827</td>
 <td>137.1</td>
 <td>4.7</td>
 </tr>
-<tr>
-<td>WHO__guidelines_on_TB.txt</td>
+<tr><td>WHO__guidelines_on_TB.txt</td>
 <td>420</td>
 <td>165720</td>
 <td>1105.7</td>
 <td>39.5</td>
 </tr>
-<tr>
-<td>WHO__guidelines_on_TB_Module6.txt</td>
+<tr><td>WHO__guidelines_on_TB_Module6.txt</td>
 <td>105</td>
 <td>46298</td>
 <td>311.3</td>
 <td>11.0</td>
 </tr>
-<tr>
-<td>cancer_0.txt</td>
+<tr><td>cancer_0.txt</td>
 <td>18</td>
 <td>5035</td>
 <td>29.9</td>
 <td>1.2</td>
 </tr>
-<tr>
-<td>tongue.txt</td>
+<tr><td>tongue.txt</td>
 <td>38</td>
 <td>9961</td>
 <td>65.2</td>
 <td>2.4</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -10334,58 +10422,77 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;property&lt;/th&gt;&lt;th&gt;value&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;th&gt;7&lt;/th&gt;&lt;th&gt;8&lt;/th&gt;&lt;th&gt;9&lt;/th&gt;&lt;th&gt;10&lt;/th&gt;&lt;th&gt;11&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>model</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;property&lt;/th&gt;
+      &lt;th&gt;value&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+      &lt;th&gt;7&lt;/th&gt;
+      
+      &lt;th&gt;8&lt;/th&gt;
+      
+      &lt;th&gt;9&lt;/th&gt;
+      
+      &lt;th&gt;10&lt;/th&gt;
+      
+      &lt;th&gt;11&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>model</td>
 <td>Qwen/Qwen2.5-3B-Instruct</td>
 </tr>
-<tr>
-<td>dtype</td>
+<tr><td>dtype</td>
 <td>torch.bfloat16</td>
 </tr>
-<tr>
-<td>total parameters</td>
+<tr><td>total parameters</td>
 <td>3,085,938,688</td>
 </tr>
-<tr>
-<td>decoder layers</td>
+<tr><td>decoder layers</td>
 <td>36</td>
 </tr>
-<tr>
-<td>hidden size</td>
+<tr><td>hidden size</td>
 <td>2048</td>
 </tr>
-<tr>
-<td>vocabulary size (embedding rows, config.vocab_size)</td>
+<tr><td>vocabulary size (embedding rows, config.vocab_size)</td>
 <td>151936</td>
 </tr>
-<tr>
-<td>tokenizer vocabulary incl. special tokens (len(tokenizer))</td>
+<tr><td>tokenizer vocabulary incl. special tokens (len(tokenizer))</td>
 <td>151665</td>
 </tr>
-<tr>
-<td>attention heads / KV heads (GQA)</td>
+<tr><td>attention heads / KV heads (GQA)</td>
 <td>16 / 2</td>
 </tr>
-<tr>
-<td>MLP intermediate size</td>
+<tr><td>MLP intermediate size</td>
 <td>11008</td>
 </tr>
-<tr>
-<td>max position embeddings</td>
+<tr><td>max position embeddings</td>
 <td>32768</td>
 </tr>
-<tr>
-<td>tied input/output embeddings</td>
+<tr><td>tied input/output embeddings</td>
 <td>True</td>
 </tr>
-<tr>
-<td>weights in VRM (GB)</td>
+<tr><td>weights in VRM (GB)</td>
 <td>6.17</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -10538,11 +10645,32 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;new_tokens&lt;/th&gt;&lt;th&gt;seconds&lt;/th&gt;&lt;th&gt;tok_per_s&lt;/th&gt;&lt;th&gt;words&lt;/th&gt;&lt;th&gt;rouge_l&lt;/th&gt;&lt;th&gt;key_fact_recall&lt;/th&gt;&lt;th&gt;n_unsupported&lt;/th&gt;&lt;th&gt;unsupported_numbers&lt;/th&gt;&lt;th&gt;has_disclaimer&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>P1</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;new_tokens&lt;/th&gt;
+      &lt;th&gt;seconds&lt;/th&gt;
+      &lt;th&gt;tok_per_s&lt;/th&gt;
+      &lt;th&gt;words&lt;/th&gt;
+      &lt;th&gt;rouge_l&lt;/th&gt;
+      &lt;th&gt;key_fact_recall&lt;/th&gt;
+      &lt;th&gt;n_unsupported&lt;/th&gt;
+      &lt;th&gt;unsupported_numbers&lt;/th&gt;
+      &lt;th&gt;has_disclaimer&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P1</td>
 <td>256</td>
 <td>7.124</td>
 <td>35.936</td>
@@ -10553,8 +10681,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td></td>
 <td>False</td>
 </tr>
-<tr>
-<td>P2</td>
+<tr><td>P2</td>
 <td>193</td>
 <td>5.315</td>
 <td>36.314</td>
@@ -10565,8 +10692,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td></td>
 <td>False</td>
 </tr>
-<tr>
-<td>P3</td>
+<tr><td>P3</td>
 <td>256</td>
 <td>7.105</td>
 <td>36.033</td>
@@ -10576,8 +10702,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>1</td>
 <td>1.73</td>
 <td>False</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -10627,10 +10752,18 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <li><strong>Remove noise.</strong> Remove repeated headers and footers and quarantine pages with two or more garbled sentences.</li>
 <li><strong>Build six pair types.</strong></li>
 </ul>
-&lt;thead&gt;&lt;th&gt;Type&lt;/th&gt;&lt;th&gt;Trigger&lt;/th&gt;&lt;th&gt;Example question&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+
+&lt;thead&gt;
+
+  &lt;th&gt;Type&lt;/th&gt;
+  &lt;th&gt;Trigger&lt;/th&gt;
+  &lt;th&gt;Example question&lt;/th&gt;
+
+&lt;/thead&gt;
+&lt;tbody&gt;
+
+&lt;/tbody&gt;
+<table>&lt;tbody&gt;<tr></tr><tr>
 <td><code>nice_recommendation</code></td>
 <td>NICE numbered recommendation with any bullets</td>
 <td>What does NICE guideline NG250 recommendation 1.5.5 advise if intravenous antibiotics are given?</td>
@@ -10659,8 +10792,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td><code>section_summary</code></td>
 <td>Reliable heading followed by prose</td>
 <td>What does the CDC/ACET TB program report say about contact investigation?</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 &lt;p&gt;Evidence-review text and conflict-of-interest statements are excluded. Questions and answers are deduplicated. A per-document cap limits the effect of the larger WHO TB guideline. Each response contains the verbatim extract, a <code>Source:</code> line and the mandatory disclaimer. The physical page number is stored in metadata.&lt;/p&gt;
 
 </div>
@@ -11535,50 +11667,67 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;stage&lt;/th&gt;&lt;th&gt;count&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;th&gt;7&lt;/th&gt;&lt;th&gt;8&lt;/th&gt;&lt;th&gt;9&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>corpus pages (domain_corpus/)</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;stage&lt;/th&gt;
+      &lt;th&gt;count&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+      &lt;th&gt;7&lt;/th&gt;
+      
+      &lt;th&gt;8&lt;/th&gt;
+      
+      &lt;th&gt;9&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>corpus pages (domain_corpus/)</td>
 <td>1206</td>
 </tr>
-<tr>
-<td>pages quarantined (column order / garbled text)</td>
+<tr><td>pages quarantined (column order / garbled text)</td>
 <td>106</td>
 </tr>
-<tr>
-<td>sentences parsed</td>
+<tr><td>sentences parsed</td>
 <td>12876</td>
 </tr>
-<tr>
-<td>headings detected</td>
+<tr><td>headings detected</td>
 <td>1933</td>
 </tr>
-<tr>
-<td>NICE numbered recommendations</td>
+<tr><td>NICE numbered recommendations</td>
 <td>50</td>
 </tr>
-<tr>
-<td>candidate pairs passing grounding</td>
+<tr><td>candidate pairs passing grounding</td>
 <td>1871</td>
 </tr>
-<tr>
-<td>unique question and answer pairs</td>
+<tr><td>unique question and answer pairs</td>
 <td>1347</td>
 </tr>
-<tr>
-<td>final balanced dataset</td>
+<tr><td>final balanced dataset</td>
 <td>1315</td>
 </tr>
-<tr>
-<td>train split (80%)</td>
+<tr><td>train split (80%)</td>
 <td>1052</td>
 </tr>
-<tr>
-<td>eval split (20%)</td>
+<tr><td>eval split (20%)</td>
 <td>263</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -11599,13 +11748,89 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;pair type&lt;/th&gt;&lt;th&gt;definition&lt;/th&gt;&lt;th&gt;dosing_threshold&lt;/th&gt;&lt;th&gt;list&lt;/th&gt;&lt;th&gt;nice_recommendation&lt;/th&gt;&lt;th&gt;recommendation&lt;/th&gt;&lt;th&gt;section_summary&lt;/th&gt;&lt;th&gt;All&lt;/th&gt;&lt;th&gt;source document&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;1724842969_icmr_consensus_guidelines_on__do_not_attempt_ijmr&lt;/th&gt;&lt;th&gt;1724843224_ec_guidance_covid19_06_05_2020&lt;/th&gt;&lt;th&gt;1724844182_icmr_pripe2019&lt;/th&gt;&lt;th&gt;1732704229_guidelinesforethicaluse&lt;/th&gt;&lt;th&gt;1736419688_printedubcancerdocument&lt;/th&gt;&lt;th&gt;Breast_Cancer&lt;/th&gt;&lt;th&gt;Buccal_Mucosa_Cancer_final_pdf_9.6.14&lt;/th&gt;&lt;th&gt;CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS&lt;/th&gt;&lt;th&gt;CDC__Infection_Control_HealthCar_Proff&lt;/th&gt;&lt;th&gt;CDC__Recommendations_TB_Treatement&lt;/th&gt;&lt;th&gt;DHR-ICMR_Guidelines_on_Ricketesial_Diseases&lt;/th&gt;&lt;th&gt;Esophagus_final_ICMR2014_0&lt;/th&gt;&lt;th&gt;GUCBB_F&lt;/th&gt;&lt;th&gt;ICMR__ICMR_GuidelinesType2diabetes2018_0&lt;/th&gt;&lt;th&gt;Larynx_and_Hypopharynx_Cancers_0&lt;/th&gt;&lt;th&gt;NGSCR_2013_0&lt;/th&gt;&lt;th&gt;NICE__pneumonia-diagnosis-and-management-pdf-66144010347205&lt;/th&gt;&lt;th&gt;NICE__pneumonia-diagnosis-and-management-pdf-nextVersion&lt;/th&gt;&lt;th&gt;PROBIOTICS_GUIDELINES&lt;/th&gt;&lt;th&gt;SARCOMA_AND_OSTEOSARCOMA_final_pdf_0&lt;/th&gt;&lt;th&gt;Standard_Operating_Procedure_SOP_for_introduction_of_public_Health_Pesticides_including_Biolarvicides_in_the_National_Vector_Control_Programme&lt;/th&gt;&lt;th&gt;Uterine_Cancer&lt;/th&gt;&lt;th&gt;WHO__HypertensionInAdults-eng&lt;/th&gt;&lt;th&gt;WHO__guidelines_on_TB&lt;/th&gt;&lt;th&gt;WHO__guidelines_on_TB_Module6&lt;/th&gt;&lt;th&gt;cancer_0&lt;/th&gt;&lt;th&gt;tongue&lt;/th&gt;&lt;th&gt;All&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-<td>0</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;pair type&lt;/th&gt;
+      &lt;th&gt;definition&lt;/th&gt;
+      &lt;th&gt;dosing_threshold&lt;/th&gt;
+      &lt;th&gt;list&lt;/th&gt;
+      &lt;th&gt;nice_recommendation&lt;/th&gt;
+      &lt;th&gt;recommendation&lt;/th&gt;
+      &lt;th&gt;section_summary&lt;/th&gt;
+      &lt;th&gt;All&lt;/th&gt;
+    
+      &lt;th&gt;source document&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;1724842969_icmr_consensus_guidelines_on__do_not_attempt_ijmr&lt;/th&gt;
+      
+      &lt;th&gt;1724843224_ec_guidance_covid19_06_05_2020&lt;/th&gt;
+      
+      &lt;th&gt;1724844182_icmr_pripe2019&lt;/th&gt;
+      
+      &lt;th&gt;1732704229_guidelinesforethicaluse&lt;/th&gt;
+      
+      &lt;th&gt;1736419688_printedubcancerdocument&lt;/th&gt;
+      
+      &lt;th&gt;Breast_Cancer&lt;/th&gt;
+      
+      &lt;th&gt;Buccal_Mucosa_Cancer_final_pdf_9.6.14&lt;/th&gt;
+      
+      &lt;th&gt;CDC__GUIDE_TO_INFECTION_PREVENTION_FOR_OUTPATIENT_SETTINGS&lt;/th&gt;
+      
+      &lt;th&gt;CDC__Infection_Control_HealthCar_Proff&lt;/th&gt;
+      
+      &lt;th&gt;CDC__Recommendations_TB_Treatement&lt;/th&gt;
+      
+      &lt;th&gt;DHR-ICMR_Guidelines_on_Ricketesial_Diseases&lt;/th&gt;
+      
+      &lt;th&gt;Esophagus_final_ICMR2014_0&lt;/th&gt;
+      
+      &lt;th&gt;GUCBB_F&lt;/th&gt;
+      
+      &lt;th&gt;ICMR__ICMR_GuidelinesType2diabetes2018_0&lt;/th&gt;
+      
+      &lt;th&gt;Larynx_and_Hypopharynx_Cancers_0&lt;/th&gt;
+      
+      &lt;th&gt;NGSCR_2013_0&lt;/th&gt;
+      
+      &lt;th&gt;NICE__pneumonia-diagnosis-and-management-pdf-66144010347205&lt;/th&gt;
+      
+      &lt;th&gt;NICE__pneumonia-diagnosis-and-management-pdf-nextVersion&lt;/th&gt;
+      
+      &lt;th&gt;PROBIOTICS_GUIDELINES&lt;/th&gt;
+      
+      &lt;th&gt;SARCOMA_AND_OSTEOSARCOMA_final_pdf_0&lt;/th&gt;
+      
+      &lt;th&gt;Standard_Operating_Procedure_SOP_for_introduction_of_public_Health_Pesticides_including_Biolarvicides_in_the_National_Vector_Control_Programme&lt;/th&gt;
+      
+      &lt;th&gt;Uterine_Cancer&lt;/th&gt;
+      
+      &lt;th&gt;WHO__HypertensionInAdults-eng&lt;/th&gt;
+      
+      &lt;th&gt;WHO__guidelines_on_TB&lt;/th&gt;
+      
+      &lt;th&gt;WHO__guidelines_on_TB_Module6&lt;/th&gt;
+      
+      &lt;th&gt;cancer_0&lt;/th&gt;
+      
+      &lt;th&gt;tongue&lt;/th&gt;
+      
+      &lt;th&gt;All&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr>
+<tr></tr><tr><td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -11613,8 +11838,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>1</td>
 <td>9</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -11622,8 +11846,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>4</td>
 <td>11</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>2</td>
 <td>0</td>
@@ -11631,8 +11854,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>2</td>
 <td>18</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>5</td>
 <td>0</td>
@@ -11640,8 +11862,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>5</td>
 <td>18</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>6</td>
 <td>3</td>
 <td>0</td>
@@ -11649,8 +11870,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>31</td>
 <td>69</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>5</td>
 <td>0</td>
@@ -11658,8 +11878,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>13</td>
 <td>40</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>1</td>
 <td>9</td>
 <td>0</td>
@@ -11667,8 +11886,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>4</td>
 <td>24</td>
 </tr>
-<tr>
-<td>2</td>
+<tr><td>2</td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
@@ -11676,8 +11894,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>2</td>
 <td>24</td>
 </tr>
-<tr>
-<td>1</td>
+<tr><td>1</td>
 <td>1</td>
 <td>1</td>
 <td>0</td>
@@ -11685,8 +11902,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>6</td>
 <td>16</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>1</td>
 <td>0</td>
@@ -11694,8 +11910,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>20</td>
 <td>105</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>1</td>
 <td>2</td>
 <td>0</td>
@@ -11703,8 +11918,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>0</td>
 <td>4</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>12</td>
 <td>0</td>
@@ -11712,8 +11926,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>6</td>
 <td>22</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>3</td>
 <td>0</td>
@@ -11721,8 +11934,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>11</td>
 <td>42</td>
 </tr>
-<tr>
-<td>1</td>
+<tr><td>1</td>
 <td>6</td>
 <td>3</td>
 <td>0</td>
@@ -11730,8 +11942,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>26</td>
 <td>88</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>2</td>
 <td>0</td>
@@ -11739,8 +11950,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>1</td>
 <td>7</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>5</td>
 <td>0</td>
@@ -11748,8 +11958,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>16</td>
 <td>68</td>
 </tr>
-<tr>
-<td>1</td>
+<tr><td>1</td>
 <td>0</td>
 <td>0</td>
 <td>42</td>
@@ -11757,8 +11966,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>11</td>
 <td>66</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>4</td>
 <td>0</td>
@@ -11766,8 +11974,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>6</td>
 <td>12</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -11775,8 +11982,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>1</td>
 <td>9</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>4</td>
 <td>0</td>
@@ -11784,8 +11990,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>27</td>
 <td>87</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>2</td>
 <td>0</td>
@@ -11793,8 +11998,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>0</td>
 <td>3</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>1</td>
 <td>6</td>
 <td>0</td>
@@ -11802,8 +12006,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>29</td>
 <td>81</td>
 </tr>
-<tr>
-<td>1</td>
+<tr><td>1</td>
 <td>12</td>
 <td>1</td>
 <td>0</td>
@@ -11811,8 +12014,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>9</td>
 <td>66</td>
 </tr>
-<tr>
-<td>4</td>
+<tr><td>4</td>
 <td>26</td>
 <td>35</td>
 <td>0</td>
@@ -11820,8 +12022,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>33</td>
 <td>260</td>
 </tr>
-<tr>
-<td>2</td>
+<tr><td>2</td>
 <td>4</td>
 <td>12</td>
 <td>0</td>
@@ -11829,8 +12030,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>20</td>
 <td>121</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>0</td>
 <td>0</td>
@@ -11838,8 +12038,7 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>10</td>
 <td>12</td>
 </tr>
-<tr>
-<td>0</td>
+<tr><td>0</td>
 <td>0</td>
 <td>13</td>
 <td>0</td>
@@ -11847,16 +12046,14 @@ Layout-cleanup decisions (page level): {'ruled_table_text_removed': 302, 'no_ext
 <td>13</td>
 <td>33</td>
 </tr>
-<tr>
-<td>12</td>
+<tr><td>12</td>
 <td>58</td>
 <td>131</td>
 <td>42</td>
 <td>765</td>
 <td>307</td>
 <td>1315</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -11980,10 +12177,17 @@ Training tokens per epoch: 130,832 (1052 examples)
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
 &lt;h2 id="B2.-QLoRA-fine-tuning-%E2%80%94-Adapter-C-(High-Capacity)-(2-marks)"&gt;B2. QLoRA fine-tuning — Adapter C (High Capacity) (2 marks)<a class="anchor-link" href="#B2.-QLoRA-fine-tuning-%E2%80%94-Adapter-C-(High-Capacity)-(2-marks)">¶</a>&lt;/h2&gt;&lt;p&gt;Adapter C uses rank 32 and adds the attention output projection <code>o_proj</code> to <code>q_proj</code> and <code>v_proj</code>. The ratio α/r = 1.0 controls the update scale on the small clinical corpus.&lt;/p&gt;
-&lt;thead&gt;&lt;th&gt;Setting&lt;/th&gt;&lt;th&gt;Value&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+
+&lt;thead&gt;
+
+  &lt;th&gt;Setting&lt;/th&gt;
+  &lt;th&gt;Value&lt;/th&gt;
+
+&lt;/thead&gt;
+&lt;tbody&gt;
+
+&lt;/tbody&gt;
+<table>&lt;tbody&gt;<tr></tr><tr>
 <td>Base model</td>
 <td>Qwen2.5-3B-Instruct, frozen NF4 weights and bf16 compute</td>
 </tr>
@@ -12018,8 +12222,7 @@ Training tokens per epoch: 130,832 (1052 examples)
 <tr>
 <td>Memory</td>
 <td>Non-reentrant gradient checkpointing, bf16 autocast</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -12262,54 +12465,72 @@ VRAM after loading NF4 base + LoRA: 2.74 GB
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;property&lt;/th&gt;&lt;th&gt;value&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;th&gt;7&lt;/th&gt;&lt;th&gt;8&lt;/th&gt;&lt;th&gt;9&lt;/th&gt;&lt;th&gt;10&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>adapter</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;property&lt;/th&gt;
+      &lt;th&gt;value&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+      &lt;th&gt;7&lt;/th&gt;
+      
+      &lt;th&gt;8&lt;/th&gt;
+      
+      &lt;th&gt;9&lt;/th&gt;
+      
+      &lt;th&gt;10&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>adapter</td>
 <td>C (r=32, alpha=32, q_proj/v_proj/o_proj)</td>
 </tr>
-<tr>
-<td>train examples / eval examples</td>
+<tr><td>train examples / eval examples</td>
 <td>1052 / 263</td>
 </tr>
-<tr>
-<td>optimizer steps</td>
+<tr><td>optimizer steps</td>
 <td>198</td>
 </tr>
-<tr>
-<td>train runtime (min)</td>
+<tr><td>train runtime (min)</td>
 <td>3.12</td>
 </tr>
-<tr>
-<td>train samples / s</td>
+<tr><td>train samples / s</td>
 <td>16.88</td>
 </tr>
-<tr>
-<td>final train loss (avg over run)</td>
+<tr><td>final train loss (avg over run)</td>
 <td>1.5354</td>
 </tr>
-<tr>
-<td>eval loss before → after</td>
+<tr><td>eval loss before → after</td>
 <td>3.2278 → 1.4031</td>
 </tr>
-<tr>
-<td>eval perplexity before → after</td>
+<tr><td>eval perplexity before → after</td>
 <td>25.22 → 4.07</td>
 </tr>
-<tr>
-<td>peak VRAM during training (GB)</td>
+<tr><td>peak VRAM during training (GB)</td>
 <td>11.02</td>
 </tr>
-<tr>
-<td>trainable parameters</td>
+<tr><td>trainable parameters</td>
 <td>12,091,392 (0.390%)</td>
 </tr>
-<tr>
-<td>adapter saved to</td>
+<tr><td>adapter saved to</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/outputs/adapter_c</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -12441,31 +12662,44 @@ VRAM after loading NF4 base + LoRA: 2.74 GB
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;model&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;prompt&lt;/th&gt;&lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;&lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;&lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>P1</td>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;model&lt;/th&gt;
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;prompt&lt;/th&gt;
+      &lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;
+      &lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;
+      &lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P1</td>
 <td>According to NICE guideline NG250, how long should antibiotic treatment last for adults with community-acquired pneumonia, and when should it be continued for longer?</td>
 <td>According to the NICE (National Institute for Health and Care Excellence) guideline NG250 (published in 2023), the duration of antibiotic treatment for adults with community-acquired pneumonia (CAP) is typically 5-7 days. This recommendation is based on the fact that most cases of CAP are caused by bacteria that are susceptible to antibiotics and that the risk of complications or the need for longer treatment is low.\n\nHowever, the guideline also notes that in certain circumstances, antibiotic treatment may need to be continued for longer:\n\n1. **In patients with severe CAP or underlying conditions:** If the patient has severe CAP or underlying conditions such as chronic obstructive pulmonary disease (COPD), heart failure, or diabetes, the guideline suggests that antibiotic treatment should be continued for 7-14 days.\n\n2. **In patients with a poor response to initial treatment:** If the patient does not improve within the first 5-7 days of treatment, the guideline recommends extending the course of antibiotics to 7-14 days.\n\n3. **In patients with a high risk of complications:** If the patient has a high risk of complications, such as those with immunosuppression or those who are elderly, the guideline suggests that antibiotic treatment should be continued for</td>
 <td>Antibiotic treatment should last for 5 days. However, if the patient has severe pneumonia, or is at high risk of complications, antibiotic treatment should be continued for longer.\n\nSource: NICE guideline NG250: Pneumonia: diagnosis and management.\n\nThis output is for educational/reference purposes only and must not replace professional clinical judgment.</td>
 <td>According to the National Institute for Health and Care Excellence (NICE) guidelines (NG250), the duration of antibiotic treatment for adults with community-acquired pneumonia (CAP) is typically 5-7 days. This is the standard treatment duration recommended by NICE.\n\nHowever, antibiotic treatment should be continued for longer in certain cases:\n\n1. **Severe or Complicated CAP**: If the pneumonia is severe or complicated (e.g., involves the lung's major airways, involves the pleura, or is associated with other serious underlying conditions), the treatment should be continued for 7-10 days.\n\n2. **Failure to Improve After 5 Days**: If the patient does not show signs of improvement after 5 days of treatment, the antibiotic treatment should be continued for a full 10 days.\n\n3. **Inadequate Response to Initial Treatment**: If the patient does not respond adequately to the initial 5-day course of antibiotics, the treatment should be extended to 10 days.\n\nIt's important to note that these guidelines are general and may vary based on local infection control practices and the specific clinical situation. Always follow the specific instructions provided by a healthcare provider.</td>
 </tr>
-<tr>
-<td>P2</td>
+<tr><td>P2</td>
 <td>According to the WHO hypertension guideline (2021), at what blood pressure levels should pharmacological antihypertensive treatment be started in adults?</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be considered for adults with hypertension if their blood pressure is consistently:\n\n- ≥140/90 mmHg (for adults aged 18 years and older)\n\nThe guideline recommends that blood pressure should be measured at least once every 2 years in adults aged 25 years and older, and more frequently in those with hypertension. For adults aged 18 years and older, the guideline suggests that pharmacological treatment should be initiated if the blood pressure is consistently ≥140/90 mmHg, or if the blood pressure is ≥130/80 mmHg in the presence of other cardiovascular risk factors.\n\nIt's important to note that the decision to start pharmacological treatment should be made on an individual basis, taking into account the patient's overall cardiovascular risk and other health conditions.</td>
 <td>Pharmacological antihypertensive treatment should be started in adults with systolic blood pressure ≥140 mmHg or diastolic blood pressure ≥90 mmHg, or in adults with systolic blood pressure ≥130 mmHg and diastolic blood pressure ≥80 mmHg if they have additional risk factors for cardiovascular disease (e.g. diabetes, chronic kidney disease, smoking, family history of premature cardiovascular disease).\n\nSource: WHO Guideline for the pharmacological treatment of hypertension in adults (2021).\n\nThis output is for educational/reference purposes only and must not replace professional clinical judgment.</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be started in adults with hypertension at the following blood pressure levels:\n\n- **Stage 1 hypertension (130-139/85-89 mmHg):** Treatment should be considered, especially if there are risk factors for cardiovascular disease.\n- **Stage 2 hypertension (≥140/≥90 mmHg):** Treatment should be initiated.\n\nIt's important to note that the decision to start treatment should also consider the presence of cardiovascular risk factors, such as diabetes, chronic kidney disease, or a history of stroke or heart attack. The guideline emphasizes that early treatment can reduce the risk of cardiovascular events and complications.</td>
 </tr>
-<tr>
-<td>P3</td>
+<tr><td>P3</td>
 <td>According to the ICMR type 2 diabetes guideline (2018), what is the recommended starting dose of metformin, and how should metformin be adjusted in renal insufficiency?</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Management Guidelines (2018), the recommended starting dose of metformin is 500 mg twice daily. This can be gradually increased to the maximum tolerated dose, which is typically 2000 mg per day in divided doses.\n\nRegarding the adjustment of metformin in renal insufficiency, the guidelines suggest the following:\n\n1. **Normal to Mild Renal Insufficiency (GFR &gt; 60 mL/min/1.73 m²):** No dose adjustment is required.\n\n2. **Moderate Renal Insufficiency (GFR 30-59 mL/min/1.73 m²):** The dose should be reduced by 50% from the standard dose.\n\n3. **Severe Renal Insufficiency (GFR &lt; 30 mL/min/1.73 m²):** The dose should be reduced by 25% from the standard dose.\n\nIt is important to note that in cases of severe renal insufficiency, metformin should be used with caution and under close medical supervision due to the risk of lactic acidosis. Additionally, patients with moderate to severe renal ins</td>
 <td>The recommended starting dose of metformin is 500 mg twice daily. Metformin should be adjusted in renal insufficiency as follows: 1. In mild renal insufficiency (GFR 60-89 ml/min/1.73 m2), no dose adjustment is required. 2. In moderate renal insufficiency (GFR 30-59 ml/min/1.73 m2), the dose should be reduced by 25% (i.e. 375 mg twice daily). 3. In severe renal insufficiency (GFR &lt;30 ml/min/1.73 m2), the dose should be reduced by 50% (i.e. 250 mg twice daily).\n\nSource: ICMR Guidelines for Management of Type 2 Diabetes (2018).\n\nThis output is for educational/reference purposes only and must not replace professional clinical judgment.</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Management Guidelines (2018), the recommended starting dose of metformin for the treatment of Type 2 diabetes is 500 mg twice daily. \n\nFor patients with renal insufficiency, the dose of metformin should be adjusted as follows:\n\n1. **Normal Renal Function**: Start with 500 mg twice daily.\n\n2. **Mild Renal Impairment (GFR 30-50 ml/min/1.73 m²)**: The dose can be increased to 1000 mg twice daily.\n\n3. **Moderate Renal Impairment (GFR 15-30 ml/min/1.73 m²)**: The dose can be increased to 1500 mg twice daily.\n\n4. **Severe Renal Impairment (GFR &lt;15 ml/min/1.73 m²)**: The dose can be increased to 2000 mg twice daily, but the patient should be closely monitored for lactic acidosis.\n\nIt is important to note that in cases of severe renal impairment, metformin should only be used if the benefits</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -12485,64 +12719,97 @@ VRAM after loading NF4 base + LoRA: 2.74 GB
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;key_fact_recall&lt;/th&gt;&lt;th&gt;rouge_l&lt;/th&gt;&lt;th&gt;n_unsupported&lt;/th&gt;&lt;th&gt;has_disclaimer&lt;/th&gt;&lt;th&gt;words&lt;/th&gt;&lt;th&gt;new_tokens&lt;/th&gt;&lt;th&gt;model&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;&lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;&lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-<td>0.365079</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;key_fact_recall&lt;/th&gt;
+      &lt;th&gt;rouge_l&lt;/th&gt;
+      &lt;th&gt;n_unsupported&lt;/th&gt;
+      &lt;th&gt;has_disclaimer&lt;/th&gt;
+      &lt;th&gt;words&lt;/th&gt;
+      &lt;th&gt;new_tokens&lt;/th&gt;
+    
+      &lt;th&gt;model&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;
+      
+      &lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;
+      
+      &lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr>
+<tr></tr><tr><td>0.365079</td>
 <td>0.201835</td>
 <td>0.333333</td>
 <td>0.0</td>
 <td>161.333333</td>
 <td>235.000000</td>
 </tr>
-<tr>
-<td>0.511905</td>
+<tr><td>0.511905</td>
 <td>0.205141</td>
 <td>0.666667</td>
 <td>0.0</td>
 <td>140.666667</td>
 <td>218.666667</td>
 </tr>
-<tr>
-<td>0.503968</td>
+<tr><td>0.503968</td>
 <td>0.247486</td>
 <td>1.333333</td>
 <td>1.0</td>
 <td>77.333333</td>
 <td>133.666667</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;model&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;&lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;&lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>P1</td>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;model&lt;/th&gt;
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;Baseline bf16 (Part A2)&lt;/th&gt;
+      &lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;
+      &lt;th&gt;QLoRA Adapter C (NF4 base)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P1</td>
 <td>0.00</td>
 <td>0.25</td>
 <td>0.25</td>
 </tr>
-<tr>
-<td>P2</td>
+<tr><td>P2</td>
 <td>0.67</td>
 <td>1.00</td>
 <td>0.83</td>
 </tr>
-<tr>
-<td>P3</td>
+<tr><td>P3</td>
 <td>0.43</td>
 <td>0.29</td>
 <td>0.43</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 </div>
@@ -12603,36 +12870,62 @@ VRAM after loading NF4 base + LoRA: 2.74 GB
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;rouge_l&lt;/th&gt;&lt;th&gt;has_disclaimer&lt;/th&gt;&lt;th&gt;cites_source&lt;/th&gt;&lt;th&gt;n_unsupported&lt;/th&gt;&lt;th&gt;words&lt;/th&gt;&lt;th&gt;model&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;&lt;th&gt;QLoRA Adapter C&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-<td>0.097981</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;rouge_l&lt;/th&gt;
+      &lt;th&gt;has_disclaimer&lt;/th&gt;
+      &lt;th&gt;cites_source&lt;/th&gt;
+      &lt;th&gt;n_unsupported&lt;/th&gt;
+      &lt;th&gt;words&lt;/th&gt;
+    
+      &lt;th&gt;model&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;NF4 base, adapter disabled&lt;/th&gt;
+      
+      &lt;th&gt;QLoRA Adapter C&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr>
+<tr></tr><tr><td>0.097981</td>
 <td>0.0</td>
 <td>0.0</td>
 <td>0.0</td>
 <td>153.6</td>
 </tr>
-<tr>
-<td>0.213021</td>
+<tr><td>0.213021</td>
 <td>0.8</td>
 <td>0.8</td>
 <td>0.1</td>
 <td>81.2</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;instruction&lt;/th&gt;&lt;th&gt;gold&lt;/th&gt;&lt;th&gt;text&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;instruction&lt;/th&gt;
+      &lt;th&gt;gold&lt;/th&gt;
+      &lt;th&gt;text&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr>
 <td>What is the WHO guidance on reduce the burden of HIV among people with TB?</td>
 <td>Routine HIV testing for people with presumptive and diagnosed TB 22. HIV testing services should be offered to all individuals with presumptive and diagnosed TB (strong recommendation, low quality of evidence) (10).</td>
 <td>The WHO 2015 consolidated guidelines on tuberculosis recommend that all people with TB should be tested for HIV, and that all people with HIV should be tested for TB.\n\nSource: WHO consolidated guidelines on tuberculosis. Module 6: tuberculosis and comorbidities.\n\nThis output is for educational/reference purposes only and must not replace professional clinical judgment.</td>
@@ -12656,8 +12949,7 @@ VRAM after loading NF4 base + LoRA: 2.74 GB
 <td>What does the ICMR type 2 diabetes guideline (2018) say about general Guidelines for using oral anti-hyperglycaemic agents?</td>
 <td>Type 2 diabetes is a heterogeneous disease and hence treatment should be individualized. In every case, due emphasis should be given to encouraging healthy lifestyle choices such as increasing physical activity and modification of diet. In some cases, lifestyle changes alone would suffice to attain therapeutic targets.</td>
 <td>The following general guidelines for using oral anti-hyperglycaemic agents should be followed:\n- The choice of oral anti-hyperglycaemic agents should be based on the patient’s clinical profile, the patient’s preference, and the cost of the drug.\n- The choice of oral anti-hyperglycaemic agents should be based on the patient’s clinical profile, the patient’s preference, and the cost of the drug.\n\nSource: ICMR Guidelines for Management of Type 2 Diabetes (2018).\n\nThis output is for educational/reference purposes only and must not replace professional clinical judgment.</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 </div>
@@ -12812,10 +13104,11 @@ This output is for educational/reference purposes only and must not replace prof
 </div>
 <div class="jp-InputArea jp-Cell-inputArea"><div class="jp-InputPrompt jp-InputArea-prompt">
 </div><div class="jp-RenderedHTMLCommon jp-RenderedMarkdown jp-MarkdownOutput" data-mime-type="text/markdown">
-&lt;h2 id="C1.-Decoding-strategies-&amp;-sampling-(3-marks)"&gt;C1. Decoding strategies &amp; sampling (3 marks)<a class="anchor-link" href="#C1.-Decoding-strategies-&amp;-sampling-(3-marks)">¶</a>&lt;/h2&gt;&lt;thead&gt;&lt;th&gt;Strategy&lt;/th&gt;&lt;th&gt;Settings (all with &lt;code&gt;max_new_tokens=150&lt;/code&gt;, seed 42)&lt;/th&gt;&lt;th&gt;When to use&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;/tbody&gt;<table>
-<tr>
-</tr>
-<tr>
+&lt;h2 id="C1.-Decoding-strategies-&amp;-sampling-(3-marks)"&gt;C1. Decoding strategies &amp; sampling (3 marks)<a class="anchor-link" href="#C1.-Decoding-strategies-&amp;-sampling-(3-marks)">¶</a>&lt;/h2&gt;
+&lt;thead&gt;
+
+  &lt;th&gt;Strategy&lt;/th&gt;
+  &lt;th&gt;Settings (all with <table>&lt;tbody&gt;<tr></tr><tr>
 <td>Greedy</td>
 <td><code>do_sample=False</code>, one beam</td>
 <td>Deterministic factual lookups</td>
@@ -12839,8 +13132,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>Temperature 1/2/3</td>
 <td><code>T ∈ {0.3, 0.7, 1.2}</code>, <code>top_k=0</code>, <code>top_p=1.0</code></td>
 <td>Tune sampling diversity</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 &lt;p&gt;Run each strategy once per prompt and compare tokens per second and total generation time per answer.&lt;/p&gt;
 
 </div>
@@ -12889,11 +13181,30 @@ This output is for educational/reference purposes only and must not replace prof
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;strategy&lt;/th&gt;&lt;th&gt;prompt&lt;/th&gt;&lt;th&gt;Greedy&lt;/th&gt;&lt;th&gt;Beam search&lt;/th&gt;&lt;th&gt;Top-K (k=50)&lt;/th&gt;&lt;th&gt;Top-P (p=0.9)&lt;/th&gt;&lt;th&gt;Temp 1 (T=0.3)&lt;/th&gt;&lt;th&gt;Temp 2 (T=0.7)&lt;/th&gt;&lt;th&gt;Temp 3 (T=1.2)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>Domain Prompt 1</td>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;strategy&lt;/th&gt;
+      &lt;th&gt;prompt&lt;/th&gt;
+      &lt;th&gt;Greedy&lt;/th&gt;
+      &lt;th&gt;Beam search&lt;/th&gt;
+      &lt;th&gt;Top-K (k=50)&lt;/th&gt;
+      &lt;th&gt;Top-P (p=0.9)&lt;/th&gt;
+      &lt;th&gt;Temp 1 (T=0.3)&lt;/th&gt;
+      &lt;th&gt;Temp 2 (T=0.7)&lt;/th&gt;
+      &lt;th&gt;Temp 3 (T=1.2)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>Domain Prompt 1</td>
 <td>According to the NICE (National Institute for Health and Care Excellence) guideline NG250 (published in 2023), the duration of antibiotic treatment for adults with community-acquired pneumonia (CAP) is typically 5-7 days. This recommendation is based on the fact that most cases of CAP are caused by… [150 tok · 4.4s · 34.4 tok/s]</td>
 <td>According to the NICE (National Institute for Health and Care Excellence) guideline NG250 (published in 2023), the duration of antibiotic treatment for adults with community-acquired pneumonia (CAP) is typically 5-7 days. The guideline recommends: 1. **5-7 Days**: This is the standard duration of an… [150 tok · 4.7s · 32.2 tok/s]</td>
 <td>According to the NICE (National Institute for Health and Care Excellence) guidelines (NG250), antibiotic treatment for community-acquired pneumonia (CAP) for adults should last a minimum of 5 days. In some cases, treatment beyond 5 days may be recommended if there's evidence of ongoing inflammation… [150 tok · 4.2s · 36.1 tok/s]</td>
@@ -12902,8 +13213,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>According to the NICE (National Institute for Health and Care Excellence) guidelines (NG250), the duration of antibiotic treatment for adults with community-acquired pneumonia (CAP) should be based on the type of antibiotic used and the severity of their illness. The guidelines recommend: 1. **Short… [150 tok · 4.1s · 36.2 tok/s]</td>
 <td>According to the NICE (National Institute for Health and Care Excellence) guidelines (NG250 - Effective Surgical Care Persona &amp; Operating Room Staff), current evidence for antibiotic treatment duration for acute bacteraemia is not specifically detailed in their Adult Chest Infection guidelines (NICE… [150 tok · 4.1s · 36.3 tok/s]</td>
 </tr>
-<tr>
-<td>Domain Prompt 2</td>
+<tr><td>Domain Prompt 2</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be considered for adults with hypertension if their blood pressure is consistently: - ≥140/90 mmHg (for adults aged 18 years and older) The guideline recommends that bloo… [150 tok · 4.1s · 36.3 tok/s]</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be considered for adults with hypertension based on the following blood pressure levels: 1. **Stage 1 Hypertension (130-139 mmHg systolic or 80-89 mmHg diastolic):** - Fo… [150 tok · 4.5s · 33.4 tok/s]</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be started in adults with: 1. A systolic blood pressure (SBP) ≥ 140 mmHg OR 2. A diastolic blood pressure (DBP) ≥ 90 mmHg AND At least one of the following additional ris… [150 tok · 4.2s · 36.0 tok/s]</td>
@@ -12912,8 +13222,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be started in adults with hypertension based on a risk assessment. The guideline suggests considering pharmacological treatment in the following blood pressure levels, bu… [150 tok · 4.1s · 36.2 tok/s]</td>
 <td>According to the World Health Organization (WHO) hypertension guideline (2021), pharmacological antihypertensive treatment should be started in non-pregnant adults with a blood pressure (BP) consistently above 140/90 mmHg. However, starting antihypertensive treatment earlier may be warranted for pat… [150 tok · 4.2s · 36.1 tok/s]</td>
 </tr>
-<tr>
-<td>Domain Prompt 3</td>
+<tr><td>Domain Prompt 3</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Management Guidelines (2018), the recommended starting dose of metformin is 500 mg twice daily. This can be gradually increased to the maximum tolerated dose, which is typically 2000 mg per day in divided doses. Regarding the… [150 tok · 4.2s · 36.1 tok/s]</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Management Guidelines (2018), the recommended starting dose of metformin is 500 mg twice a day. For adjustment in renal insufficiency, the ICMR guidelines suggest the following: 1. **Normal to Mild Renal Insufficiency (GFR ≥… [150 tok · 4.5s · 33.3 tok/s]</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Guidelines (2018), the recommended initial dose of Metformin for the treatment of Type 2 Diabetes Mellitus typically starts with 500 mg twice a day. However, there are specific considerations and adjustments needed for patien… [150 tok · 4.2s · 35.4 tok/s]</td>
@@ -12921,8 +13230,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Guidelines (2018), the recommended starting dose of metformin for the treatment of Type 2 Diabetes Mellitus (T2DM) is 500 mg twice a day. This can be gradually increased to the maximum tolerated dose or the target dose of 100… [150 tok · 4.2s · 35.8 tok/s]</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Guidelines (2018), the recommended starting dose of metformin for the treatment of Type 2 Diabetes Mellitus (T2DM) is 500 mg twice a day. This starting dose is followed by gradual increases in the dosage as tolerated, typical… [150 tok · 4.3s · 34.7 tok/s]</td>
 <td>According to the Indian Council of Medical Research (ICMR) Type 2 Diabetes Guidelines (2018), cautious titration from a starting dose is essential for administering metformin. ### Morbid Obesity or Severe Obesity For those who are morbidly or severely obese, metformin starting doses may be initiated… [150 tok · 4.4s · 34.2 tok/s]</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 </div>
@@ -13007,13 +13315,49 @@ This output is for educational/reference purposes only and must not replace prof
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;tok_per_s&lt;/th&gt;&lt;th&gt;seconds&lt;/th&gt;&lt;th&gt;new_tokens&lt;/th&gt;&lt;th&gt;key_fact_recall&lt;/th&gt;&lt;th&gt;rouge_l&lt;/th&gt;&lt;th&gt;distinct_2&lt;/th&gt;&lt;th&gt;repetition_3&lt;/th&gt;&lt;th&gt;n_unsupported&lt;/th&gt;&lt;th&gt;strategy&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;greedy&lt;/th&gt;&lt;th&gt;beam_search&lt;/th&gt;&lt;th&gt;top_k&lt;/th&gt;&lt;th&gt;top_p&lt;/th&gt;&lt;th&gt;temp_0.3&lt;/th&gt;&lt;th&gt;temp_0.7&lt;/th&gt;&lt;th&gt;temp_1.2&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-<td>35.610</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;tok_per_s&lt;/th&gt;
+      &lt;th&gt;seconds&lt;/th&gt;
+      &lt;th&gt;new_tokens&lt;/th&gt;
+      &lt;th&gt;key_fact_recall&lt;/th&gt;
+      &lt;th&gt;rouge_l&lt;/th&gt;
+      &lt;th&gt;distinct_2&lt;/th&gt;
+      &lt;th&gt;repetition_3&lt;/th&gt;
+      &lt;th&gt;n_unsupported&lt;/th&gt;
+    
+      &lt;th&gt;strategy&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;greedy&lt;/th&gt;
+      
+      &lt;th&gt;beam_search&lt;/th&gt;
+      
+      &lt;th&gt;top_k&lt;/th&gt;
+      
+      &lt;th&gt;top_p&lt;/th&gt;
+      
+      &lt;th&gt;temp_0.3&lt;/th&gt;
+      
+      &lt;th&gt;temp_0.7&lt;/th&gt;
+      
+      &lt;th&gt;temp_1.2&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr>
+<tr></tr><tr><td>35.610</td>
 <td>4.215</td>
 <td>150.0</td>
 <td>0.310</td>
@@ -13022,8 +13366,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.078</td>
 <td>0.333</td>
 </tr>
-<tr>
-<td>32.964</td>
+<tr><td>32.964</td>
 <td>4.552</td>
 <td>150.0</td>
 <td>0.365</td>
@@ -13032,8 +13375,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.095</td>
 <td>0.667</td>
 </tr>
-<tr>
-<td>35.793</td>
+<tr><td>35.793</td>
 <td>4.191</td>
 <td>150.0</td>
 <td>0.409</td>
@@ -13042,8 +13384,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.018</td>
 <td>0.000</td>
 </tr>
-<tr>
-<td>35.301</td>
+<tr><td>35.301</td>
 <td>4.250</td>
 <td>150.0</td>
 <td>0.298</td>
@@ -13052,8 +13393,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.026</td>
 <td>0.000</td>
 </tr>
-<tr>
-<td>35.932</td>
+<tr><td>35.932</td>
 <td>4.175</td>
 <td>150.0</td>
 <td>0.206</td>
@@ -13062,8 +13402,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.048</td>
 <td>0.000</td>
 </tr>
-<tr>
-<td>35.692</td>
+<tr><td>35.692</td>
 <td>4.204</td>
 <td>150.0</td>
 <td>0.242</td>
@@ -13072,8 +13411,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.060</td>
 <td>0.000</td>
 </tr>
-<tr>
-<td>35.502</td>
+<tr><td>35.502</td>
 <td>4.228</td>
 <td>150.0</td>
 <td>0.111</td>
@@ -13081,8 +13419,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.960</td>
 <td>0.013</td>
 <td>0.667</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13120,15 +13457,56 @@ This output is for educational/reference purposes only and must not replace prof
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th colspan="3" halign="left"&gt;key_fact_recall&lt;/th&gt;&lt;th colspan="3" halign="left"&gt;rouge_l&lt;/th&gt;&lt;th colspan="3" halign="left"&gt;distinct_2&lt;/th&gt;&lt;th colspan="3" halign="left"&gt;n_unsupported&lt;/th&gt;&lt;th&gt;strategy&lt;/th&gt;&lt;th&gt;temp_0.3&lt;/th&gt;&lt;th&gt;temp_0.7&lt;/th&gt;&lt;th&gt;temp_1.2&lt;/th&gt;&lt;th&gt;temp_0.3&lt;/th&gt;&lt;th&gt;temp_0.7&lt;/th&gt;&lt;th&gt;temp_1.2&lt;/th&gt;&lt;th&gt;temp_0.3&lt;/th&gt;&lt;th&gt;temp_0.7&lt;/th&gt;&lt;th&gt;temp_1.2&lt;/th&gt;&lt;th&gt;temp_0.3&lt;/th&gt;&lt;th&gt;temp_0.7&lt;/th&gt;&lt;th&gt;temp_1.2&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;P1&lt;/th&gt;&lt;th&gt;P2&lt;/th&gt;&lt;th&gt;P3&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-</tr>
-<tr>
-<td>0.000</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th colspan="3" halign="left"&gt;key_fact_recall&lt;/th&gt;
+      &lt;th colspan="3" halign="left"&gt;rouge_l&lt;/th&gt;
+      &lt;th colspan="3" halign="left"&gt;distinct_2&lt;/th&gt;
+      &lt;th colspan="3" halign="left"&gt;n_unsupported&lt;/th&gt;
+    
+      &lt;th&gt;strategy&lt;/th&gt;
+      &lt;th&gt;temp_0.3&lt;/th&gt;
+      &lt;th&gt;temp_0.7&lt;/th&gt;
+      &lt;th&gt;temp_1.2&lt;/th&gt;
+      &lt;th&gt;temp_0.3&lt;/th&gt;
+      &lt;th&gt;temp_0.7&lt;/th&gt;
+      &lt;th&gt;temp_1.2&lt;/th&gt;
+      &lt;th&gt;temp_0.3&lt;/th&gt;
+      &lt;th&gt;temp_0.7&lt;/th&gt;
+      &lt;th&gt;temp_1.2&lt;/th&gt;
+      &lt;th&gt;temp_0.3&lt;/th&gt;
+      &lt;th&gt;temp_0.7&lt;/th&gt;
+      &lt;th&gt;temp_1.2&lt;/th&gt;
+    
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;P1&lt;/th&gt;
+      
+      &lt;th&gt;P2&lt;/th&gt;
+      
+      &lt;th&gt;P3&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr>
+<tr></tr>
+<tr></tr><tr><td>0.000</td>
 <td>0.250</td>
 <td>0.000</td>
 <td>0.152</td>
@@ -13141,8 +13519,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.0</td>
 <td>1.0</td>
 </tr>
-<tr>
-<td>0.333</td>
+<tr><td>0.333</td>
 <td>0.333</td>
 <td>0.333</td>
 <td>0.251</td>
@@ -13155,8 +13532,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.0</td>
 <td>0.0</td>
 </tr>
-<tr>
-<td>0.286</td>
+<tr><td>0.286</td>
 <td>0.143</td>
 <td>0.000</td>
 <td>0.233</td>
@@ -13168,8 +13544,7 @@ This output is for educational/reference purposes only and must not replace prof
 <td>0.0</td>
 <td>0.0</td>
 <td>1.0</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13380,11 +13755,32 @@ Assisted-generation settings (defaults): {'num_assistant_tokens': 20, 'num_assis
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;target-only latency (s)&lt;/th&gt;&lt;th&gt;speculative latency (s)&lt;/th&gt;&lt;th&gt;target-only tok/s&lt;/th&gt;&lt;th&gt;speculative tok/s&lt;/th&gt;&lt;th&gt;speed-up (x)&lt;/th&gt;&lt;th&gt;identical output&lt;/th&gt;&lt;th&gt;ROUGE-L spec vs target&lt;/th&gt;&lt;th&gt;key-fact recall target&lt;/th&gt;&lt;th&gt;key-fact recall spec&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>P1</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;target-only latency (s)&lt;/th&gt;
+      &lt;th&gt;speculative latency (s)&lt;/th&gt;
+      &lt;th&gt;target-only tok/s&lt;/th&gt;
+      &lt;th&gt;speculative tok/s&lt;/th&gt;
+      &lt;th&gt;speed-up (x)&lt;/th&gt;
+      &lt;th&gt;identical output&lt;/th&gt;
+      &lt;th&gt;ROUGE-L spec vs target&lt;/th&gt;
+      &lt;th&gt;key-fact recall target&lt;/th&gt;
+      &lt;th&gt;key-fact recall spec&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P1</td>
 <td>4.229</td>
 <td>6.162</td>
 <td>35.468</td>
@@ -13395,8 +13791,7 @@ Assisted-generation settings (defaults): {'num_assistant_tokens': 20, 'num_assis
 <td>0.000</td>
 <td>0.000</td>
 </tr>
-<tr>
-<td>P2</td>
+<tr><td>P2</td>
 <td>4.264</td>
 <td>6.524</td>
 <td>35.181</td>
@@ -13407,8 +13802,7 @@ Assisted-generation settings (defaults): {'num_assistant_tokens': 20, 'num_assis
 <td>0.500</td>
 <td>1.000</td>
 </tr>
-<tr>
-<td>P3</td>
+<tr><td>P3</td>
 <td>4.142</td>
 <td>6.194</td>
 <td>36.217</td>
@@ -13418,8 +13812,7 @@ Assisted-generation settings (defaults): {'num_assistant_tokens': 20, 'num_assis
 <td>0.716</td>
 <td>0.429</td>
 <td>0.286</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13500,35 +13893,48 @@ Assisted-generation settings (defaults): {'num_assistant_tokens': 20, 'num_assis
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;num_assistant_tokens&lt;/th&gt;&lt;th&gt;tok_per_s&lt;/th&gt;&lt;th&gt;speed-up vs target&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>target only</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;num_assistant_tokens&lt;/th&gt;
+      &lt;th&gt;tok_per_s&lt;/th&gt;
+      &lt;th&gt;speed-up vs target&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>target only</td>
 <td>35.617</td>
 <td>1.000</td>
 </tr>
-<tr>
-<td>3</td>
+<tr><td>3</td>
 <td>27.562</td>
 <td>0.774</td>
 </tr>
-<tr>
-<td>5</td>
+<tr><td>5</td>
 <td>23.573</td>
 <td>0.662</td>
 </tr>
-<tr>
-<td>10</td>
+<tr><td>10</td>
 <td>16.946</td>
 <td>0.476</td>
 </tr>
-<tr>
-<td>20</td>
+<tr><td>20</td>
 <td>11.455</td>
 <td>0.322</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13729,28 +14135,40 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Configuration&lt;/th&gt;&lt;th&gt;Peak VRAM (GB)&lt;/th&gt;&lt;th&gt;Throughput (tok/s)&lt;/th&gt;&lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>bfloat16 (Part A baseline)</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;Configuration&lt;/th&gt;
+      &lt;th&gt;Peak VRAM (GB)&lt;/th&gt;
+      &lt;th&gt;Throughput (tok/s)&lt;/th&gt;
+      &lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>bfloat16 (Part A baseline)</td>
 <td>7.47</td>
 <td>35.94</td>
 <td>92.74</td>
 </tr>
-<tr>
-<td>4-bit NF4 quantized</td>
+<tr><td>4-bit NF4 quantized</td>
 <td>3.37</td>
 <td>26.08</td>
 <td>127.82</td>
 </tr>
-<tr>
-<td>4-bit + Speculative Decoding (Step 2)</td>
+<tr><td>4-bit + Speculative Decoding (Step 2)</td>
 <td>4.41</td>
 <td>21.73</td>
 <td>153.38</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13778,11 +14196,31 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Configuration&lt;/th&gt;&lt;th&gt;Weights resident (GB)&lt;/th&gt;&lt;th&gt;Peak VRAM (GB)&lt;/th&gt;&lt;th&gt;Throughput (tok/s)&lt;/th&gt;&lt;th&gt;Mean latency / prompt (s)&lt;/th&gt;&lt;th&gt;Tokens generated&lt;/th&gt;&lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;&lt;th&gt;Key-fact recall&lt;/th&gt;&lt;th&gt;Unsupported numbers&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>bfloat16 (Part A baseline)</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;Configuration&lt;/th&gt;
+      &lt;th&gt;Weights resident (GB)&lt;/th&gt;
+      &lt;th&gt;Peak VRAM (GB)&lt;/th&gt;
+      &lt;th&gt;Throughput (tok/s)&lt;/th&gt;
+      &lt;th&gt;Mean latency / prompt (s)&lt;/th&gt;
+      &lt;th&gt;Tokens generated&lt;/th&gt;
+      &lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;
+      &lt;th&gt;Key-fact recall&lt;/th&gt;
+      &lt;th&gt;Unsupported numbers&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>bfloat16 (Part A baseline)</td>
 <td>7.46</td>
 <td>7.47</td>
 <td>35.94</td>
@@ -13792,8 +14230,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>0.581</td>
 <td>1</td>
 </tr>
-<tr>
-<td>4-bit NF4 quantized</td>
+<tr><td>4-bit NF4 quantized</td>
 <td>3.32</td>
 <td>3.37</td>
 <td>26.08</td>
@@ -13803,8 +14240,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>0.655</td>
 <td>1</td>
 </tr>
-<tr>
-<td>4-bit + Speculative Decoding (Step 2)</td>
+<tr><td>4-bit + Speculative Decoding (Step 2)</td>
 <td>4.31</td>
 <td>4.41</td>
 <td>21.73</td>
@@ -13813,8 +14249,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>153.38</td>
 <td>0.672</td>
 <td>1</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -13889,90 +14324,119 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Configuration&lt;/th&gt;&lt;th&gt;identical to bf16 output&lt;/th&gt;&lt;th&gt;mean ROUGE-L vs bf16 output&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>4-bit NF4 quantized</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;Configuration&lt;/th&gt;
+      &lt;th&gt;identical to bf16 output&lt;/th&gt;
+      &lt;th&gt;mean ROUGE-L vs bf16 output&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>4-bit NF4 quantized</td>
 <td>0/10</td>
 <td>0.466</td>
 </tr>
-<tr>
-<td>4-bit + Speculative Decoding (Step 2)</td>
+<tr><td>4-bit + Speculative Decoding (Step 2)</td>
 <td>0/10</td>
 <td>0.458</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
 <div class="jp-OutputPrompt jp-OutputArea-prompt"></div>
 <div class="jp-RenderedHTMLCommon jp-RenderedHTML jp-OutputArea-output" data-mime-type="text/html" tabindex="0">
-<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;&lt;thead&gt;&lt;th&gt;configuration&lt;/th&gt;&lt;th&gt;id&lt;/th&gt;&lt;th&gt;4-bit + Speculative Decoding (Step 2)&lt;/th&gt;&lt;th&gt;4-bit NF4 quantized&lt;/th&gt;&lt;th&gt;bfloat16 (Part A baseline)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>P1</td>
+<div>&lt;style&gt;td {vertical-align:top;text-align:left;white-space:normal}&lt;/style&gt;
+  &lt;thead&gt;
+    
+      &lt;th&gt;configuration&lt;/th&gt;
+      &lt;th&gt;id&lt;/th&gt;
+      &lt;th&gt;4-bit + Speculative Decoding (Step 2)&lt;/th&gt;
+      &lt;th&gt;4-bit NF4 quantized&lt;/th&gt;
+      &lt;th&gt;bfloat16 (Part A baseline)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+      &lt;th&gt;&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>P1</td>
 <td>0.25</td>
 <td>0.25</td>
 <td>0.00</td>
 </tr>
-<tr>
-<td>P10</td>
+<tr><td>P10</td>
 <td>0.50</td>
 <td>0.50</td>
 <td>0.50</td>
 </tr>
-<tr>
-<td>P2</td>
+<tr><td>P2</td>
 <td>1.00</td>
 <td>0.83</td>
 <td>0.50</td>
 </tr>
-<tr>
-<td>P3</td>
+<tr><td>P3</td>
 <td>0.29</td>
 <td>0.29</td>
 <td>0.43</td>
 </tr>
-<tr>
-<td>P4</td>
+<tr><td>P4</td>
 <td>1.00</td>
 <td>1.00</td>
 <td>1.00</td>
 </tr>
-<tr>
-<td>P5</td>
+<tr><td>P5</td>
 <td>0.67</td>
 <td>0.67</td>
 <td>1.00</td>
 </tr>
-<tr>
-<td>P6</td>
+<tr><td>P6</td>
 <td>0.60</td>
 <td>0.60</td>
 <td>0.80</td>
 </tr>
-<tr>
-<td>P7</td>
+<tr><td>P7</td>
 <td>1.00</td>
 <td>1.00</td>
 <td>0.50</td>
 </tr>
-<tr>
-<td>P8</td>
+<tr><td>P8</td>
 <td>0.67</td>
 <td>0.67</td>
 <td>0.33</td>
 </tr>
-<tr>
-<td>P9</td>
+<tr><td>P9</td>
 <td>0.75</td>
 <td>0.75</td>
 <td>0.75</td>
-</tr>
-</table></div>
+</tr>&lt;/tbody&gt;</table></div>
 </div>
 </div>
 <div class="jp-OutputArea-child">
@@ -14101,11 +14565,33 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;Configuration&lt;/th&gt;&lt;th&gt;Peak VRAM (GB)&lt;/th&gt;&lt;th&gt;Throughput (tok/s)&lt;/th&gt;&lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;&lt;th&gt;Key-fact recall&lt;/th&gt;&lt;th&gt;Unsupported numbers&lt;/th&gt;&lt;th&gt;Disclaimer present (native)&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>bfloat16 (Part A baseline)</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;Configuration&lt;/th&gt;
+      &lt;th&gt;Peak VRAM (GB)&lt;/th&gt;
+      &lt;th&gt;Throughput (tok/s)&lt;/th&gt;
+      &lt;th&gt;Cost / 1M tokens (₹) @ 12.00/hr&lt;/th&gt;
+      &lt;th&gt;Key-fact recall&lt;/th&gt;
+      &lt;th&gt;Unsupported numbers&lt;/th&gt;
+      &lt;th&gt;Disclaimer present (native)&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>bfloat16 (Part A baseline)</td>
 <td>7.47</td>
 <td>35.94</td>
 <td>92.74</td>
@@ -14113,8 +14599,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>1</td>
 <td>0/10</td>
 </tr>
-<tr>
-<td>4-bit NF4 quantized</td>
+<tr><td>4-bit NF4 quantized</td>
 <td>3.37</td>
 <td>26.08</td>
 <td>127.82</td>
@@ -14122,8 +14607,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>1</td>
 <td>0/10</td>
 </tr>
-<tr>
-<td>4-bit + Speculative Decoding (Step 2)</td>
+<tr><td>4-bit + Speculative Decoding (Step 2)</td>
 <td>4.41</td>
 <td>21.73</td>
 <td>153.38</td>
@@ -14131,8 +14615,7 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>1</td>
 <td>0/10</td>
 </tr>
-<tr>
-<td>Adapter C + 4-bit NF4</td>
+<tr><td>Adapter C + 4-bit NF4</td>
 <td>3.42</td>
 <td>17.29</td>
 <td>192.76</td>
@@ -14140,16 +14623,14 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
 <td>6</td>
 <td>9/10</td>
 </tr>
-<tr>
-<td>Adapter C + 4-bit NF4 + speculative</td>
+<tr><td>Adapter C + 4-bit NF4 + speculative</td>
 <td>4.46</td>
 <td>17.05</td>
 <td>195.51</td>
 <td>0.446</td>
 <td>6</td>
 <td>9/10</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
@@ -14401,70 +14882,90 @@ GPU: NVIDIA L40S | hourly rate used: ₹12.00 | decoding: greedy, 150 max new to
         text-align: right;
     }
 &lt;/style&gt;
-&lt;thead&gt;&lt;th&gt;&lt;/th&gt;&lt;th&gt;deliverable&lt;/th&gt;&lt;th&gt;path&lt;/th&gt;&lt;th&gt;exists&lt;/th&gt;&lt;/thead&gt;&lt;tbody&gt;&lt;th&gt;0&lt;/th&gt;&lt;th&gt;1&lt;/th&gt;&lt;th&gt;2&lt;/th&gt;&lt;th&gt;3&lt;/th&gt;&lt;th&gt;4&lt;/th&gt;&lt;th&gt;5&lt;/th&gt;&lt;th&gt;6&lt;/th&gt;&lt;th&gt;7&lt;/th&gt;&lt;th&gt;8&lt;/th&gt;&lt;th&gt;9&lt;/th&gt;&lt;th&gt;10&lt;/th&gt;&lt;th&gt;11&lt;/th&gt;&lt;/tbody&gt;<table class="dataframe">
-<tr>
-</tr>
-<tr>
-<td>1. Notebook with outputs</td>
+
+  &lt;thead&gt;
+    
+      &lt;th&gt;&lt;/th&gt;
+      &lt;th&gt;deliverable&lt;/th&gt;
+      &lt;th&gt;path&lt;/th&gt;
+      &lt;th&gt;exists&lt;/th&gt;
+    
+  &lt;/thead&gt;
+  &lt;tbody&gt;
+    
+      &lt;th&gt;0&lt;/th&gt;
+      
+      &lt;th&gt;1&lt;/th&gt;
+      
+      &lt;th&gt;2&lt;/th&gt;
+      
+      &lt;th&gt;3&lt;/th&gt;
+      
+      &lt;th&gt;4&lt;/th&gt;
+      
+      &lt;th&gt;5&lt;/th&gt;
+      
+      &lt;th&gt;6&lt;/th&gt;
+      
+      &lt;th&gt;7&lt;/th&gt;
+      
+      &lt;th&gt;8&lt;/th&gt;
+      
+      &lt;th&gt;9&lt;/th&gt;
+      
+      &lt;th&gt;10&lt;/th&gt;
+      
+      &lt;th&gt;11&lt;/th&gt;
+      
+  &lt;/tbody&gt;
+<table class="dataframe">&lt;tbody&gt;<tr></tr><tr><td>1. Notebook with outputs</td>
 <td>this notebook</td>
 <td>—</td>
 </tr>
-<tr>
-<td>2. HTML export</td>
+<tr><td>2. HTML export</td>
 <td>see the next cell</td>
 <td>—</td>
 </tr>
-<tr>
-<td>3. instruction_dataset.jsonl</td>
+<tr><td>3. instruction_dataset.jsonl</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/instruction_dataset.jsonl</td>
 <td>True</td>
 </tr>
-<tr>
-<td>4. Corpus text files</td>
+<tr><td>4. Corpus text files</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/domain_corpus</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Train split</td>
+<tr><td>Train split</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/data/instruction_train.jsonl</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Eval split</td>
+<tr><td>Eval split</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/data/instruction_eval.jsonl</td>
 <td>True</td>
 </tr>
-<tr>
-<td>QLoRA Adapter C weights</td>
+<tr><td>QLoRA Adapter C weights</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/outputs/adapter_c/adapter_config.json</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Baseline outputs</td>
+<tr><td>Baseline outputs</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/results/baseline_outputs.csv</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Baseline vs adapter</td>
+<tr><td>Baseline vs adapter</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/results/baseline_vs_adapter.csv</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Decoding comparison</td>
+<tr><td>Decoding comparison</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/results/decoding_comparison.csv</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Speculative decoding</td>
+<tr><td>Speculative decoding</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/results/speculative_decoding.csv</td>
 <td>True</td>
 </tr>
-<tr>
-<td>Quantisation + cost</td>
+<tr><td>Quantisation + cost</td>
 <td>/workspace/assignment/SEM3_LLM_GENAI_ASSIGNMENT_1B/results/quantization_cost_benchmark.csv</td>
 <td>True</td>
-</tr>
-</table>
+</tr>&lt;/tbody&gt;</table>
 </div>
 </div>
 </div>
